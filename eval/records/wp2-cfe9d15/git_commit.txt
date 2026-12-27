@@ -1,0 +1,23 @@
+evaluation=cfe9d153fd0955df53138f8cf54791307880a241
+MotrixLab=d72338a0da1c877b754a4688b49d59917bd8a731
+training_run=wp2-0d26bd8
+project=0d26bd89a711187b66e5af389cce63487102bbcf
+mozi_rl=db66e771ed8fef0f0d43f0baf0d59b09a45539a8
+parent=stage1-fdc2717
+gpu_index=0
+79802f4d489fcbbefdb8c4453915edfe8918ef1210bb78e63ae4606df9c5eb2c  scripts/patches/cuda-reward-indices.patch
+Python 3.12.16
+9cf66c694e1374a1fedae10ac0a6f64c1f67d36efe05e9ba6d0974c89fffbd4e  scripts/patches/wp2.patch
+d163e3493d2bb3b7d1cb943b91e2bbe98e76145f9e895bc8249e8b728e755101  configs/wp2-extra.json
+training_run=wp2-cb6f88d
+project=cb6f88d605607dc80f571a23b7c4a956c4ab51cc
+mozi_rl=db66e771ed8fef0f0d43f0baf0d59b09a45539a8
+parent=stage1-fdc2717
+gpu_index=0
+79802f4d489fcbbefdb8c4453915edfe8918ef1210bb78e63ae4606df9c5eb2c  scripts/patches/cuda-reward-indices.patch
+Python 3.12.16
+a79354c6723c7486dd1107bc6b738eef31d47263a82047a362b8434b2ba8df43  scripts/patches/wp2.patch
+d163e3493d2bb3b7d1cb943b91e2bbe98e76145f9e895bc8249e8b728e755101  configs/wp2-extra.json
+resume=wp2-0d26bd8/iter2560
+d6c09626b648e0fd6a67f461f0d604ed7698a263349e3580ba5ae6bd2c3711de  scripts/patches/wp2-tune.patch
+selected=wp2-cb6f88d/iter0384

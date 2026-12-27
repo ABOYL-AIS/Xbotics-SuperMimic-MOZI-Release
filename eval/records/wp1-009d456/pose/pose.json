@@ -1,0 +1,48 @@
+{
+  "config_sha256": "fb3728512358c8cae7b943f773d1af10aa0ea949c6c5b1d4816a3a0db23360cd",
+  "mediapipe": "0.10.21",
+  "opencv": "4.11.0",
+  "models": {
+    "pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+    "pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f"
+  },
+  "fps": 29.97002997002997,
+  "clips": [
+    {
+      "clip": "arm_circles",
+      "source_sha256": "b44f9ea5707c091863755a9c65231e06a3a790219bbaa41eb0be04c1b622a3e2",
+      "pose_sha256": "76b1a28a60f01f86fa68ff5e45df3e86be88c0256fc3a22500efce72a7f8e415",
+      "first_frame": 279,
+      "last_frame": 399,
+      "detected_frames": 121,
+      "min_visibility": 0.7633081078529358,
+      "median_visibility": 0.9977608919143677,
+      "below_half": 0,
+      "limb_samples": 1452
+    },
+    {
+      "clip": "trunk_circles",
+      "source_sha256": "5095be71e318228c0cc5686d1fc52696368ac71577bea5f032872635a39ceff6",
+      "pose_sha256": "c2a87c4ce2d7f83f1eb1fbfeabe95c5abe213bb1c2d0c5c56ad5165c8dc73d84",
+      "first_frame": 286,
+      "last_frame": 406,
+      "detected_frames": 121,
+      "min_visibility": 0.034991610795259476,
+      "median_visibility": 0.9928690493106842,
+      "below_half": 156,
+      "limb_samples": 1452
+    },
+    {
+      "clip": "single_leg",
+      "source_sha256": "da0b970fd798960c8e326547b067ade4bc4b8d980bd44c7bf9ee3d76b99560bd",
+      "pose_sha256": "b95388051666e9de02931f0cbd1d971d832d083f0709c3ce772febd60ab92a4c",
+      "first_frame": 462,
+      "last_frame": 582,
+      "detected_frames": 121,
+      "min_visibility": 0.25342968106269836,
+      "median_visibility": 0.9981492757797241,
+      "below_half": 17,
+      "limb_samples": 1452
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+AIS-242  2026-12-26  |  one-time cleanup
+Pre-cleanup release db3a2083925979a7f0e9fc254f92d45df2c6c5cb
+Science verification 5ed103e21463a0a985e266463148d01a9bef6872
+S2 evidence tree 66d9b058dd0f73bc8d43e86b8ee273c828fa7f4a
+
+Mac
+229 MiB, one non-bare worktree, no project-root training or temporary files.
+
+GitHub
+PRIVATE, 22 -> 3 remote heads. PRs 18 and 27 retained.
+See retired_branches.json for all 19 tips verified against remote main.
+- [deleted]         agent/xbotics-sim-engineer/1e20d0bf4216
+- [deleted]         feat/e1-factorial
+- [deleted]         feat/e2-motion-lib
+- [deleted]         feat/e3-run-fix
+- [deleted]         feat/e4-yaw-capacity
+- [deleted]         feat/e5-propulsion
+- [deleted]         feat/e6-elbows-ramp
+- [deleted]         feat/e7-pg-arm
+- [deleted]         feat/final-showcase-e7
+- [deleted]         feat/stage0-shoulder-diagnosis
+- [deleted]         feat/stage1-mozi-baseline
+- [deleted]         feat/stage1b-convergence
+- [deleted]         feat/stage2-paired
+- [deleted]         feat/stage3-targeted
+- [deleted]         feat/stage4-heldout
+- [deleted]         feat/wp1-video
+- [deleted]         feat/wp2-v2
+- [deleted]         feat/wp3-demo
+- [deleted]         feat/wp4-imagination
+RED exp/scientific-benchmark
+RED feat/e0-scale
+RED main
+deleted 19 branches
+
+Drive (active files, not account quota)
+44 files / 1907361693 bytes -> 25 files / 115663312 bytes
+19 E1-E6 tar or tar.gz files moved to trash, 1791698884 bytes.
+README.md updated. The operator compared 24 other files by size and SHA-256.
+Only the five protected files below have archived before/after digest evidence.
+Protected SHA-256 values matched NFS before and after.
+bde5c5c02af9e5d6e17bf748189668e10880b94cbe48ec7f4114313bb6081b1f  final-e7/showcase_e7_voiced.mp4
+ebd01409e44c1ee897c23f5aa9e81bf68e55fac819418af62df737a0f885e36d  final-e7/showcase_e7_voiced.srt
+f93fe23fcaf2be9918823437e7d560377193846c9b3a91d70d3b523279279fba  final-e7/showcase_e7_audio.m4a
+76d36bc7a1c33a0c4771f8c46182d692670f9d03040df547288d108da627316d  final-e7/showcase_e7.mp4
+ef48183516599fb2a5aa0dccf7fc09d2622364e4d03b1e4bd50ec85420f2706a  e7/outputs_4090/E7-4090.tar
+
+NFS gc-20261226-ais242
+E1-E6 alone: 11210 retained metadata entries, 588 ONNX digests.
+The raw keep 13053 / onnx 690 totals below also include E7 and final-e7.
+E1-E6 before (KiB), audit file hashes, post-cleanup verification log extract
+2291272	e1
+1285924	e2
+1469248	e3
+2249864	e4
+2142380	e5
+2291580	e6
+771467774bb55a97e0a9fc34975208fa03d7f279b0070161f8b0c5d5f48dd9e0  inventory.json
+9016b992ea93705bbc9058fbda7f2cd49bf27bce54a78ecb6902a3d141fdf95d  removed.txt
+efa7ed035d2b6ab1b68cd75e4beec13dcfa00ac89caa74ceb1e6907df36ba5a5  precheck.log
+42cf748f923410c63e9f807028bc5ec5e7212b79250b96804875f3819bf28e09  cleanup.log
+Sat Dec 26 04:47:10 UTC 2026
+pt 915 3700356359 runs 29 empty 82 keep 13053 onnx 690
+pt 0 0 runs 0 empty 0 keep 13053 onnx 690
+PASS preserved all non-target entries and ONNX
+1672840	e1
+908148	e2
+1065704	e3
+1520392	e4
+1398964	e5
+1548252	e6
+db3a2083925979a7f0e9fc254f92d45df2c6c5cb
+eval/e1_checks.py
+eval/e1_evidence.py
+Verified 64 candidates, 8 locked selections and 288 pairs
+eval/e2_report.py
+Verified split, rankings, seal, falls, RMSE, displacement and all three tables
+eval/records/e3/verify.py
+Verified E3 probe, split, ledger, 40 candidates, lock, 144 pairs and 73 root traces
+eval/records/e4/verify.py
+Verified CPU parity, split, 50 candidates, four locks, 144 pairs and 96 heading traces
+eval/records/e5/verify.py
+Verified CPU parity, split, 40 candidates, four locks, 144 pairs and 96 heading traces
+eval/records/e6/verify.py
+Verified 80 candidates, both locks, 288 paired trials and 96 run/dance traces each
+eval/records/e7/verify.py
+Verified 48 snapshots, 720 base episodes, both budgets, 144 pairs and three diagnostic tables
+Raw frames, above 80 mm, peak: 57600 1583 (112.97515877106768, 'PGA-123', 'h04_run', '32', 'mx', 61)
+Verified 23 cuts and cues, 152 seconds, paired scores, 13 sources and three documents + media digests
+PGA-42/selection.json: OK
+PGA-123/selection.json: OK
+PGAH-42/selection.json: OK
+PGAH-123/selection.json: OK
+f449a6555946f4c55290a290189cc47e  final-e7/showcase_e7.mp4
+d1e79834c62fd8ea87b25e3cc84c75de  final-e7/showcase_e7_audio.m4a
+44988ffe24c92c54dfbfc6aa7221bab5  final-e7/showcase_e7_voiced.mp4
+2da489ef1cc48c3dd0195276310d5819  final-e7/showcase_e7_voiced.srt
+ee6026bf2eb108b1a12ec8dd8c41f0c8  e7/E7-4090.tar
+MAIN_PASS
+NINE_MANIFESTS_PASS
+sm-42 PASS 65 pairs 1497320 endpoints
+sm-456 PASS 65 pairs 1497320 endpoints
+sm-123 PASS 65 pairs 1497320 endpoints
+ppo-456 PASS 65 pairs 1497320 endpoints
+ppo-123 PASS 65 pairs 1497320 endpoints
+ppo-42 PASS 65 pairs 1497320 endpoints
+e7full PASS 130 pairs 2994640 endpoints
+mx-42 PASS 65 pairs 1497320 endpoints
+mx-123 PASS 65 pairs 1497320 endpoints
+mx-456 PASS 65 pairs 1497320 endpoints
+SCIENCE_PASS
+Sat Dec 26 04:49:04 UTC 2026

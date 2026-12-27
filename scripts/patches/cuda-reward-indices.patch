@@ -1,0 +1,50 @@
+--- a/rl/tasks/supermimic/rewards.py
++++ b/rl/tasks/supermimic/rewards.py
+@@ -10,6 +10,7 @@
+ 
+ from __future__ import annotations
+ 
++from functools import cache
+ from typing import TYPE_CHECKING
+ 
+ import torch
+@@ -144,6 +145,12 @@
+     )
+     tgt_mat = small_matmul(delta_mat, matrix_from_quat(target_quat))
+     return tgt_pos, tgt_mat
++
++
++@cache
++def _joint_indices(device: torch.device, indices: tuple[int, ...]) -> torch.Tensor:
++    # The eager warm-up constructs these once. Capture reuses the device tensor.
++    return torch.tensor(indices, dtype=torch.long, device=device)
+ 
+ 
+ def tracking_reward(
+@@ -213,7 +220,7 @@
+     reward = sum(w * torch.exp(-err / (std**2)) for err, w, std in terms)
+ 
+     if cfg.foot_pos_weight > 0.0 and pred_pos.shape[-2] > max(foot_body_indices):
+-        fidx = list(foot_body_indices)
++        fidx = _joint_indices(pred_pos.device, tuple(foot_body_indices))
+         foot_err = torch.sum(
+             (pred_pos[..., fidx, :] - tgt_pos[..., fidx, :]) ** 2, dim=-1
+         ).mean(-1)
+@@ -224,7 +231,7 @@
+         j_err = torch.mean((joint_pos - target_joint_pos) ** 2, dim=-1)
+         reward = reward + cfg.joint_pos_weight * torch.exp(-j_err / (cfg.joint_pos_std**2))
+     if cfg.arm_joint_pos_weight > 0.0 and target_joint_pos is not None:
+-        arm_idx = list(ARM_TREE_INDICES)
++        arm_idx = _joint_indices(joint_pos.device, ARM_TREE_INDICES)
+         arm_err = torch.mean(
+             (joint_pos[..., arm_idx] - target_joint_pos[..., arm_idx]) ** 2, dim=-1
+         )
+@@ -253,7 +260,7 @@
+     penalties = penalties + cfg.joint_limit_weight * joint_limit
+ 
+     if cfg.foot_slip_weight > 0.0 and pred_pos.shape[-2] > max(foot_body_indices):
+-        fidx = list(foot_body_indices)
++        fidx = _joint_indices(pred_pos.device, tuple(foot_body_indices))
+         foot_z = pred_pos[..., fidx, 2]
+         contact = torch.sigmoid((cfg.foot_slip_height_thresh - foot_z) / 0.008)
+         ref_xy_speed = torch.linalg.norm(target_lin_vel[..., fidx, :2], dim=-1)

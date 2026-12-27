@@ -1,0 +1,10 @@
+{
+  "config_sha256": "3712aaaea0eb52e7e1ab4608f2bf2ceed6cc2dd2b3f1bfbb948b677f567a8f9a",
+  "library_sha256": "7cbdcf682aba865805ee5b092519a46d352c4e4feaebfa239a5c3d8edfe8304e",
+  "npz_sha256": {
+    "h01_walk_pose": "0c84136ff7aa753a4ca6b0ad0a3811d94cc6d737f4dd2207363e51dad354bc9f",
+    "h02_walk": "359a1257b7b3787d7113983050a2b9e126dca11af94fccea1c8d8bdfb67ae38a",
+    "h03_dance": "08f041c4ff308b70abc0e15e362d2ed74f6e1253480b0ef01c2fcb95e66727a8",
+    "h04_run": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a"
+  }
+}

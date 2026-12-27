@@ -1,0 +1,98 @@
+{
+  "extra": [
+    {
+      "id": "24_run_turn",
+      "source": "run1_subject2.bvh",
+      "first_frame": 2145,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.13,
+      "yaw_gain": 1
+    },
+    {
+      "id": "25_run_turn",
+      "source": "run1_subject2.bvh",
+      "first_frame": 3405,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.1,
+      "yaw_gain": 1
+    },
+    {
+      "id": "26_run_turn",
+      "source": "run1_subject5.bvh",
+      "first_frame": 1590,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.105,
+      "yaw_gain": 1
+    },
+    {
+      "id": "27_run_turn",
+      "source": "run1_subject5.bvh",
+      "first_frame": 4800,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.14,
+      "yaw_gain": 1
+    },
+    {
+      "id": "28_run_turn",
+      "source": "run2_subject1.bvh",
+      "first_frame": 1590,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.12,
+      "yaw_gain": 1
+    },
+    {
+      "id": "29_run_turn",
+      "source": "run2_subject1.bvh",
+      "first_frame": 2220,
+      "source_seconds": 4,
+      "speed": 1,
+      "legs": 0.62,
+      "arms": 0.5,
+      "root_scale": 0.11,
+      "yaw_gain": 1
+    }
+  ],
+  "seeds": [
+    42,
+    123
+  ],
+  "steps": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000
+  ],
+  "priority": [
+    "survived desc",
+    "success desc",
+    "slow_cm desc",
+    "root_m asc",
+    "step asc"
+  ],
+  "arms": [
+    "C",
+    "H"
+  ],
+  "rule": "Both seeds must retain 36 survival and reach 30/33 paired successes respectively. No second round."
+}

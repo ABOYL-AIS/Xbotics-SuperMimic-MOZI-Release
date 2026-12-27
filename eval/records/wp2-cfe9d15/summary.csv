@@ -1,0 +1,9 @@
+suite,version,engine,trials,survived,success
+base,v1,mj,15,15,12
+base,v1,mx,15,15,12
+base,v2,mj,15,15,12
+base,v2,mx,15,15,10
+held,v1,mj,12,9,3
+held,v1,mx,12,9,3
+held,v2,mj,12,12,3
+held,v2,mx,12,12,3

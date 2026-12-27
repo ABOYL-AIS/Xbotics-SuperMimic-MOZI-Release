@@ -1,0 +1,5 @@
+clip,paired_trials,success_agree,survival_agree,mj_success,mx_success,mj_survived,mx_survived
+h01_walk_pose,3,3,3,3,3,3,3
+h02_walk,3,3,3,0,0,3,3
+h03_dance,3,3,3,0,0,3,3
+h04_run,3,3,3,0,0,3,3

@@ -1,0 +1,131 @@
+{
+  "verified_archive_files": [],
+  "mx_limit_trials": [
+    {
+      "clip": "01_stand",
+      "delay_ms": 16,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "01_stand",
+      "delay_ms": 24,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "01_stand",
+      "delay_ms": 32,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 16,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 24,
+      "physics_steps": 1000,
+      "physics_outside": 183,
+      "control_outside": 37,
+      "max_excess_rad": 5.167722702026367e-05
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 32,
+      "physics_steps": 1000,
+      "physics_outside": 929,
+      "control_outside": 186,
+      "max_excess_rad": 0.00027430057525634766
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 16,
+      "physics_steps": 1000,
+      "physics_outside": 474,
+      "control_outside": 95,
+      "max_excess_rad": 0.000276029109954834
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 24,
+      "physics_steps": 1000,
+      "physics_outside": 98,
+      "control_outside": 20,
+      "max_excess_rad": 0.00040781497955322266
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 32,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 16,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 24,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 32,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 16,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 24,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 32,
+      "physics_steps": 1000,
+      "physics_outside": 0,
+      "control_outside": 0,
+      "max_excess_rad": 0.0
+    }
+  ],
+  "mx_physics_outside_of_15000": 1684,
+  "mx_control_outside_of_3000": 338,
+  "max_excess_rad": 0.00040781497955322266,
+  "bam_axis_samples": 1425,
+  "max_mj_minus_mx_requested_abs_Nm": 0.0978566888276705,
+  "max_mx_requested_minus_readback_abs_Nm": 2.8842750188218247e-08
+}

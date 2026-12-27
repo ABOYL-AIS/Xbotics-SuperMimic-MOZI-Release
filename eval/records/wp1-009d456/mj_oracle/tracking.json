@@ -1,0 +1,151 @@
+{
+  "policy_sha256": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+  "config_sha256": "fb3728512358c8cae7b943f773d1af10aa0ea949c6c5b1d4816a3a0db23360cd",
+  "rules": {
+    "delay_ms": [
+      16,
+      24,
+      32
+    ],
+    "min_height_m": 0.12,
+    "min_upright_cosine": 0.5,
+    "success_joint_rmse_rad": 0.3,
+    "success_root_rmse_m": 0.08
+  },
+  "clips": [
+    {
+      "clip": "arm_circles",
+      "trials": 3,
+      "successes": 0,
+      "survivors": 3,
+      "success_rate": 0.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.3005873540149892,
+      "root_position_rmse_m": 0.015764025613171438,
+      "root_rotation_rmse_rad": 0.19216720805553175
+    },
+    {
+      "clip": "trunk_circles",
+      "trials": 3,
+      "successes": 3,
+      "survivors": 3,
+      "success_rate": 1.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.26204290504988514,
+      "root_position_rmse_m": 0.01337443255421976,
+      "root_rotation_rmse_rad": 0.26941757720709686
+    },
+    {
+      "clip": "single_leg",
+      "trials": 3,
+      "successes": 0,
+      "survivors": 3,
+      "success_rate": 0.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.3195299436950136,
+      "root_position_rmse_m": 0.05991154360158321,
+      "root_rotation_rmse_rad": 0.19377436253175725
+    }
+  ],
+  "trials": [
+    {
+      "clip": "arm_circles",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3008399949412757,
+      "root_position_rmse_m": 0.01520476548248881,
+      "root_rotation_rmse_rad": 0.1900963494992053
+    },
+    {
+      "clip": "arm_circles",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3004775228594995,
+      "root_position_rmse_m": 0.015404580843567117,
+      "root_rotation_rmse_rad": 0.19252618827228563
+    },
+    {
+      "clip": "arm_circles",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.30044438400667356,
+      "root_position_rmse_m": 0.016644143301915458,
+      "root_rotation_rmse_rad": 0.19386013590213558
+    },
+    {
+      "clip": "trunk_circles",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.2621825775607393,
+      "root_position_rmse_m": 0.013078922388875399,
+      "root_rotation_rmse_rad": 0.25608541374040483
+    },
+    {
+      "clip": "trunk_circles",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.2623165498267509,
+      "root_position_rmse_m": 0.013193671957088121,
+      "root_rotation_rmse_rad": 0.2645715722103343
+    },
+    {
+      "clip": "trunk_circles",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.26162908089802633,
+      "root_position_rmse_m": 0.013838177187644343,
+      "root_rotation_rmse_rad": 0.2866699090800839
+    },
+    {
+      "clip": "single_leg",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3195885907933519,
+      "root_position_rmse_m": 0.05921780122682438,
+      "root_rotation_rmse_rad": 0.19780917688623292
+    },
+    {
+      "clip": "single_leg",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3196877715742027,
+      "root_position_rmse_m": 0.060933099849130874,
+      "root_rotation_rmse_rad": 0.19060550855100036
+    },
+    {
+      "clip": "single_leg",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3193133509483366,
+      "root_position_rmse_m": 0.0595700304751423,
+      "root_rotation_rmse_rad": 0.19283822332040979
+    }
+  ]
+}

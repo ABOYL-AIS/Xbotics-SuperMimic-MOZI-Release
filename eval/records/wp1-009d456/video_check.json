@@ -1,0 +1,15 @@
+{
+  "full_frames": 600,
+  "preview_frames": 300,
+  "sheet_frames_zero_based": [
+    0,
+    124,
+    200,
+    269,
+    400,
+    509
+  ],
+  "max_time_error_s": 0.01666666666666705,
+  "max_source_mae_8bit": 2.6991871021412037,
+  "max_preview_mae_8bit": 1.7315507412332545
+}

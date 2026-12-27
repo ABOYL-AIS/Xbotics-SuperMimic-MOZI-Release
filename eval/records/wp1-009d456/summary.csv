@@ -1,0 +1,4 @@
+clip,paired_trials,success_agree,survival_agree,mj_success,mx_success,mj_survived,mx_survived
+arm_circles,3,0,3,0,3,3,3
+trunk_circles,3,3,3,3,3,3,3
+single_leg,3,3,3,0,0,3,3

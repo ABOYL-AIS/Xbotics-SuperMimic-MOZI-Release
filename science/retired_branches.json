@@ -1,0 +1,21 @@
+{
+  "agent/xbotics-sim-engineer/1e20d0bf4216": "e67e938b662003afbc3dbfecbd8720ceae2dea33",
+  "feat/e1-factorial": "d741c3dc566547f63dcd2a3536e4d153578a56af",
+  "feat/e2-motion-lib": "f070c4bef261ce76bd199cc6cdac8460af6a3793",
+  "feat/e3-run-fix": "1a6ee87736d8cf41afdf61518a9ed1a690672808",
+  "feat/e4-yaw-capacity": "4c79327c9d8ee2385c3a09e3306f0fb51423f6ee",
+  "feat/e5-propulsion": "3f7711915898353dff8695c737649c5cac6b13b2",
+  "feat/e6-elbows-ramp": "bcd18f8227ea09b57b88db6fe0fb563c231c8742",
+  "feat/e7-pg-arm": "fae89e592e49d4029ec228f7c9f1a1b518eb0280",
+  "feat/final-showcase-e7": "92f25b296b5137d439908b2c26d5d771845b1c3d",
+  "feat/stage0-shoulder-diagnosis": "1abf1829a4f1eb542fa68a7dd7523676af3bfa0c",
+  "feat/stage1-mozi-baseline": "01389904655fe68f2f9b1cb64a6d1d27dc8f51f4",
+  "feat/stage1b-convergence": "96eb4a5ddff9261a40d27b194705f2d548364bb4",
+  "feat/stage2-paired": "886e302abd9268d7307d4c1b5b39ff5fc2d1249f",
+  "feat/stage3-targeted": "14e615174fd451fcaedf88df0016951807ee847b",
+  "feat/stage4-heldout": "488a6827967edf049fe04c634205bdcd7daf22b1",
+  "feat/wp1-video": "264ae30c92f20120e3c81d7ddc6738c769a57a7d",
+  "feat/wp2-v2": "1d797207ba970ce1bcb8a9212a66baef046c4d67",
+  "feat/wp3-demo": "a9db000d9afe088cf7df5ba2b84ae65c3e843c53",
+  "feat/wp4-imagination": "27d932fb3e819dcb5d174d1e782401c2494adfa7"
+}

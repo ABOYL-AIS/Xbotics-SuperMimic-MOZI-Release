@@ -1,0 +1,48 @@
+{
+  "keys": [
+    "C-42",
+    "C-123",
+    "H-42",
+    "H-123"
+  ],
+  "cards": [
+    "0",
+    "1",
+    "2",
+    "5"
+  ],
+  "split_sha256": "69012d3a0979ab078b92bf719f3dc0bfb82e82685bcf2ca30dd3d59ab8865c56",
+  "settings": [
+    "--recipe",
+    "gencoord-moziv1",
+    "--cyclic",
+    "--iterations",
+    "10000",
+    "--num-envs",
+    "2048",
+    "--wm-batch-size",
+    "2048",
+    "--policy-batch-size",
+    "2048",
+    "--wm-num-batches",
+    "10",
+    "--replay-ratio",
+    "24",
+    "--buffer-size",
+    "500",
+    "--save-interval",
+    "1000",
+    "--log-interval",
+    "100",
+    "--min-free-vram-gb",
+    "0"
+  ],
+  "training": "ef535e3d93ac09dc89395b863323ad889e047d8c",
+  "priority": [
+    "survived desc",
+    "success desc",
+    "slow_cm desc",
+    "root_m asc",
+    "step asc"
+  ]
+}

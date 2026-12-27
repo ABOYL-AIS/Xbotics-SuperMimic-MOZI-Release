@@ -1,0 +1,158 @@
+[
+  {
+    "e7_windows": [],
+    "file": "test/aiming2_subject5.npz",
+    "frames": 9172,
+    "name": "aiming2_subject5.bvh",
+    "npz": "9fe1eb9bc7988afd3eabad2f6e57393324023980262117b9bdbda167e93e3c8c",
+    "sha256": "788d43f6ecd38a937e2423bf8139cd4c562e45502924034c9c23b7a0e83a7061",
+    "split": "test",
+    "steps": 15285,
+    "subject": 5
+  },
+  {
+    "e7_windows": [
+      "16_dance"
+    ],
+    "file": "test/dance2_subject5.npz",
+    "frames": 6771,
+    "name": "dance2_subject5.bvh",
+    "npz": "f7e1ab7613fa69553c1cd2794bd583ced691c76f075147d73d38d97718a3ae6f",
+    "sha256": "a40d811b75e2bdfaa9c35e9fd5e9f56ecab0bad92bf130af5b8f36ef6ce3d5c2",
+    "split": "test",
+    "steps": 11283,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/fallAndGetUp1_subject5.npz",
+    "frames": 5047,
+    "name": "fallAndGetUp1_subject5.bvh",
+    "npz": "7a917d413676db1180f13f50346a9c3cf7721858e5509af7cfd7a695cba65909",
+    "sha256": "28b6583d317462d6884fccde7e0958fa867bd8386987d91e0a706b3255771fa2",
+    "split": "test",
+    "steps": 8410,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/fight1_subject5.npz",
+    "frames": 7347,
+    "name": "fight1_subject5.bvh",
+    "npz": "9280534317729668b471c06ccb4de7c139f0e3cefc41a86fd8d915501eb5cadb",
+    "sha256": "e8af9a4f8d9a5ade73a7f1e1f9a219e32c23519215178f9cc30a40c5ee946887",
+    "split": "test",
+    "steps": 12243,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/ground1_subject5.npz",
+    "frames": 4742,
+    "name": "ground1_subject5.bvh",
+    "npz": "47cdc8a28be8564a20dc0e6785f852c61990f607a54b26e8c673bcd1c4960bc8",
+    "sha256": "4bbcd23182a49c70f4112cb92862cabe08d4b67ffc555d8108cfeecd7c898391",
+    "split": "test",
+    "steps": 7902,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/jumps1_subject5.npz",
+    "frames": 7334,
+    "name": "jumps1_subject5.bvh",
+    "npz": "d2f99fc7c9f43dafd0eb09e54bd9cb3ee8440ace5b50473ef0450fc37c668d48",
+    "sha256": "1c89870da12edd65bbfc658301133792eeba9bc38dfcd534df5c5a2a3f14be18",
+    "split": "test",
+    "steps": 12222,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/obstacles1_subject5.npz",
+    "frames": 5391,
+    "name": "obstacles1_subject5.bvh",
+    "npz": "b662a5b4c7e14793bfdb5b733a72e044605e85439c3263060d280c7d72ea8dee",
+    "sha256": "4176c6f2733531e1098904ac2cb7cad0588a1440d72ecd3d3c6a3dfe26a61399",
+    "split": "test",
+    "steps": 8983,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/obstacles2_subject5.npz",
+    "frames": 7323,
+    "name": "obstacles2_subject5.bvh",
+    "npz": "3da5e1c3c60b7335bdbdb44c38363f4a383c3e7b64f2cc72f550958b99e3d2f4",
+    "sha256": "0ba70f43f18d280f9aed0a5698551c496721952f9d9f64ce7bd303c9d81fa828",
+    "split": "test",
+    "steps": 12203,
+    "subject": 5
+  },
+  {
+    "e7_windows": [],
+    "file": "test/obstacles6_subject5.npz",
+    "frames": 7551,
+    "name": "obstacles6_subject5.bvh",
+    "npz": "e7bd7bf235ebaa0f3893e0cb5911d2eca7d44fd35e70e79d465c372afbbd9876",
+    "sha256": "c4f718bf1bf392a314a294f3789889b7fb1d12c5811e2351dcdc5018603c9c63",
+    "split": "test",
+    "steps": 12583,
+    "subject": 5
+  },
+  {
+    "e7_windows": [
+      "23_balance"
+    ],
+    "file": "test/pushAndStumble1_subject5.npz",
+    "frames": 6801,
+    "name": "pushAndStumble1_subject5.bvh",
+    "npz": "fecf1323b2e193a2e3fe74db7ffcf8dbc5e694a67fafd58d39e7ce6d81658915",
+    "sha256": "960eda292e8921d3c8ffcf9fbeee7d3083e36a6f9c187ab2e0460374ce66d646",
+    "split": "test",
+    "steps": 11333,
+    "subject": 5
+  },
+  {
+    "e7_windows": [
+      "18_jog",
+      "21_run_turn",
+      "26_run_turn",
+      "27_run_turn"
+    ],
+    "file": "test/run1_subject5.npz",
+    "frames": 7135,
+    "name": "run1_subject5.bvh",
+    "npz": "6f7e1ee80c8d50a7998c0775df7fd0562934bae8a388fd1f06c7ad6931605e24",
+    "sha256": "1eb77d39208ee93a15f5bf0235cc291c9680c93ffc524aa87007be67e9b4fcaa",
+    "split": "test",
+    "steps": 11890,
+    "subject": 5
+  },
+  {
+    "e7_windows": [
+      "02_slow_walk"
+    ],
+    "file": "test/walk1_subject5.npz",
+    "frames": 7840,
+    "name": "walk1_subject5.bvh",
+    "npz": "3452f4bb600942c2864e9d5af617776a27038666b2b09b71dc2ab63ec1da7431",
+    "sha256": "9e6bb69dfbb96469b33f8feed64c547521693151126b1fda4a20475354002521",
+    "split": "test",
+    "steps": 13065,
+    "subject": 5
+  },
+  {
+    "e7_windows": [
+      "08_walk_turn"
+    ],
+    "file": "test/walk3_subject5.npz",
+    "frames": 7399,
+    "name": "walk3_subject5.bvh",
+    "npz": "0640e3748381bfd6818bd7402fc0302c99dbd47c05d3b2e8e120abe6352cbf30",
+    "sha256": "393930b26932d7b3cdf8f949cd735661d1e1975abd5f169f9e575a0575e0eeaf",
+    "split": "test",
+    "steps": 12330,
+    "subject": 5
+  }
+]

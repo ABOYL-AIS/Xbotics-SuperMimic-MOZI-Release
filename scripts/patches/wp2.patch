@@ -1,0 +1,20 @@
+--- a/rl/tasks/supermimic/runners/supermimic_runner.py
++++ b/rl/tasks/supermimic/runners/supermimic_runner.py
+@@ -778,4 +778,7 @@
+                 snap = ckpt_dir / f"policy_iter{step}.onnx"
+                 shutil.copy2(canonical, snap)
+                 written.append(str(snap))
++        if step is not None:
++            from stage3_actor import archive_snapshot
++            archive_snapshot(self.log_dir, step)
+         return written
+--- a/rl/tasks/supermimic/configs/reward_cfg.py
++++ b/rl/tasks/supermimic/configs/reward_cfg.py
+@@ -18,5 +18,5 @@
+-    anchor_pos_weight: float = 0.5
+-    anchor_pos_std: float = 0.11
++    anchor_pos_weight: float = 1.5
++    anchor_pos_std: float = 0.09
+     anchor_ori_weight: float = 0.5
+     anchor_ori_std: float = 0.35
+     body_pos_weight: float = 1.0

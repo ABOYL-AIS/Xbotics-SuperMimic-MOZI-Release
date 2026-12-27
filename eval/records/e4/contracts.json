@@ -1,0 +1,460 @@
+{
+  "Y-42": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        512,
+        512
+      ],
+      "critic_hidden_dims": [
+        512,
+        512
+      ],
+      "wm_hidden_dims": [
+        512,
+        512,
+        512
+      ],
+      "history_encoder_dim": 128
+    },
+    "iterations": 10000,
+    "seed": 42,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/train_cfg.py"
+    ],
+    "manifest_sha256": "4b553850bcbd8b4d7b1231f7ccdec5f4ab57168a13cf200da8420948fc361c42",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "19fb595292fcf49027eaf24f3626dc23397b586ce172aa0f564673d9ef0b7e3f",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "6f6e045387ed9fbf8c1c6e01b7e028ce72b46886ee7052e9bf3e01b0d9003239",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "135b7ec67b7b16ddff5b7c8efc6729d7ea6ce798aa030117e88c693e469192a3",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "a3358f5464efef104b112fdb6463f8d9b82f44511733208d1cd666f75d2a9fda",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "142c80c03d145d38a8263332d87d8773c7ceac5b453a44bec1130e77e16f51f5",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "6de48796bd7164e67f10aa919aedbe0bcfb9438f7306b93fe3c08770ce2ffebc",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "0738515dcfd76811bd99a1920f85a9f72e2b238c8bdf4c94f4a21647bd5a6905",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "b1b77e5374d46989f740275b2cb42ef3ca9141d48acea7641de70c7c1d648295",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "3cc42c987314920dad735e0fc2540789433115e764363f18e12a766bb5b3e8bc",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "eb2face58a9d7938b0144162d72e90d3287934fb2c36748130c2ebee8ced4b86",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "Y-123": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        512,
+        512
+      ],
+      "critic_hidden_dims": [
+        512,
+        512
+      ],
+      "wm_hidden_dims": [
+        512,
+        512,
+        512
+      ],
+      "history_encoder_dim": 128
+    },
+    "iterations": 10000,
+    "seed": 123,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/train_cfg.py"
+    ],
+    "manifest_sha256": "ae442f1a0b69c32856f9f46e0015517f066e780ef245a37fb9153afae365b121",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "6142cbd23bb90299a0a9d85b3072fdfcc44047ff61338ad775b31e7a7f99ea0f",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "0917ef520120dd68fd291c781cb16645e806033aedf999a172f312c871ffa3db",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "2a9f8cc76895ef1fde9e64c3f8af26677481178893347729509eb63c2a7e2f08",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "c7a6aa1059aa61c9fd243b60ea7e325235c872e900a2212d4b7e409180748b67",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "e9a808ad16dd2ae6f71dfef3d19d04c747c7a30aae2a15b41dbf0563e46fa207",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "02f209273cbdf36bab6d635ca71734e51c0c5cd58a2f0f7afc9e68b89d5b3f6b",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "f434f16f6ae208450c1326280ca2581aa0487fb01c9363f67df60e42b9d037c4",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "d8f953b5246f8c7e5a674ae0927fce6227f144aabec3c3377f969c35e1efb0dd",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "e2d034d8e17cabb2510b25089edcfa872f8a9c71306f6c7cfcea885df9729e9f",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "177a26b04a8160d34a9468110a9be6b65c3c8ba746385b13a5c80c3804aaf3ce",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "YL-42": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 15000,
+    "seed": 42,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/train_cfg.py"
+    ],
+    "manifest_sha256": "ed769efb36ce1210c3241362d9875628a5f7dc6491c58ffcd79c648054ddd470",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "ca888c8ccc9387308be82a661d01dbba7cb26d9c8279c3a753b27f9b7cbe81d6",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "763ab6355e494a8e709ac69f6f16c7c05aa6cdbb12844d2a5c5d51328e915ea5",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "3818ac7320278937582d6b37dc1f8d22db2c86bd24e352d24e67972d2d88278e",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "f8e7ad27b0aba487e983d179881663d3e1ae80fd71d05b5ab59ccd3bc56f0e10",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "f86f984bec63e3fb2f41e71023718db11352b744d41ddacc80e5849bab9c6d93",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "550d7efc970a717d176e0ba69529057b10e2393dab6046bc703d52ddba4610d9",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "f5c755900833d2c20f18461970c909f4aad6817daf83fbce89f8e4204efc109e",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "b6a5ae47cd58966d94f875b3429fa7bb292e7fd0c2a90d7e4a72a05f5d23ef78",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "915a0d36bd9bfd8e0bfd1e13e0ba7694a91574c60a3c0dc300c5c1b6b8c2b780",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "c8c20b53b5f0e293fa2d03e284ae4f56a340de84ac7a9649b753080c2043c863",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 11000,
+        "sha256": "a30bdc5ef4d7a568296281807c5067428611757b03c6908870b084a44b6e6641",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 12000,
+        "sha256": "86a59597300b779828a333d62337bc3023d17487963f9b7b2122d8c111b0d570",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 13000,
+        "sha256": "de2f7f41bda7371502e29672227f810c35b586c53cd93af2fc7082f259718738",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 14000,
+        "sha256": "75ea9bc2d55f5d336467a299de4fea5bb6e8b25b7bf27be4e152fda8ce17c4c6",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 15000,
+        "sha256": "c17a42eae540f493f96382b23818abc5e661373d72b1e4f6e4e7db033eabd693",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "YL-123": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 15000,
+    "seed": 123,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/train_cfg.py"
+    ],
+    "manifest_sha256": "590a52381bca61e8dc91e85f0e86854e878ddb44d0d371c5f3712028fbbc7519",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "8e1f2fbca37aaa17b939553858c1063cda7e87e1950f71a7a24b1ea5c16f6aff",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "a0fecc488239d3b5dc0d70df61508e8ec077da9d8a56fc9c9ebb77faaef8628a",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "f8db6814e10139f9af32d2ca13ce27fbfff561bce1a537d1f60a63d860be768c",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "06e58194b7aac6ce640e82f7ec9db06c624c1122074304f7971d491ac0aab70b",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "fd2d7e51bbba2b9c7222909f844bf80d0fd234551ab760053bcb2d6534442089",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "55ab1b2e082d2fb0b5951f8782c57874e595bcc9a96ac2241645387a26db4cae",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "8f21a2c72d95d80d626a534ecf45a142e053c7387d7eacac047340c02342babe",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "3c5b43dae28728203519481629331650a6b6368c7b91ef7f0abda004319b4f79",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "313334dda6061497c55c085f61d4efb84d34e0a0436d9243b43b7f94b9608064",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "cce4427a3eec67998df60a20a7753cf0426735b4b729c5aa7bce42b5174e5442",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 11000,
+        "sha256": "e3f5fcc7cea079943ee3b5e7e0f550dea8c6fd87fa1eb1a2fe8e2047e2bb2710",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 12000,
+        "sha256": "0c128341977c15a4e90c909a4dc5cf1d2371a91d11be17f329694c5a21ad33f9",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 13000,
+        "sha256": "6d244a44f2135d7d364dc43943e27ab95c4e34a8bfc4edf0b030a82a1b6294d9",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 14000,
+        "sha256": "e7a57431bf707f1d4c20e0eec490870c48619f9f61d86b279e4cda3b76735353",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 15000,
+        "sha256": "4ebf3be00c4c2c277773b50983f3ad3c00d1fd4a7280988f012b9f852a8554af",
+        "yaw": "none",
+        "width": 944,
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  }
+}

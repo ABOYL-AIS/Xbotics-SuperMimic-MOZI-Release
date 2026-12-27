@@ -1,0 +1,613 @@
+{
+  "arm": "YL-42",
+  "step": 6000,
+  "delay_ms": 24,
+  "clip": "h04_run",
+  "frames": 200,
+  "policy_sha256": "550d7efc970a717d176e0ba69529057b10e2393dab6046bc703d52ddba4610d9",
+  "wm_sha256": "a82be814521dd94320ef215ad80a635c82cd1825bd4814823b32d18c25a5c6cf",
+  "ref_sha256": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+  "max_pose_diff": 0.0,
+  "wm_one_step_m_s": {
+    "actual": 0.1199243246557869,
+    "predicted": 0.1226901039481163,
+    "signed_bias": 0.002765781707253144,
+    "over_steps": 113,
+    "xy_bias": [
+      -0.006032128587435404,
+      0.012238916963492108
+    ],
+    "along_rmse": 0.026495552897595906,
+    "xy_rmse": 0.0416788111829408
+  },
+  "weighted_per_step_before_dt": {
+    "actual": {
+      "all": {
+        "n": 200,
+        "anchor_pos": 0.17705033719539642,
+        "anchor_ori": 0.35997748374938965,
+        "body_pos": 0.9885484576225281,
+        "foot_pos": 0.788988471031189,
+        "body_ori": 0.7868219614028931,
+        "body_lin_vel": 0.8042394518852234,
+        "body_ang_vel": 0.46427756547927856,
+        "joint_pos": 0.6638402342796326,
+        "arm_joint_pos": 0.15544168651103973,
+        "action_rate": -0.021949928253889084,
+        "action_accel": -0.016905389726161957,
+        "foot_slip": -0.0018621751805767417,
+        "torque_proxy": -0.009165205992758274,
+        "joint_limit": 0.0,
+        "action_bounds": 0.0,
+        "e1_forward": 1.200278639793396,
+        "total_e4": 6.3395819664001465,
+        "e5_vel_xy_if_added": 0.6381525993347168
+      },
+      "high": {
+        "n": 122,
+        "anchor_pos": 0.0765303298830986,
+        "anchor_ori": 0.4374493658542633,
+        "body_pos": 0.9870049357414246,
+        "foot_pos": 0.7511069774627686,
+        "body_ori": 0.8114467859268188,
+        "body_lin_vel": 0.8047698736190796,
+        "body_ang_vel": 0.47765761613845825,
+        "joint_pos": 0.6639980673789978,
+        "arm_joint_pos": 0.15065060555934906,
+        "action_rate": -0.019084841012954712,
+        "action_accel": -0.012034215964376926,
+        "foot_slip": -0.00027349835727363825,
+        "torque_proxy": -0.009910115040838718,
+        "joint_limit": 0.0,
+        "action_bounds": 0.0,
+        "e1_forward": 1.7993642091751099,
+        "total_e4": 6.918675422668457,
+        "e5_vel_xy_if_added": 0.7640236616134644
+      }
+    },
+    "ideal_joint_command_proxy": {
+      "all": {
+        "n": 200,
+        "anchor_pos": 0.5,
+        "anchor_ori": 0.4999990463256836,
+        "body_pos": 1.0,
+        "foot_pos": 1.0,
+        "body_ori": 0.9999980330467224,
+        "body_lin_vel": 1.0,
+        "body_ang_vel": 1.0,
+        "joint_pos": 0.8999999761581421,
+        "arm_joint_pos": 0.2200000137090683,
+        "action_rate": -0.005264308303594589,
+        "action_accel": -0.0005244871135801077,
+        "foot_slip": -0.0002085728629026562,
+        "torque_proxy": -1.4654942811666962e-18,
+        "joint_limit": 0.0,
+        "action_bounds": 0.0,
+        "e1_forward": 1.9310733079910278,
+        "total_e4": 9.045073509216309,
+        "e5_vel_xy_if_added": 1.8704743385314941
+      },
+      "high": {
+        "n": 122,
+        "anchor_pos": 0.5,
+        "anchor_ori": 0.4999989867210388,
+        "body_pos": 1.0,
+        "foot_pos": 1.0,
+        "body_ori": 0.9999979138374329,
+        "body_lin_vel": 1.0,
+        "body_ang_vel": 1.0,
+        "joint_pos": 0.9000000357627869,
+        "arm_joint_pos": 0.22000004351139069,
+        "action_rate": -0.006960440892726183,
+        "action_accel": -0.0005937755922786891,
+        "foot_slip": -0.00010976830526487902,
+        "torque_proxy": 0.0,
+        "joint_limit": 0.0,
+        "action_bounds": 0.0,
+        "e1_forward": 2.0,
+        "total_e4": 9.112332344055176,
+        "e5_vel_xy_if_added": 2.5
+      }
+    }
+  },
+  "limits": {
+    "samples": 1000,
+    "speed_proxy_rad_s": 100.0,
+    "joints": {
+      "head": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3316629118384945
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.030416016380357878
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.4967363421535017
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6611806340515614
+        }
+      },
+      "right_shoulder_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3296349052710316
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.04159216225534692
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.35143742358736557
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3761941655538976
+        }
+      },
+      "right_shoulder_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3686257519962671
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.028019001787953815
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8729671652554075
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6025253981351852
+        }
+      },
+      "right_elbow": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3190455593563579
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05780295813576068
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.5531762491954356
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.42053038999438297
+        }
+      },
+      "right_hip_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8676708866364986
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05513027946617324
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3274169803469768
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6608322113752365
+        }
+      },
+      "right_hip_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8799154871623794
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.04472062840758739
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.83833916464895
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.5846257209777832
+        }
+      },
+      "right_hip_yaw": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6763915716598934
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.06135173838218515
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.29054226915804626
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6942153833806514
+        }
+      },
+      "right_knee": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8967372620589527
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.04449836985398923
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.7046813995989449
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 1,
+          "fraction": 0.001001001001001001,
+          "peak": 1.0
+        }
+      },
+      "right_ankle_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.5056365147316422
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05909764071323429
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6044654548457324
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3421441689133643
+        }
+      },
+      "right_ankle_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3108744420914195
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.040317850769402516
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.49607432688305675
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.2479752115905285
+        }
+      },
+      "left_shoulder_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.27759451498086474
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.029837158808613005
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3054007891933853
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.4087484814226628
+        }
+      },
+      "left_shoulder_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.232644939946224
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.023458372012193602
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8427038631954027
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.2985417544841766
+        }
+      },
+      "left_elbow": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.5356497705103272
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.04660657548363826
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.44266626153610444
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8178936578333377
+        }
+      },
+      "left_hip_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.8883691335062313
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05878028149892248
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.29233671743521566
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.7926749754697084
+        }
+      },
+      "left_hip_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.7328627398396386
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.03814224744789064
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.7798997749608672
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.43786597251892084
+        }
+      },
+      "left_hip_yaw": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6722812889006298
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05009012697013327
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3047088695399371
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6248962003737688
+        }
+      },
+      "left_knee": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.45235533277715334
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.052000313073672484
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.6740881828284732
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.426875576376915
+        }
+      },
+      "left_ankle_pitch": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3999045968096235
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.05491613131577883
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.7242176717269087
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.35565200634300703
+        }
+      },
+      "left_ankle_roll": {
+        "torque": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.32983374609267035
+        },
+        "speed_vs_slew": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.03926026494014147
+        },
+        "position": {
+          "n": 1000,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.4645851168721093
+        },
+        "target_slew": {
+          "n": 999,
+          "near": 0,
+          "fraction": 0.0,
+          "peak": 0.3849717974662781
+        }
+      }
+    }
+  }
+}

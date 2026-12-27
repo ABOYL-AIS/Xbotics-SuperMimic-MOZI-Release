@@ -1,0 +1,125 @@
+{
+  "selected": 384,
+  "candidates": [
+    {
+      "step": 128,
+      "hashes": {
+        "actor.pt": "fe2bc29d197b105f6fdad8318982ebb23bef238c808b70c4db0e79943f82353c",
+        "critic.pt": "60ad99f734691afdb3bc944b06bca485a7c09517f7d9a10b5dc10991507d8fa0",
+        "world_model.pt": "25234c95468ac9dbaa4745f5141282d17360a9382c8ae7c39ef434ab0642fd55",
+        "policy.onnx": "352c9f427ea0bb8cb967ad56d9cc974e56c2c1a3beb9d025beb7eb8238e36812"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 11,
+      "mean_root_m": 0.03958508891240014
+    },
+    {
+      "step": 256,
+      "hashes": {
+        "actor.pt": "9c4c975072f3c1d6cfbcba7faa2d0cccd8e52bfdf07f47035abc22e228ac3efb",
+        "critic.pt": "0f74c6f97066ab925f9e5a4fd1ec6a9a541d24cd79a37235f12df2777528c719",
+        "world_model.pt": "2b0e5136f7abe9dfc5ed9048564579383e64d3eb92f3332b311cf676bb69eb6f",
+        "policy.onnx": "4c9df48082713997e5eac89e2fb5778cc9469e6519a5ec8b24fbab6e5d9acff4"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 9,
+      "mean_root_m": 0.054122564095430224
+    },
+    {
+      "step": 384,
+      "hashes": {
+        "actor.pt": "4662b8c1f4ce669600e494beb9ac9915c09c6d71aee8373a279d9c2c1dd44764",
+        "critic.pt": "dc39794ad8788208eee26f582808f49c710a28082af911e4f1ccdf1cda47f64a",
+        "world_model.pt": "00c29a30dec8946b970c827f34c63cc6b2772a86858136180da798f61523e6de",
+        "policy.onnx": "d5fc3530db81d38e4da9a556c176382af91820ff770594a3a44f8754523f08b8"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 12,
+      "mean_root_m": 0.04026225005537086
+    },
+    {
+      "step": 512,
+      "hashes": {
+        "actor.pt": "128289bb2b5df0a0a95c2673b5f932a1b69f5a3ede38ee02137770bd92b9a952",
+        "critic.pt": "f408fdcb73361d3096d624d0c16e8992ac59a74b606cf6c410f0eb3b62a71d72",
+        "world_model.pt": "6515c06511144d7de697706bc2984209f68a0a141366c2b74c256cc37d67a7b8",
+        "policy.onnx": "bb395bf9f6e6e9859e283c94f324524f26f3a0a162c6a6efe87cb9125758a35a"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 10,
+      "mean_root_m": 0.04631227153438281
+    },
+    {
+      "step": 640,
+      "hashes": {
+        "actor.pt": "8b8f66fb5e1119b1b2972311b8d071f6762ebd0af0a21a3b7568b72215d2a068",
+        "critic.pt": "e115d49316d469de48e423051efedd6f223d59fcd9cfaaff5af43239d3104ef7",
+        "world_model.pt": "8ae897207dd9dbf604bb85e63744d6a1bbc575fd34c943d1ee2467d2d81b5f46",
+        "policy.onnx": "ea476fce219d86a1bd0e9d57ecc1ad1a5df637e91a9312caf3376ce8c1ef2a33"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 12,
+      "mean_root_m": 0.04144985363124
+    },
+    {
+      "step": 768,
+      "hashes": {
+        "actor.pt": "cc3805f4426d6f958f4b706a74620d8aadcbf1946e04ea1c14aab2e47a30d073",
+        "critic.pt": "dbc98c3003783b1ba04a82d28015ca959ebd5e44b2fdc54e17c135e04e1357e7",
+        "world_model.pt": "366d9afe92f8f5faffe51eadf8b690948327b3544ab496d50f6537eb4c01646e",
+        "policy.onnx": "bd33b99414af612664951ab3ff8a9ce69d11dd692b8dc5438f45862932999f57"
+      },
+      "training_npz_vs_baked_max_abs": {
+        "joint_pos": 0.0,
+        "joint_vel": 0.0,
+        "body_pos_w": 0.0,
+        "body_quat_w": 5.960464477539063e-08,
+        "body_lin_vel_w": 0.0,
+        "body_ang_vel_w": 0.0
+      },
+      "survived": 15,
+      "success": 12,
+      "mean_root_m": 0.04157692219130686
+    }
+  ]
+}

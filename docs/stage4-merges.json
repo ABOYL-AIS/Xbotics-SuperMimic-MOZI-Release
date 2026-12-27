@@ -1,0 +1,38 @@
+[
+  {
+    "pr": 7,
+    "head": "e67e938b662003afbc3dbfecbd8720ceae2dea33",
+    "merge": "33f8a9850e738672ff39eb285adf314196c7a39b",
+    "merged_at": "2026-12-12T08:50:50Z"
+  },
+  {
+    "pr": 8,
+    "head": "01389904655fe68f2f9b1cb64a6d1d27dc8f51f4",
+    "merge": "118c930429e92ff621163e1f6eb7048d5cfebaf0",
+    "merged_at": "2026-12-12T08:50:57Z"
+  },
+  {
+    "pr": 9,
+    "head": "1abf1829a4f1eb542fa68a7dd7523676af3bfa0c",
+    "merge": "e1ce6a7667ee79063fe5884e058155be595fc8ac",
+    "merged_at": "2026-12-12T08:51:03Z"
+  },
+  {
+    "pr": 10,
+    "head": "96eb4a5ddff9261a40d27b194705f2d548364bb4",
+    "merge": "823c5707dbc5bd1e3e400427d7c11480335ea22f",
+    "merged_at": "2026-12-12T08:51:09Z"
+  },
+  {
+    "pr": 11,
+    "head": "886e302abd9268d7307d4c1b5b39ff5fc2d1249f",
+    "merge": "08ad4af9e42f85822818004d96edc95313be0ba1",
+    "merged_at": "2026-12-12T08:51:16Z"
+  },
+  {
+    "pr": 12,
+    "head": "14e615174fd451fcaedf88df0016951807ee847b",
+    "merge": "ceef57abf325ac091a26725870c470a914ddcd03",
+    "merged_at": "2026-12-12T08:51:22Z"
+  }
+]

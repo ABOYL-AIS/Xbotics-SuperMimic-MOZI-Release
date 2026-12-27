@@ -1,0 +1,42 @@
+[
+  {
+    "clip": "h01_walk_pose",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.28578421473503113,
+    "root_xy_path_m": 0.029988163784396386,
+    "root_turn_rad": 0.058801801764760436,
+    "sha256": "0c84136ff7aa753a4ca6b0ad0a3811d94cc6d737f4dd2207363e51dad354bc9f"
+  },
+  {
+    "clip": "h02_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.4986796379089355,
+    "root_xy_path_m": 0.16190203593604435,
+    "root_turn_rad": -0.22238829708816588,
+    "sha256": "359a1257b7b3787d7113983050a2b9e126dca11af94fccea1c8d8bdfb67ae38a"
+  },
+  {
+    "clip": "h03_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 13.089922904968262,
+    "root_xy_path_m": 0.016616765548828533,
+    "root_turn_rad": 0.008800769651218154,
+    "sha256": "08f041c4ff308b70abc0e15e362d2ed74f6e1253480b0ef01c2fcb95e66727a8"
+  },
+  {
+    "clip": "h04_run",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 6.925588130950928,
+    "root_xy_path_m": 1.0015991349231443,
+    "root_turn_rad": -2.8396052009949218,
+    "sha256": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a"
+  }
+]

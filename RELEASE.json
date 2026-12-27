@@ -1,0 +1,147 @@
+{
+  "added": [
+    "RELEASE.json",
+    "verify_release.sh"
+  ],
+  "adjusted_sha256": {
+    "README.md": {
+      "release": "773d6a1e86ec07d84725957b012f425eca4610e75938f14cbefb6c8a7835d307",
+      "source": "ad6ac93b2d0f89b5809a33a857e52ee82f8dfe37fb8d71a505c92ed05e26afc5"
+    },
+    "docs/E1_MOZI.md": {
+      "release": "65d7826c739e323e2d0253e1ac51a663d12736903d451082d98a180db9083a41",
+      "source": "a9c7a1888675c75926fd6f233fd3d925408da52b7e8490b9ef5a1dacf089279e"
+    },
+    "docs/E2_MOZI.md": {
+      "release": "f70f07d3c36a7dd341d2a8336bd91f396f3c9b644b8497000a07311bd8a720a9",
+      "source": "ec5dfc5a31912ec9fabc104445b24febf759fdced06645a05a229cfa16e234cc"
+    },
+    "docs/E3_MOZI.md": {
+      "release": "0e36610839f1c5a8bd9e2417a5358f3b7a4ef8f337cb47fc96672c252f16a7cd",
+      "source": "174172e7e5e109e905f75b95660303bf15f04785d7d9c3e2c5e46adb3d9e3628"
+    },
+    "docs/E4_MOZI.md": {
+      "release": "62f0ba937a5f6dcac2dfd08c8b023cb75c16f7c96282e2fa3aeb3ea1ddb7fd8a",
+      "source": "060e614862e94019b908a4421f02ece64a481da933cb5e5789ac568646a38437"
+    },
+    "docs/E5_MOZI.md": {
+      "release": "13a120611d95d9e029b273c2ec7a5c836098c08c2464a150e3df001d815cfd31",
+      "source": "0e03fbafeda5493d4f24146c91ebaa970fcfb46e09497e84e6ef61243bbc703a"
+    },
+    "docs/E6_MOZI.md": {
+      "release": "74b4d8e23583244261e11a8203f5761829829904eebddad900f4ed04143702d6",
+      "source": "e987c2b889c8f8acaee52b9bf35b253b7f2b8d8507cd3d8dca3998a4c2fd6730"
+    },
+    "docs/E7_MOZI.md": {
+      "release": "cbf0c2954139b87b0888503962f3b33a8c1b2833cee10612b9ea9a3d9ba3a3d8",
+      "source": "d7bf0f758e060c8509a37d7006f3c1c48244e3f2023810973735e7dfc6b8badf"
+    },
+    "eval/records/e1/git_commit.txt": {
+      "release": "162f9ed58d26d171c939f8e8497d5fcdae6f5c358ecd80e8f0526a657541966a",
+      "source": "028b4fa8a7920a2428ab1d04cd848119c32f4de050cd2bcdfc5e1082bd549c8a"
+    },
+    "eval/records/e2/git_commit.txt": {
+      "release": "af027170b055a6ad60080b6450ca21330bc9c8f1c4e685d1d88d9fb56c1b62e5",
+      "source": "43e2de2bda51fea79607a8348961abe7260ffc2e2252fcaca1b8b0ee1adfe9fa"
+    },
+    "eval/records/e3/git_commit.txt": {
+      "release": "669bd1c4fd555b1087966e1a2501bcdbae93d26202499c4d648283bf7407c92d",
+      "source": "6fde304682c489cdf6d01747472eef60d293c3ffcf8acf47a040bd6bee000487"
+    },
+    "eval/records/e4/git_commit.txt": {
+      "release": "fde3a45ec18c4fca74d6eef5d394092fdf7ed5242d8bf55ff462f5b9678931eb",
+      "source": "198dbe3b4ebdd9194e1f2c127c09200bc1d4e58fcfecc2c302b2424503c926bc"
+    },
+    "eval/records/e5/git_commit.txt": {
+      "release": "fb40442df52b6bf5d2eac2044ac32fe50a36969dc8b31f8b8ac8e16960fbce9b",
+      "source": "e990c91e0ebf3f742a336d85bad0c3df284603abfc47ca6d1685c551e5ad3e6d"
+    },
+    "eval/records/e6/git_commit.txt": {
+      "release": "ff7d31898fab1d830ca7cdc8f37e4bf53c74bf9b69a056a55934c0f9f488f479",
+      "source": "5de0273820e3c5d440af0a4b657f6d4a33229559ad2b676bc59ef86570c90bc4"
+    },
+    "eval/records/e7/git_commit.txt": {
+      "release": "f8527b6e309dd18bfde60cabeb5fb76f75d3f979267da1cc330103fc34e8375b",
+      "source": "7b1c5c0ce7436feaa9e61f47db3dd66f050767d55ffdf89cab448e7ea0f4fcf3"
+    },
+    "eval/records/final-e7/manifest.sha256": {
+      "release": "aa4feb2d3320ff842e21ee832cfdf1103ccd8543726a4de9e65a08ad807bf79a",
+      "source": "df8356ff73456c9b7d8eff11db0304e1afa9c5ed8ec90528471afed39fffce4f"
+    },
+    "eval/wp3_table.py": {
+      "release": "eec175b5d82ede52c5594eab99fe95e5ad19c4bf7d4c44d463ee9525d57edbe9",
+      "source": "c48a72bfab505a4d6a3a3dfb2b48950b9c69ef4f5a9c686aaa19011f894ae542"
+    },
+    "notebooks/e1_colab.ipynb": {
+      "release": "bf5a9028f2f2a248aad5f1be7f83b53c9d5ef444f7a307bac06f6dd5abc0e479",
+      "source": "558d1a73bc5bd35d3fbfa98d7c2ffca3b462cb5d2cf616d547815a35ff3889bd"
+    },
+    "science/README.md": {
+      "release": "e2e20bf0ae256e5fcc2995252f4a5e2ee64c7b93ee6d190b4c2d3dd673d16e80",
+      "source": "ab4448383c83265205aa48540f97dee1dc40993bf9c1a993586ccd5b052b2df9"
+    },
+    "science/chain.py": {
+      "release": "b7007086e2ddcf387928edd28e6eeda17e134a087568efa8ee8552c8699360d7",
+      "source": "2c8df1d0279abeae32affc9949557717c81cef38b43b2b302ceb468fb82df0c6"
+    },
+    "science/enqueue.py": {
+      "release": "564b878cf7496862b14c0a0564a9b7460d57c23b06f48504e1bbfe761623724c",
+      "source": "9811bf83e8b5f22f1cc82900f43d46fc13a739c74b6d9ad514434b636cc0a5bb"
+    },
+    "science/gc.py": {
+      "release": "252ef3532f90c6b3b331cbda38741f0b493a654f835645209e50b7b46059be06",
+      "source": "f4d1f9c31de8884d146447cc6cda09dcc130e38787e30b346e671669a123461c"
+    },
+    "science/job.sh": {
+      "release": "3d56a002d83edcc9105a3f394a16d7449d09752b3b485246e5922f9bfe86bf33",
+      "source": "d4df2b9aaebae3819a2f4f637fb46c18d10734bdddba9733631d3c4cce17d5f8"
+    },
+    "science/stage.sh": {
+      "release": "4b96e854a3e013c91385672b9c1558a5e53c99fe4573a3e4aec9bc85d4ab6250",
+      "source": "7dfe38b372b215b1b3356c5baa1d4908f9fdc35e1407c07e66116037657250a1"
+    },
+    "scripts/e1_matrix.sh": {
+      "release": "e3729ac3621de2391f97bc7f5162ec32804edbd13a99399747c4270ee0e80399",
+      "source": "9c3c1e239ab46fe8f5ab8609c816b25d6a2943db5742815a5e21d34ed3e16595"
+    },
+    "scripts/e2_cold.py": {
+      "release": "4cf27bd7ebda058d593397faf518712acea189ee9e48536cff4ddaa330d3f79c",
+      "source": "61ceece977e7347c0d8dde148b9eec84ccab1b23b776f72375e28d8253460ac6"
+    },
+    "scripts/e2_matrix.py": {
+      "release": "bc93764b18859a1a2fd2b9755629dd39c3e53170acc896a15c3edcd600222b41",
+      "source": "61c106bccefbae07ee5b246ba79f882906373dd061de498c8d5f7a5ea7d03558"
+    },
+    "scripts/e3_probe.py": {
+      "release": "00bca84d78bd894f637a6cc554b061b959dd9c7d9b0689f52444d0c655609d40",
+      "source": "17eea7ae9d71d9c7c800adba729d2f9bde6d13c3e72fe7b392f0effea4d84974"
+    },
+    "scripts/run_final.sh": {
+      "release": "fd0dfcbbb4f24d3722c1d91d2e4c2b7f4c3a71d6c9cd7676f1c85a31efa9bc79",
+      "source": "66bbd1e53c965ff7100e287bd18a945483cdb981d583626f402a23bac2ae9b63"
+    },
+    "scripts/run_stage3.sh": {
+      "release": "91c80ada5bde95d21b5935d73ff00e4a83fe81442cebbe15361e04e99fa376ca",
+      "source": "c2dd96cc708828d912b70559e09b42b6878b3e5e138ae703b0e4c71c9f63e3c6"
+    },
+    "scripts/run_wp3.sh": {
+      "release": "c45311c0e99c2ba5c13389cc99eda12ebd6fd7fde8ad95df675c754b9af93be7",
+      "source": "cf207b88ac2161cfbbc29127798e9ce92541d8c8e0fae76c14a1a410584f8c77"
+    },
+    "scripts/run_wp4.sh": {
+      "release": "d580d83ade3945cb32cedc3600143fd12f9d574c9d54f7191ef0ba6fd55ce78f",
+      "source": "8d7e4c26eae21089f6f72ae171d01197377a27b1230c2a35384d9e03beaf09e9"
+    },
+    "scripts/test_e1_drive.py": {
+      "release": "d36cadd7a0019e1dd4d2599963892425e86362eb47fea882658647afcf11e227",
+      "source": "881e4a8488a28c49f8b3ba21777c00a93c2672a94ff89b824fa4a5823ad1ca70"
+    }
+  },
+  "baseline": "db3a208",
+  "benchmark": "d9c5c66",
+  "integration": "842e983",
+  "science_evidence_tree": "fef9e24640b05df2446f6a399dbe6669b0f57da0",
+  "snapshot": "MOZI-2026-12-27",
+  "source_files": 899,
+  "source_tree": "d3ddc9db1011e716aa602839df167a197d78f785"
+}

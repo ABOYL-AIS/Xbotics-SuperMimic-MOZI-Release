@@ -1,0 +1,15 @@
+{
+  "run_revision": "1ae55bd9939282d79a3e479e717859c6aa90f33f",
+  "base": "ceef57abf325ac091a26725870c470a914ddcd03",
+  "scope": "Stage-4 PR payloads including uncompressed gzip logs, excluding this scan receipt",
+  "files_scanned": 31,
+  "checks": [
+    "personal absolute paths",
+    "private IPv4 addresses",
+    "private keys",
+    "common bearer token patterns",
+    "quoted secret assignments",
+    "weights, references and video extensions"
+  ],
+  "findings": 0
+}

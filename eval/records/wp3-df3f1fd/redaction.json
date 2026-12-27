@@ -1,0 +1,22 @@
+{
+  "base": "13e13936c1cbd20c56ac87f4863b86371d721a3f",
+  "tracked_excluding_receipt": 213,
+  "changes_excluding_receipt": 14,
+  "gzip_expanded": 40,
+  "media": [
+    "master and preview metadata",
+    "preview and both JPEG attachments"
+  ],
+  "checks": [
+    "tokens",
+    "secret assignments",
+    "private keys",
+    "private IPv4",
+    "personal paths",
+    "untracked heavy artifacts excluded from PR"
+  ],
+  "reviewed_false_positives": [
+    "Pinned nvidia-curand-cu12 package version in configs/stage1-requirements.txt matches IPv4 pattern"
+  ],
+  "findings": 0
+}

@@ -1,0 +1,114 @@
+{
+  "training_sha256": "69c91272c560686989eba18fad03366937f0bc767bf15ead82427aab05c41450",
+  "heldout_sha256": "7cbdcf682aba865805ee5b092519a46d352c4e4feaebfa239a5c3d8edfe8304e",
+  "archive_sha256": "ea918082b500a5d158e9d3aa39039df04cd42e25f5c02fe8f7e88e8e9365a977",
+  "training": [
+    {
+      "clip": "01_stand",
+      "source": "walk1_subject1.bvh",
+      "subject": "1",
+      "first_frame": 0,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "4c9d591f323ffa660d9de6ef20c5d7077e66b2102a009feedf01afa22a6fbc73",
+      "npz_sha256": "5d82e5696062e4e171848552367fbd2e11ac7cd15b7ff4763a529fa65abaf363",
+      "trajectory_sha256": "4f426c241204eacb9599ad4005e2e42306faa8359a27c4505e6e942c2735defb"
+    },
+    {
+      "clip": "02_slow_walk",
+      "source": "walk1_subject5.bvh",
+      "subject": "5",
+      "first_frame": 3390,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "9e6bb69dfbb96469b33f8feed64c547521693151126b1fda4a20475354002521",
+      "npz_sha256": "1e7fd2db4eaa9b83e643bc5480f5e79b01fe721a3214c6e18b520205244b0b0d",
+      "trajectory_sha256": "b2d29f24d9b83a78a5b17f29f34e0ba83eb56700c9bf20bde617c30d8bf8a510"
+    },
+    {
+      "clip": "03_left_turn",
+      "source": "walk1_subject1.bvh",
+      "subject": "1",
+      "first_frame": 630,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "4c9d591f323ffa660d9de6ef20c5d7077e66b2102a009feedf01afa22a6fbc73",
+      "npz_sha256": "01a840d55f8d5c131e1c9ab1a99988870638f38af5c2eaf53d7b94f0247a81df",
+      "trajectory_sha256": "fde4d1c922ff78227efd9bacc797dd6a228641dbb5c00b1a5d1a04002f61f90b"
+    },
+    {
+      "clip": "04_arm_gesture",
+      "source": "multipleActions1_subject1.bvh",
+      "subject": "1",
+      "first_frame": 120,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "aa6afeaf98babe3e9a2c9bd3fcdc9228c9871eb8b8e3386dddea92b77ad1bdb4",
+      "npz_sha256": "8774b19fd0584daf915a4d59b65a5e1f2ead1b9f3299b5db26d615ff2e813341",
+      "trajectory_sha256": "5ce65ab9e0758fb67a65b00016ef21eba829a666abdd97e774867f8c9a32b28c"
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "source": "dance2_subject2.bvh",
+      "subject": "2",
+      "first_frame": 150,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "c7d6d108ce6d7fb3c67c5c0c74c1db78643e5c0555ff8dad1375bcf135ad4358",
+      "npz_sha256": "af8e3999a03b649d35316e602cbdac885acd841e604b20c09681c9df1e9221ed",
+      "trajectory_sha256": "a9864702d8d605ec67fb2d6aa7e290096c83ad528c78b7f8709e221e44dbc5d1"
+    },
+    {
+      "clip": "06_walk",
+      "source": "walk2_subject1.bvh",
+      "subject": "1",
+      "first_frame": 1350,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "8a19bcd8d476c40de3af7d8764d7b4ca42636c1704421e40ef025490197c343c",
+      "npz_sha256": "f26ee44f7e6309c030e03dd2e644620f9e3019cd818bd3ce722635d66ef65ac2",
+      "trajectory_sha256": "a7f3dcf5774a624b4e8d2c0183b264da991dc665e22a7e7a05158eb8aef948f5"
+    },
+    {
+      "clip": "07_walk",
+      "source": "walk3_subject2.bvh",
+      "subject": "2",
+      "first_frame": 900,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "8771962be56019ae9a2266f2bdf5052334f0f22c598e85f776a0af8ee3f81614",
+      "npz_sha256": "f47719f61b0d313e410440397884d64f688095617426537782c41ecad56b6d87",
+      "trajectory_sha256": "865467a3c72984170bb683fa3d6ef68ba34108116067a10be13dad3ab5b03392"
+    },
+    {
+      "clip": "08_turn",
+      "source": "walk3_subject5.bvh",
+      "subject": "5",
+      "first_frame": 2611,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "393930b26932d7b3cdf8f949cd735661d1e1975abd5f169f9e575a0575e0eeaf",
+      "npz_sha256": "d859a2948799d3f4c3d594b4d856115e02e800e891525c8999ddae9b00e54553",
+      "trajectory_sha256": "f0542b831a8dccac5a3899f2ab9c90211f680eb6c93ae926d4b1300e0bf31c83"
+    },
+    {
+      "clip": "09_stride",
+      "source": "walk1_subject2.bvh",
+      "subject": "2",
+      "first_frame": 1350,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "d6f910fa34c31e657ecedb4088cf140fdccb61c5a432633345ccf93933dfc083",
+      "npz_sha256": "0d6e10516b7ee3e2de964bd136a56587d4f3d80a6e79735cf8ef554c8cd6dfd3",
+      "trajectory_sha256": "26a0e5af3c7f1bf29b274348513eaeea53ef558e6cf2649aadd8f803cc3cb0fd"
+    },
+    {
+      "clip": "10_dance",
+      "source": "dance1_subject2.bvh",
+      "subject": "2",
+      "first_frame": 540,
+      "source_seconds": 2,
+      "raw_bvh_sha256": "4f15d0b1caac72f9e58745f5ab9183d7dc051dd6fcdc4e1bd90af128b8cfab4d",
+      "npz_sha256": "5678fd3ff9e19ee2695d7c073bf10ef051b3f759f38253bc5eb2ae75f22acb7a",
+      "trajectory_sha256": "1f11e6a54b3f67dce234a19b7c5a891ad2eb7ddb4fd69564ad3e6d1c52332f96"
+    }
+  ],
+  "overlap": {
+    "subject": [],
+    "source": [],
+    "raw_bvh_sha256": [],
+    "npz_sha256": [],
+    "trajectory_sha256": []
+  }
+}

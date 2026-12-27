@@ -1,0 +1,239 @@
+{
+  "policy_sha256": "ea476fce219d86a1bd0e9d57ecc1ad1a5df637e91a9312caf3376ce8c1ef2a33",
+  "config_sha256": "aa05463321c87eb7a608d93d81b295b271891b8b56395f82b928e8f7fc4464e5",
+  "rules": {
+    "delay_ms": [
+      16,
+      24,
+      32
+    ],
+    "min_height_m": 0.12,
+    "min_upright_cosine": 0.5,
+    "success_joint_rmse_rad": 0.3,
+    "success_root_rmse_m": 0.08
+  },
+  "clips": [
+    {
+      "clip": "01_stand",
+      "trials": 3,
+      "successes": 3,
+      "survivors": 3,
+      "success_rate": 1.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.2185017352823011,
+      "root_position_rmse_m": 0.014839983113918284,
+      "root_rotation_rmse_rad": 0.0849276058102948
+    },
+    {
+      "clip": "02_slow_walk",
+      "trials": 3,
+      "successes": 0,
+      "survivors": 3,
+      "success_rate": 0.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.323080780709747,
+      "root_position_rmse_m": 0.08867065818231826,
+      "root_rotation_rmse_rad": 0.7876012931407064
+    },
+    {
+      "clip": "03_left_turn",
+      "trials": 3,
+      "successes": 3,
+      "survivors": 3,
+      "success_rate": 1.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.27421475811932244,
+      "root_position_rmse_m": 0.07397986318904633,
+      "root_rotation_rmse_rad": 0.35469403984168746
+    },
+    {
+      "clip": "04_arm_gesture",
+      "trials": 3,
+      "successes": 3,
+      "survivors": 3,
+      "success_rate": 1.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.22091917399903835,
+      "root_position_rmse_m": 0.015962410110388126,
+      "root_rotation_rmse_rad": 0.15144640661794817
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "trials": 3,
+      "successes": 3,
+      "survivors": 3,
+      "success_rate": 1.0,
+      "survival_rate": 1.0,
+      "joint_rmse_rad": 0.2788918727893998,
+      "root_position_rmse_m": 0.014026644901744559,
+      "root_rotation_rmse_rad": 0.0583879741211812
+    }
+  ],
+  "trials": [
+    {
+      "clip": "01_stand",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.2194282134042269,
+      "root_position_rmse_m": 0.013770148694696227,
+      "root_rotation_rmse_rad": 0.09531953298652862
+    },
+    {
+      "clip": "01_stand",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.21841967275680327,
+      "root_position_rmse_m": 0.016973030238396174,
+      "root_rotation_rmse_rad": 0.07891739504188056
+    },
+    {
+      "clip": "01_stand",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.21765369438438303,
+      "root_position_rmse_m": 0.013526808415756623,
+      "root_rotation_rmse_rad": 0.07952563157272195
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3231537233435717,
+      "root_position_rmse_m": 0.08660199686303396,
+      "root_rotation_rmse_rad": 0.7998598198008635
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.3233921124791897,
+      "root_position_rmse_m": 0.09134315833086099,
+      "root_rotation_rmse_rad": 0.7750506076645527
+    },
+    {
+      "clip": "02_slow_walk",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": false,
+      "joint_rmse_rad": 0.32269611907720913,
+      "root_position_rmse_m": 0.08799987745977199,
+      "root_rotation_rmse_rad": 0.7876980481743473
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.27490146657415926,
+      "root_position_rmse_m": 0.0703337744368315,
+      "root_rotation_rmse_rad": 0.3390689710084987
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.273901395909053,
+      "root_position_rmse_m": 0.07482499943526057,
+      "root_rotation_rmse_rad": 0.35786617691437694
+    },
+    {
+      "clip": "03_left_turn",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.2738401170496466,
+      "root_position_rmse_m": 0.07663837227781002,
+      "root_rotation_rmse_rad": 0.36658916789449125
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.22162619583316642,
+      "root_position_rmse_m": 0.01680392704247612,
+      "root_rotation_rmse_rad": 0.16601563675442874
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.22064460793445104,
+      "root_position_rmse_m": 0.013717354060367103,
+      "root_rotation_rmse_rad": 0.14410747904200633
+    },
+    {
+      "clip": "04_arm_gesture",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.22048498958256435,
+      "root_position_rmse_m": 0.01714228231975932,
+      "root_rotation_rmse_rad": 0.1431079490092915
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 16,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.28002721847477763,
+      "root_position_rmse_m": 0.013872939082196212,
+      "root_rotation_rmse_rad": 0.06478204790751171
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 24,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.2785906076862371,
+      "root_position_rmse_m": 0.014404717513398583,
+      "root_rotation_rmse_rad": 0.05997534603710956
+    },
+    {
+      "clip": "05_upper_body_dance",
+      "delay_ms": 32,
+      "steps": 200,
+      "first_fall_step": null,
+      "survived": true,
+      "success": true,
+      "joint_rmse_rad": 0.278054060114627,
+      "root_position_rmse_m": 0.01379441829798455,
+      "root_rotation_rmse_rad": 0.04933265351230361
+    }
+  ]
+}

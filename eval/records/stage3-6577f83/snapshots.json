@@ -1,0 +1,91 @@
+{
+  "frozen_onnx_sha256": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+  "snapshots": {
+    "warm/checkpoints/iter0000": {
+      "sha256": {
+        "actor.pt": "e12894e1d272fb6a427310c03a12a51ef363aadc7dffbbceaea553f404e784d6",
+        "critic.pt": "b803d686b0f4c63a64fd8abf6073ae181fc5a52fb9e7d2d5f70734137b3f4c09",
+        "world_model.pt": "ce6df5e22b3135da69e39f6a8b06d77d5a1368f7adea45a5c9ddaa344bd80878",
+        "policy.onnx": "f6476dcfb2b91d5d73ccb56d700e0948076ce270d016834150c36cba328349a3"
+      },
+      "changed_initializers": []
+    },
+    "warm/checkpoints/iter0256": {
+      "sha256": {
+        "actor.pt": "e12894e1d272fb6a427310c03a12a51ef363aadc7dffbbceaea553f404e784d6",
+        "critic.pt": "c6cb51fa044a768528d0ec37c5048a54c0e018d0ff8f501a5df8774b0b52eb9c",
+        "world_model.pt": "49a350068c3322c531c981b1ee39426cb7120588d3a4842a27256998b7132251",
+        "policy.onnx": "f6476dcfb2b91d5d73ccb56d700e0948076ce270d016834150c36cba328349a3"
+      },
+      "changed_initializers": []
+    },
+    "tune/checkpoints/iter0256": {
+      "sha256": {
+        "actor.pt": "6dcfaf6b0feef88a6d3ff24ccd96b7fdf284acb6087b2a4c1b00ba17edeec23c",
+        "critic.pt": "ae1bed19ac1ab11d7b0cd70275a41540ebd22fa2c40e11d14d6018d45e93f827",
+        "world_model.pt": "a9e1ef7349fe3e9c32f15ca8d2c5afac9c20332f7c27da96c778fcedea1d3a92",
+        "policy.onnx": "f8446ea0ddc61680dc7e04795fef57cbe8a4cb8af71b0672bd651815e1288147"
+      },
+      "changed_initializers": [
+        "actor.decoder.0.bias",
+        "actor.decoder.0.weight",
+        "actor.decoder.1.bias",
+        "actor.decoder.1.weight",
+        "actor.decoder.3.bias",
+        "actor.decoder.3.weight",
+        "actor.decoder.4.bias",
+        "actor.decoder.4.weight",
+        "actor.decoder.6.bias",
+        "actor.decoder.6.weight",
+        "actor.encoder.0.bias",
+        "actor.encoder.0.weight",
+        "actor.encoder.1.bias",
+        "actor.encoder.1.weight",
+        "actor.encoder.3.bias",
+        "actor.encoder.3.weight",
+        "actor.encoder.4.bias",
+        "actor.encoder.4.weight",
+        "actor.encoder.6.bias",
+        "actor.encoder.6.weight",
+        "actor.history_encoder.0.bias",
+        "actor.history_encoder.0.weight",
+        "actor.history_encoder.1.bias",
+        "actor.history_encoder.1.weight"
+      ]
+    },
+    "tune/checkpoints/iter0512": {
+      "sha256": {
+        "actor.pt": "0752270205c79f71c665a0a12096d5f3d1995d8271bd83faea12b3a96d6e5f86",
+        "critic.pt": "86d8f95d0b87e4e518df08806d498fe5db9cb3802b03e57a3bcdfa44b449882c",
+        "world_model.pt": "be42ccef94dac0fd1f73620543e1dd8f5cd89d55f17747d3e6e7e7020cdb147e",
+        "policy.onnx": "2182c50383c68f6cf8a4715c78ae89063d94ebed9ebd236957f3937bff29a5a6"
+      },
+      "changed_initializers": [
+        "actor.decoder.0.bias",
+        "actor.decoder.0.weight",
+        "actor.decoder.1.bias",
+        "actor.decoder.1.weight",
+        "actor.decoder.3.bias",
+        "actor.decoder.3.weight",
+        "actor.decoder.4.bias",
+        "actor.decoder.4.weight",
+        "actor.decoder.6.bias",
+        "actor.decoder.6.weight",
+        "actor.encoder.0.bias",
+        "actor.encoder.0.weight",
+        "actor.encoder.1.bias",
+        "actor.encoder.1.weight",
+        "actor.encoder.3.bias",
+        "actor.encoder.3.weight",
+        "actor.encoder.4.bias",
+        "actor.encoder.4.weight",
+        "actor.encoder.6.bias",
+        "actor.encoder.6.weight",
+        "actor.history_encoder.0.bias",
+        "actor.history_encoder.0.weight",
+        "actor.history_encoder.1.bias",
+        "actor.history_encoder.1.weight"
+      ]
+    }
+  }
+}

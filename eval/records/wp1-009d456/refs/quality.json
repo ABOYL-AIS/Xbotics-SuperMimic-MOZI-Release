@@ -1,0 +1,38 @@
+[
+  {
+    "clip": "arm_circles",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.603649854660034,
+    "root_xy_path_m": 0.012594415921198303,
+    "root_turn_rad": -0.028938877823062096,
+    "sha256": "577e35797b4c97b026a76f974af77c7606a55af126f0c4e2840facaf8bffd81c",
+    "export_violations": 0,
+    "max_range_rad": 0.8405219912528992
+  },
+  {
+    "clip": "trunk_circles",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 1.4629385471343994,
+    "root_xy_path_m": 0.05414453093181715,
+    "root_turn_rad": -0.07230292616502085,
+    "sha256": "b89e1a087bb28b587419361174a537ea9b6d775ab8b301054721674e5aaed6e5",
+    "export_violations": 0,
+    "max_range_rad": 0.4585055708885193
+  },
+  {
+    "clip": "single_leg",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 11.606193542480469,
+    "root_xy_path_m": 0.07291374493905631,
+    "root_turn_rad": 0.018401604394390647,
+    "sha256": "b63ca4e2fc209180151a966a8a88fe3b00be38cf5a66e0cb99ba3bb5c8714b45",
+    "export_violations": 0,
+    "max_range_rad": 1.2138886451721191
+  }
+]

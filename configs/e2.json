@@ -1,0 +1,225 @@
+{
+  "extra": [
+    {
+      "id": "06_walk",
+      "source": "walk1_subject2.bvh",
+      "first_frame": 7575,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.45,
+      "arms": 0.33,
+      "root_scale": 0.105,
+      "yaw_gain": 1
+    },
+    {
+      "id": "07_walk",
+      "source": "walk2_subject1.bvh",
+      "first_frame": 4605,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.52,
+      "arms": 0.35,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "08_walk_turn",
+      "source": "walk3_subject5.bvh",
+      "first_frame": 1110,
+      "source_seconds": 3,
+      "speed": 0.75,
+      "legs": 0.5,
+      "arms": 0.34,
+      "root_scale": 0.115,
+      "yaw_gain": 0.75
+    },
+    {
+      "id": "09_walk",
+      "source": "walk3_subject2.bvh",
+      "first_frame": 2580,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.52,
+      "arms": 0.35,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "10_turn",
+      "source": "walk4_subject1.bvh",
+      "first_frame": 4755,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.46,
+      "arms": 0.32,
+      "root_scale": 0.11,
+      "yaw_gain": 0.7
+    },
+    {
+      "id": "11_turn",
+      "source": "walk3_subject1.bvh",
+      "first_frame": 7185,
+      "source_seconds": 3,
+      "speed": 0.75,
+      "legs": 0.52,
+      "arms": 0.35,
+      "root_scale": 0.115,
+      "yaw_gain": 0.8
+    },
+    {
+      "id": "12_dance",
+      "source": "dance1_subject1.bvh",
+      "first_frame": 270,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.24,
+      "arms": 0.52,
+      "root_scale": 0.055,
+      "yaw_gain": 0.45
+    },
+    {
+      "id": "13_dance",
+      "source": "dance1_subject2.bvh",
+      "first_frame": 1455,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.24,
+      "arms": 0.52,
+      "root_scale": 0.055,
+      "yaw_gain": 0.45
+    },
+    {
+      "id": "14_dance",
+      "source": "dance2_subject1.bvh",
+      "first_frame": 2415,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.27,
+      "arms": 0.56,
+      "root_scale": 0.06,
+      "yaw_gain": 0.5
+    },
+    {
+      "id": "15_dance",
+      "source": "dance2_subject2.bvh",
+      "first_frame": 1380,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.24,
+      "arms": 0.52,
+      "root_scale": 0.055,
+      "yaw_gain": 0.45
+    },
+    {
+      "id": "16_dance",
+      "source": "dance2_subject5.bvh",
+      "first_frame": 5775,
+      "source_seconds": 3,
+      "speed": 0.75,
+      "legs": 0.3,
+      "arms": 0.55,
+      "root_scale": 0.065,
+      "yaw_gain": 0.55
+    },
+    {
+      "id": "17_jog",
+      "source": "run1_subject2.bvh",
+      "first_frame": 5400,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.54,
+      "arms": 0.45,
+      "root_scale": 0.1,
+      "yaw_gain": 0.8
+    },
+    {
+      "id": "18_jog",
+      "source": "run1_subject5.bvh",
+      "first_frame": 3705,
+      "source_seconds": 3,
+      "speed": 0.75,
+      "legs": 0.58,
+      "arms": 0.48,
+      "root_scale": 0.105,
+      "yaw_gain": 0.85
+    },
+    {
+      "id": "19_run_turn",
+      "source": "run2_subject1.bvh",
+      "first_frame": 1290,
+      "source_seconds": 4,
+      "speed": 1.0,
+      "legs": 0.65,
+      "arms": 0.55,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "20_run_turn",
+      "source": "run1_subject2.bvh",
+      "first_frame": 5880,
+      "source_seconds": 4,
+      "speed": 1.0,
+      "legs": 0.65,
+      "arms": 0.55,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "21_run_turn",
+      "source": "run1_subject5.bvh",
+      "first_frame": 6600,
+      "source_seconds": 4,
+      "speed": 1.0,
+      "legs": 0.62,
+      "arms": 0.52,
+      "root_scale": 0.11,
+      "yaw_gain": 0.9
+    },
+    {
+      "id": "22_balance",
+      "source": "pushAndStumble1_subject2.bvh",
+      "first_frame": 1275,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.35,
+      "arms": 0.4,
+      "root_scale": 0.085,
+      "yaw_gain": 0.6
+    },
+    {
+      "id": "23_balance",
+      "source": "pushAndStumble1_subject5.bvh",
+      "first_frame": 1920,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.36,
+      "arms": 0.44,
+      "root_scale": 0.09,
+      "yaw_gain": 0.55
+    }
+  ],
+  "seeds": [
+    42,
+    123
+  ],
+  "steps": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000
+  ],
+  "priority": [
+    "survived desc",
+    "success desc",
+    "slow_cm desc",
+    "root_m asc",
+    "step asc"
+  ]
+}

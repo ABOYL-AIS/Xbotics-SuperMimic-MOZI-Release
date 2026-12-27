@@ -1,0 +1,24 @@
+{
+  "mozi_revision": "db66e771ed8fef0f0d43f0baf0d59b09a45539a8",
+  "upstream_video_entries": [
+    "tools/sample_motion/TikTok.mp4",
+    "tools/sample_motion/gouxiong_duosuomao.mp4",
+    "tools/sample_motion/langzi_tiqiu.mp4",
+    "tools/sample_motion/popping_dance.mp4",
+    "tools/sample_motion/shanshenbu.mp4",
+    "tools/sample_motion/tieshankao.mp4",
+    "tools/sample_motion/yaotou_huangnao.mp4"
+  ],
+  "frozen_loader_error": "ModuleNotFoundError: No module named 'cv2'",
+  "frozen_modules": {
+    "cv2": false,
+    "hmr4d": false,
+    "smplx": false
+  },
+  "weight_files_in_project_cache_or_configured_dirs": {
+    "gvhmr_siga24_release.ckpt": false,
+    "epoch=10-step=25000.ckpt": false,
+    "vitpose-h-multi-coco.pth": false
+  },
+  "human_video_trials": 0
+}

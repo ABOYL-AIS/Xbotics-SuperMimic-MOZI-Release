@@ -1,0 +1,28 @@
+{
+  "clip": "probe",
+  "delay_ms": 24,
+  "steps": 200,
+  "first_fall_step": null,
+  "survived": true,
+  "success": false,
+  "joint_rmse_rad": 0.20039017606197382,
+  "root_position_rmse_m": 0.6168543504029872,
+  "root_rotation_rmse_rad": 1.9518551223061922,
+  "policy": "415f353cc4666b6a83dd69c17f00f8f5278d80d7506e46fd6de2eac53e1eb954",
+  "target_cm": 79.62028504440804,
+  "world_cm": 3.7178696412950547,
+  "mass_kg": 1.1109993599999999,
+  "config": {
+    "id": "probe",
+    "source": "run2_subject1.bvh",
+    "first_frame": 1290,
+    "source_seconds": 4,
+    "speed": 1.0,
+    "legs": 0.65,
+    "arms": 0.55,
+    "root_scale": 0.135,
+    "yaw_gain": 1
+  },
+  "iteration": 2000,
+  "seed": 42
+}

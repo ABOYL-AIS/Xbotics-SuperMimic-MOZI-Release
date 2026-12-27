@@ -1,0 +1,15 @@
+Motphys profiler initialized: disabled
+aiming2_subject5 15285
+dance2_subject5 11283
+fallAndGetUp1_subject5 8410
+fight1_subject5 12243
+ground1_subject5 7902
+jumps1_subject5 12222
+obstacles1_subject5 8983
+obstacles2_subject5 12203
+obstacles6_subject5 12583
+pushAndStumble1_subject5 11333
+run1_subject5 11890
+walk1_subject5 13065
+walk3_subject5 12330
+PASS 130 pairs 2994640 endpoints

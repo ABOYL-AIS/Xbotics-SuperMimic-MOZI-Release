@@ -1,0 +1,179 @@
+[
+  {
+    "name": "intro",
+    "first": 0,
+    "count": 350,
+    "seconds": 7
+  },
+  {
+    "name": "map",
+    "first": 350,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "contact",
+    "first": 750,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "protocol",
+    "first": 1150,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "turn",
+    "first": 1550,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 106,
+    "first_fall": {
+      "mj": null,
+      "mx": null
+    },
+    "repeats": 1
+  },
+  {
+    "name": "arms",
+    "first": 1750,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 150,
+    "first_fall": {
+      "mj": null,
+      "mx": null
+    },
+    "repeats": 1
+  },
+  {
+    "name": "dance",
+    "first": 1950,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 200,
+    "first_fall": {
+      "mj": null,
+      "mx": null
+    },
+    "repeats": 1
+  },
+  {
+    "name": "base",
+    "first": 2150,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "held",
+    "first": 2550,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "walk",
+    "first": 2950,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 159,
+    "first_fall": {
+      "mj": null,
+      "mx": null
+    },
+    "repeats": 1
+  },
+  {
+    "name": "run",
+    "first": 3150,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 184,
+    "first_fall": {
+      "mj": 57,
+      "mx": 44
+    },
+    "repeats": 1
+  },
+  {
+    "name": "slow",
+    "first": 3350,
+    "count": 400,
+    "seconds": 8,
+    "peak_step": 184,
+    "first_fall": {
+      "mj": 57,
+      "mx": 44
+    },
+    "repeats": 4
+  },
+  {
+    "name": "v2",
+    "first": 3750,
+    "count": 200,
+    "seconds": 4,
+    "peak_step": 184,
+    "first_fall": {
+      "mj": null,
+      "mx": null
+    },
+    "repeats": 1
+  },
+  {
+    "name": "choice",
+    "first": 3950,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "human",
+    "first": 4350,
+    "count": 400,
+    "seconds": 8
+  },
+  {
+    "name": "trunk_circles",
+    "first": 4750,
+    "count": 400,
+    "seconds": 8,
+    "peak_step": 70,
+    "source_first": 200,
+    "repeats": 2
+  },
+  {
+    "name": "arm_circles",
+    "first": 5150,
+    "count": 400,
+    "seconds": 8,
+    "peak_step": 125,
+    "source_first": 0,
+    "repeats": 2
+  },
+  {
+    "name": "single_leg",
+    "first": 5550,
+    "count": 400,
+    "seconds": 8,
+    "peak_step": 110,
+    "source_first": 400,
+    "repeats": 2
+  },
+  {
+    "name": "edge",
+    "first": 5950,
+    "count": 450,
+    "seconds": 9
+  },
+  {
+    "name": "total",
+    "first": 6400,
+    "count": 500,
+    "seconds": 10
+  },
+  {
+    "name": "end",
+    "first": 6900,
+    "count": 500,
+    "seconds": 10
+  }
+]

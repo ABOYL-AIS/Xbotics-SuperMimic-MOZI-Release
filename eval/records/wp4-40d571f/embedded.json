@@ -1,0 +1,34 @@
+{
+  "h16-2048": {
+    "joint_pos": 0.0,
+    "joint_vel": 0.0,
+    "body_pos_w": 0.0,
+    "body_quat_w": 5.960464477539063e-08,
+    "body_lin_vel_w": 0.0,
+    "body_ang_vel_w": 0.0
+  },
+  "h16-3072": {
+    "joint_pos": 0.0,
+    "joint_vel": 0.0,
+    "body_pos_w": 0.0,
+    "body_quat_w": 5.960464477539063e-08,
+    "body_lin_vel_w": 0.0,
+    "body_ang_vel_w": 0.0
+  },
+  "h8-2048": {
+    "joint_pos": 0.0,
+    "joint_vel": 0.0,
+    "body_pos_w": 0.0,
+    "body_quat_w": 5.960464477539063e-08,
+    "body_lin_vel_w": 0.0,
+    "body_ang_vel_w": 0.0
+  },
+  "h8-3072": {
+    "joint_pos": 0.0,
+    "joint_vel": 0.0,
+    "body_pos_w": 0.0,
+    "body_quat_w": 5.960464477539063e-08,
+    "body_lin_vel_w": 0.0,
+    "body_ang_vel_w": 0.0
+  }
+}

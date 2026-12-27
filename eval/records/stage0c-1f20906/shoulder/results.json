@@ -1,0 +1,178 @@
+{
+  "original": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 1.6671877785189317,
+    "peak_abs_shoulder_rad": 1.6671877785189317,
+    "all_joints_rmse_rad": 0.35999841826609724,
+    "ground_steps_either_engine": 248,
+    "self_steps_either_engine": 232,
+    "pair_mismatch_steps_at_mj_pose": 46
+  },
+  "no_ground": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": -0.12860134326878592,
+    "peak_abs_shoulder_rad": 0.17138115953551192,
+    "all_joints_rmse_rad": 0.14074299068894747,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 176,
+    "pair_mismatch_steps_at_mj_pose": 33
+  },
+  "no_self": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 0.1930984179116655,
+    "peak_abs_shoulder_rad": 0.2828955088346965,
+    "all_joints_rmse_rad": 0.3072019324949897,
+    "ground_steps_either_engine": 248,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  },
+  "no_contacts": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 0.02524342802475399,
+    "peak_abs_shoulder_rad": 0.025713291959994722,
+    "all_joints_rmse_rad": 0.038471422303111506,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  },
+  "no_contacts_limits": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 0.01808464404627186,
+    "peak_abs_shoulder_rad": 0.01917989137095444,
+    "all_joints_rmse_rad": 0.007947315452202865,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  },
+  "unconstrained": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": -1.291076442799799e-05,
+    "peak_abs_shoulder_rad": 1.3478664409927177e-05,
+    "all_joints_rmse_rad": 1.4442740066700754e-05,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  },
+  "matched_loose": {
+    "mj_mx_tolerance": [
+      0.0001,
+      9.999999747378752e-05
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 1.6671981543440093,
+    "peak_abs_shoulder_rad": 1.6671981543440093,
+    "all_joints_rmse_rad": 0.36007266994786014,
+    "ground_steps_either_engine": 248,
+    "self_steps_either_engine": 232,
+    "pair_mismatch_steps_at_mj_pose": 45
+  },
+  "matched_tight": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.99999993922529e-09
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 1.404051630066173,
+    "peak_abs_shoulder_rad": 1.4197086231292737,
+    "all_joints_rmse_rad": 0.3968144010939701,
+    "ground_steps_either_engine": 248,
+    "self_steps_either_engine": 239,
+    "pair_mismatch_steps_at_mj_pose": 46
+  },
+  "tight_no_ground": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.99999993922529e-09
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": -0.08428832971516653,
+    "peak_abs_shoulder_rad": 0.1180955607806291,
+    "all_joints_rmse_rad": 0.18527821813196801,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 177,
+    "pair_mismatch_steps_at_mj_pose": 33
+  },
+  "tight_no_self": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.99999993922529e-09
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 0.16898523965849166,
+    "peak_abs_shoulder_rad": 0.2645970020979411,
+    "all_joints_rmse_rad": 0.3061098622379277,
+    "ground_steps_either_engine": 248,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  },
+  "tight_no_contacts": {
+    "mj_mx_tolerance": [
+      1e-08,
+      9.99999993922529e-09
+    ],
+    "mj_mx_iterations": [
+      100,
+      100
+    ],
+    "shoulder_mx_minus_mj_step244_rad": 0.02524068621109432,
+    "peak_abs_shoulder_rad": 0.025711980657809663,
+    "all_joints_rmse_rad": 0.03847111367580341,
+    "ground_steps_either_engine": 0,
+    "self_steps_either_engine": 0,
+    "pair_mismatch_steps_at_mj_pose": 0
+  }
+}

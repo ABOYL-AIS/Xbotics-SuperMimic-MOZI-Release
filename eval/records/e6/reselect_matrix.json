@@ -1,0 +1,75 @@
+{
+  "keys": [
+    "P-42",
+    "P-123",
+    "PG-42",
+    "PG-123"
+  ],
+  "cards": [
+    "0",
+    "1",
+    "2",
+    "5"
+  ],
+  "split_sha256": "69012d3a0979ab078b92bf719f3dc0bfb82e82685bcf2ca30dd3d59ab8865c56",
+  "settings": {
+    "P": [
+      "--recipe",
+      "gencoord-moziv1",
+      "--cyclic",
+      "--iterations",
+      "10000",
+      "--num-envs",
+      "2048",
+      "--wm-batch-size",
+      "2048",
+      "--policy-batch-size",
+      "2048",
+      "--wm-num-batches",
+      "10",
+      "--replay-ratio",
+      "24",
+      "--buffer-size",
+      "500",
+      "--save-interval",
+      "1000",
+      "--log-interval",
+      "100",
+      "--min-free-vram-gb",
+      "0"
+    ],
+    "PG": [
+      "--recipe",
+      "gencoord-moziv1",
+      "--cyclic",
+      "--iterations",
+      "10000",
+      "--num-envs",
+      "2048",
+      "--wm-batch-size",
+      "2048",
+      "--policy-batch-size",
+      "2048",
+      "--wm-num-batches",
+      "10",
+      "--replay-ratio",
+      "24",
+      "--buffer-size",
+      "500",
+      "--save-interval",
+      "1000",
+      "--log-interval",
+      "100",
+      "--min-free-vram-gb",
+      "0"
+    ]
+  },
+  "training": "0f4f50d01a558e3122cece2e7035335603f47e15",
+  "priority": [
+    "survived desc",
+    "success desc",
+    "root_m asc",
+    "joint_rad asc",
+    "step asc"
+  ]
+}

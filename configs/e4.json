@@ -1,0 +1,54 @@
+{
+  "arms": {
+    "Y": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        512,
+        512
+      ],
+      "critic_hidden_dims": [
+        512,
+        512
+      ],
+      "wm_hidden_dims": [
+        512,
+        512,
+        512
+      ],
+      "history_encoder_dim": 128,
+      "iterations": 10000
+    },
+    "YL": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192,
+      "iterations": 15000
+    }
+  },
+  "seeds": [
+    42,
+    123
+  ],
+  "priority": [
+    "survived desc",
+    "success desc",
+    "slow_cm desc",
+    "root_m asc",
+    "step asc"
+  ],
+  "save_interval": 1000,
+  "split_sha256": "69012d3a0979ab078b92bf719f3dc0bfb82e82685bcf2ca30dd3d59ab8865c56",
+  "weight": 2.0
+}

@@ -1,0 +1,10 @@
+{
+  "status": "trained_candidate",
+  "task": "supermimic",
+  "recipe": "gencoord-moziv1",
+  "robot": "moziv1.1-1128",
+  "motion_name": "refs",
+  "hardware_validated": false,
+  "iteration": 3072,
+  "onnx_sha256": "58c942e25e5c7fb17a9378445770a8ce88c2a05f3db8d256f1ececec286a1d49"
+}

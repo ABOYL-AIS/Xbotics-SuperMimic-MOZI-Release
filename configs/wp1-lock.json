@@ -1,0 +1,17 @@
+{
+  "config_sha256": "fb3728512358c8cae7b943f773d1af10aa0ea949c6c5b1d4816a3a0db23360cd",
+  "models": {
+    "pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+    "pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f"
+  },
+  "poses": {
+    "arm_circles": "76b1a28a60f01f86fa68ff5e45df3e86be88c0256fc3a22500efce72a7f8e415",
+    "trunk_circles": "c2a87c4ce2d7f83f1eb1fbfeabe95c5abe213bb1c2d0c5c56ad5165c8dc73d84",
+    "single_leg": "b95388051666e9de02931f0cbd1d971d832d083f0709c3ce772febd60ab92a4c"
+  },
+  "references": {
+    "arm_circles": "577e35797b4c97b026a76f974af77c7606a55af126f0c4e2840facaf8bffd81c",
+    "trunk_circles": "b89e1a087bb28b587419361174a537ea9b6d775ab8b301054721674e5aaed6e5",
+    "single_leg": "b63ca4e2fc209180151a966a8a88fe3b00be38cf5a66e0cb99ba3bb5c8714b45"
+  }
+}

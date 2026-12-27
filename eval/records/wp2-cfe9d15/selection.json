@@ -1,0 +1,21 @@
+{
+  "phase": "tune",
+  "step": 384,
+  "hashes": {
+    "actor.pt": "4662b8c1f4ce669600e494beb9ac9915c09c6d71aee8373a279d9c2c1dd44764",
+    "critic.pt": "dc39794ad8788208eee26f582808f49c710a28082af911e4f1ccdf1cda47f64a",
+    "world_model.pt": "00c29a30dec8946b970c827f34c63cc6b2772a86858136180da798f61523e6de",
+    "policy.onnx": "d5fc3530db81d38e4da9a556c176382af91820ff770594a3a44f8754523f08b8"
+  },
+  "training_npz_vs_baked_max_abs": {
+    "joint_pos": 0.0,
+    "joint_vel": 0.0,
+    "body_pos_w": 0.0,
+    "body_quat_w": 5.960464477539063e-08,
+    "body_lin_vel_w": 0.0,
+    "body_ang_vel_w": 0.0
+  },
+  "survived": 15,
+  "success": 12,
+  "mean_root_m": 0.04026225005537086
+}

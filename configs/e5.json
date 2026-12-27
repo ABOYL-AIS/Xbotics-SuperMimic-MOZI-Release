@@ -1,0 +1,76 @@
+{
+  "arms": {
+    "P": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192,
+      "iterations": 10000
+    },
+    "PG": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192,
+      "iterations": 10000
+    }
+  },
+  "seeds": [
+    42,
+    123
+  ],
+  "priority": [
+    "survived desc",
+    "success desc",
+    "slow_cm desc",
+    "root_m asc",
+    "step asc"
+  ],
+  "save_interval": 1000,
+  "split_sha256": "69012d3a0979ab078b92bf719f3dc0bfb82e82685bcf2ca30dd3d59ab8865c56",
+  "weight": 2.0,
+  "inputs": {
+    "P": 944,
+    "PG": 946
+  },
+  "xy_term": "rel_pos_b_xy_0p25_clipped",
+  "xy_scale_m": 0.25,
+  "reward": {
+    "e5_vel_xy": 2.5,
+    "gate_m_s": [
+      0.1,
+      0.2
+    ],
+    "std_m_s": 0.12,
+    "anchor_pos": 1.5,
+    "anchor_std_m": 0.11,
+    "action_rate": 0.28,
+    "action_accel": 0.2,
+    "foot_slip": 0.3
+  },
+  "yaw_bias_rad": 0.35,
+  "zero_bias_probability": 0.2,
+  "cpu_sha256": "2448ac69019b4fa7909451b8b803dcc875086c185201c39489f22de3e35c7140"
+}

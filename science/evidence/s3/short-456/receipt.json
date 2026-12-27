@@ -1,0 +1,29 @@
+{
+  "benchmark_s": 221.867,
+  "done": {
+    "git_commit.txt": "26928368935c7ee4bcd1163a1728367f90256bc44cf7de4627d94bd36595967b",
+    "latest.pt": "cab79be6a91780aa99f375f6c7406cd8e40083b2346606685436618059ed2d11",
+    "policy.onnx": "be87ca5770ce5d933670cdfe316e7a918b9d7c8cff2afee998486384842d7e67",
+    "train.jsonl": "45a1554ed2909f7ba2d54e94351956e1ac07b998f1fa669e8fd9a2f19ff8dc8e"
+  },
+  "eval_commit": "379fbea2727837672bbd4acdd6c83ab494244a27",
+  "eval_log_sha256": "afca22ca72463928509c2e8434a8825df6c2d2f0d2623fafd4cb6497bf4b5417",
+  "job": "short-456",
+  "job_wall_s": 2690.543,
+  "locks": {
+    "test": "8b98d88581ef22792e1bc38e9c128ecc23a3cc65778c42c31b91036414935e0e",
+    "train": "3ae4ae4b5d78e09e391eb5d75686436cd95f40f6b6ab61e506b5a4c20fba93f7"
+  },
+  "run_log_sha256": "3d23e01e033b2796fca7194b25a393429abe70691cb6aa62a1379256e8420bf9",
+  "scheduler": {
+    "end_ts": 1798264523.6424952,
+    "exit_code": 0,
+    "job_id": "j87fe3c94aa76491b",
+    "start_ts": 1798261833.0997756
+  },
+  "summary_sha256": "87d9689c0f6ddfc439ccc2514bb5cacdfc721c735b95dd2aeb5d2e5677414368",
+  "train_commit": "c2ea03a1720971dbf546bdf0e763ad6f1cfb65f0",
+  "trials_crlf_sha256": "012eba4ef00571cb3e52c42a21589a72d6a48b07eb519e158ce9334cff432627",
+  "verify": "PASS 65 pairs 1497320 endpoints",
+  "verify_s": 41.055
+}

@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "clip": "arm_circles",
+      "delay_ms": 24,
+      "first_video_frame": 0,
+      "peak_step": 125,
+      "camera_distance_m": 0.7710961467795455,
+      "max_bound_ndc": 0.861896422791912,
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    },
+    {
+      "clip": "trunk_circles",
+      "delay_ms": 24,
+      "first_video_frame": 200,
+      "peak_step": 70,
+      "camera_distance_m": 0.7696531746956824,
+      "max_bound_ndc": 0.8342425436152033,
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    },
+    {
+      "clip": "single_leg",
+      "delay_ms": 24,
+      "first_video_frame": 400,
+      "peak_step": 110,
+      "camera_distance_m": 0.827379933368995,
+      "max_bound_ndc": 0.751346305981719,
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    }
+  ],
+  "files": {
+    "wp1.mp4": {
+      "sha256": "7fd5e7545dc3d1defd73f17f849717824fbf08528347195c09c7d1e86cdf409d",
+      "frames": 600,
+      "fps": 50,
+      "duration_s": 12.0
+    },
+    "wp1-preview.mp4": {
+      "sha256": "430ff8f040ce37b9e05b2b159333569f04b7e9f038feaf4300c44cce90044351",
+      "frames": 300,
+      "fps": 25,
+      "duration_s": 12.0
+    }
+  }
+}

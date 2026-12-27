@@ -1,0 +1,135 @@
+{
+  "array_digest": "SHA-256 (C-order bytes)",
+  "train": {
+    "01_stand": {
+      "joint_pos": "5c6d3345a9ef37df1f8785f18dad884f18ae528c62f557b048153760ed234d16",
+      "joint_vel": "5668552028dd9a7680990f801967eb5311210785edfbd293f9e7f2ae0d300d3e",
+      "body_pos_w": "05356c4368da5dbd06643ffef52fd5f05e8b5b3c9022bcd90a56a650da73bcbb",
+      "body_quat_w": "e9301acaac6e73d402b17064b62bbaaa449aeb8c0410beb7b2aff356c79c9502",
+      "body_lin_vel_w": "cdec4b8863f3dd54a76afa92c55877eec4c752f9def8554e36e4ff79531eada1",
+      "body_ang_vel_w": "f2fe2c87ac528e1415dc654705fab422db6524f0e67546440a625d3fef5adbff"
+    },
+    "02_slow_walk": {
+      "joint_pos": "9221d26b632cfde327e9234b2201a9ba0f731c7f1dfea9d8846d9bd5660ea587",
+      "joint_vel": "7accad56b097a559f153e777ca6c4e55916e586740053db7ab782fd5ca3c1138",
+      "body_pos_w": "db2e77b7e563aeb00745e7c924066603f749f99f66e9d4af4b118b30771d973c",
+      "body_quat_w": "29ae4d46bc2f3dab9d45ff5d119bb6d93c010a8fe5fa3ab7a4e96e240d6a95ae",
+      "body_lin_vel_w": "bd9e41866dada827dc3dff1b4182aaa1696ff929fec1d49fc9cb82c41d5416f7",
+      "body_ang_vel_w": "fd7348047e1146c21639673141fdfc6c8be94bc43713b8c2a876d2aa9450517f"
+    },
+    "03_left_turn": {
+      "joint_pos": "f1ffcd9f4505d25b520ffabbde61172de771efd6d0f15404fdfc3e0c9e818eb6",
+      "joint_vel": "0ff32434727540a8ddbc84d07620eebe4cfabf6fa023f8d47743c9e3036fbefa",
+      "body_pos_w": "444d21b26d883b7568c4673c4caf97bee8d9a417b7c89eaadfa019912ffb8866",
+      "body_quat_w": "4a58593803f702bf1b30759a3af1add4ce845c3c5ad40c4043320b2e7045d176",
+      "body_lin_vel_w": "44436a28604f575d2c9cac11f6cf47074bbad04f4308770c76d90817c0a5a5e8",
+      "body_ang_vel_w": "5bc2e1e2562c5a3b45be7b04272cce910aa5a49fe0cefb85a27eec6f3a9bcb72"
+    },
+    "04_arm_gesture": {
+      "joint_pos": "ba20e8aaa5e80ffed1dff5f4847743ae28781a92229545c2ece6ec87ba2ba052",
+      "joint_vel": "d423e3fd982f94084bdb4504183bf78e0c729bfd3a1e8e1b12c818649ce47c33",
+      "body_pos_w": "ead71d958369e2f56c87e95403b624f6f6b2a6f8b4e8cdf9e0a42128b2f5bf32",
+      "body_quat_w": "be7a1b84ed91f75cce8f140432788a112853027e58ab7175345357bac5caf499",
+      "body_lin_vel_w": "0e7e05f888b54c1543cd75b2c5cea5dd8ffe41c5e95c94d3228e336c971d6091",
+      "body_ang_vel_w": "8a03d9a4d38a230a9aee883f7d896dc8fe41442870f35347163d15319a76c0cf"
+    },
+    "05_upper_body_dance": {
+      "joint_pos": "38543f9bf1ce3bf6ddb3732fcc3d54c55e5918d4e15cda79c3ab66034c80bd97",
+      "joint_vel": "9cfb08072797ab5759f35ef399c7f2a81db234a59ca82813e2d5d2bc2b056fa6",
+      "body_pos_w": "d4192a3754848697bff815873c2954ac9d4d589f7c38fee2daae4fdf0a2a26ed",
+      "body_quat_w": "124a6db67a3c05bc0288fbc196250b008269ccc4a237627a72039929a9b51e97",
+      "body_lin_vel_w": "3b86b1103a2fc71fa5d8ce09b712b15b061625316235a2a15a725657974589a1",
+      "body_ang_vel_w": "2d55113fbcfd59fca8979e24b82d6e60191334f9e7ab5523302faae910cc84d4"
+    },
+    "06_walk": {
+      "joint_pos": "1c17ca2e22482bdd025c1760f3bcf7a346b4fdc9eea5ad9614177125857ab8e6",
+      "joint_vel": "84b8c7b7ca53e841ac06c415a5c6e384e58bde677274b5b6e5c58716870b1bfc",
+      "body_pos_w": "18508daea800a5926c3133f9f89feb538264bf439b28e20391fd722204b06c9f",
+      "body_quat_w": "71c80bec22c359927ef1c9a03369e7433434dc3d339692035d99923db571fb2b",
+      "body_lin_vel_w": "e56b52b40ff84e2fe4505d6285e984af1fb9ba3198dbcf0953c1052101d96a10",
+      "body_ang_vel_w": "bcd8da43120a832f3f8fd2bc6be8f648b62139ebaa8ada674c36e95f0ad7bc50"
+    },
+    "07_walk": {
+      "joint_pos": "b4b1a2d6b688eaa5ee1156bd15bb51f4f0a34150b8c06a3bd124df82d122f379",
+      "joint_vel": "9a4a3b7a1c73f65b1cf4291f91511d7a8849d001283fd2e8879762b938046deb",
+      "body_pos_w": "13cfc6f8fc310785a4b31d028b9cb96c70e13c429da9c25073c056545d0fb114",
+      "body_quat_w": "0c4df65a5de5802a7d708a4841afe2cf24a0d96df735afd2d939afeabb95e557",
+      "body_lin_vel_w": "240e8ae2598307ac3ccfd3eb21c49649b073f6e077cadf635571c26f44b1a201",
+      "body_ang_vel_w": "015596de76fb57404dd0159145bbec4edaa0a9dfd88d26749f7b35df9e425157"
+    },
+    "08_turn": {
+      "joint_pos": "21599d7958adc0dc9f86ff2ee365f59cc2868341b520d18c7413cee20a63a931",
+      "joint_vel": "c3c17d751a69cf52e29fbc2975f6ee1afee4df8604758644ba379c1546e37972",
+      "body_pos_w": "13ec70e476157ebf11ae0025cf673a69d84501607f2f31e31ab5bdcf0cc75c64",
+      "body_quat_w": "ed410213cc22a1c83fc0370b0f27ba1eea26bef12253c0981b9664f69986f9de",
+      "body_lin_vel_w": "306bc4136c6d85219efa2eb560146b9234778d04c9ebb51b1c389edfdf4486a7",
+      "body_ang_vel_w": "39587412ac4c0301018e47f865a53f15ca20821d74210eba30c12617a8a481bf"
+    },
+    "09_stride": {
+      "joint_pos": "a66761905ee8ff602f3c62fe2aa34226c49c20aa5b6e07461991a9218295d688",
+      "joint_vel": "ff08495ba5fc076d9dd630f931e9fa4bea077a55fe198a67f0d491ba1b98753c",
+      "body_pos_w": "f062665770786c14b77c12aa237115c10f2f56a0b9fe985f6cb7344cc74b0e4d",
+      "body_quat_w": "83fb6abbeaa6b01660bff3f31d1c494a4959adeb6a9a3586ffae968baba370ea",
+      "body_lin_vel_w": "648d7f7884516e4e35d6d1e2d1455c89a30fe49d020c1dfec721095a967aa53f",
+      "body_ang_vel_w": "26e499eaf6467c246b8f1fcdc005bc7a21cf835de84dc3f590466f5ed3746e07"
+    },
+    "10_dance": {
+      "joint_pos": "22bdcc323aa90b4622f9346ce9487fca707614a61d9ad0cfe34052cca491b2ec",
+      "joint_vel": "166f3be17e08b38c63beb66eae421fc5fac65e6a0abac468859206a80fcf7d64",
+      "body_pos_w": "aec775f413eaf155b4c82f32370e971bf08e30653a9d328eabaa2a5d4c33644e",
+      "body_quat_w": "5f803be7a9b3f820f03e039e7e9290a97591bc844622addbccad1e1419e48151",
+      "body_lin_vel_w": "350d1e19471637c385ddc149b24b98662e0e31e0d067166e6e0736e2f48bbd10",
+      "body_ang_vel_w": "a3e8b4859c7b7a15ac82f8e45903b7066fe63e0a84bc08a77ee7b8d7c628b508"
+    }
+  },
+  "held": {
+    "h01_walk_pose": {
+      "joint_pos": "1fbdf2703d1ced624ed3ad4a90116f3e566df67db5f228a2310c31e806df9335",
+      "joint_vel": "937644091e6ec82161bc3d9604b45453cb8be733d265238b42ad19fefbbee1c5",
+      "body_pos_w": "b78b047a37dbb596da0fc915253a1ba00570bab182c4d3634f60723a7c1e3cee",
+      "body_quat_w": "68d0d56e4d75c36014aad4e4232e780529a56b65fbc6d22f5df889304fa9df9b",
+      "body_lin_vel_w": "e0d914e147de2c07c09cd01662535c3974daa4864438bc926523b1d7af846782",
+      "body_ang_vel_w": "9fdfc51bba19ddcb4f13a190cf2c568746fc189b6d292e256aa847348a46b5e7"
+    },
+    "h02_walk": {
+      "joint_pos": "50326d54afcc1e5084635da6b09860d9ebe593a3ea3102cdae54a10ee53ef630",
+      "joint_vel": "cbb1be646b5558fca67af774436472fbd94340f250551ed8d18b329f0f274fd5",
+      "body_pos_w": "465c83d25f2e6a9502722566d43488435f6c947fa3a823f34320b395c6294061",
+      "body_quat_w": "83ed7d3d0ff075319763f99a3d523b4c312a239e8e9a0b784d74ecc827dbcd7d",
+      "body_lin_vel_w": "4db32d04a9c321e218c1dd613758ff1c533e5c769e2394ea88fb68038434c963",
+      "body_ang_vel_w": "476c74fc1786bb279278a2eac891cfaea16616a086ce8d8c257602c74f959c2a"
+    },
+    "h03_dance": {
+      "joint_pos": "4fd3857c2d67d06a77cc52b228b28c332b21f52a59c8bfb22c5dde07b0897472",
+      "joint_vel": "a93191f25bc2e6ec0fc40369c6b3217e91416628996aa0cde4296fe177395804",
+      "body_pos_w": "94a2a3cda014117f4691c4e05cf98fcde8409130e6f4a3fc3d7a005d97e4cb5f",
+      "body_quat_w": "b08735382bbea391799a3e635bcce3baab550f453fa7fdedbdb5131527bcd8bd",
+      "body_lin_vel_w": "60be4289c0ff8f91ea3c227087b8fd595422a2588f9500171cf5972998de7ab9",
+      "body_ang_vel_w": "8249316e30ac55e53f18a973ac73eca3b3980a30a106b7054fe520dcd5a8a46f"
+    },
+    "h04_run": {
+      "joint_pos": "387a3274c380bc92d9679624cba8e8fb289c1c2a39c8f16cfc715520971d8a10",
+      "joint_vel": "f412b94d0ecf66c3a088ff3f1891ef1cf350f3b6ac87b4cf257be44b1c21f1be",
+      "body_pos_w": "219ef098cedb9cccd01815a0a639806cc29d45147bacb1590c62166cb16559aa",
+      "body_quat_w": "ab87a7b5e47f72d2689f403b19c0a74832ecfdcb86780c7b70b284c99c747681",
+      "body_lin_vel_w": "4b2e0611b6e78ef8ab2e6f70be5788bd536a55cb684fcbe77ec43110bcbb1f22",
+      "body_ang_vel_w": "571fe6d41feae2ee90678646b1b252ce2d73719fd2e46fb59d11aee1257ec91e"
+    }
+  },
+  "overlap": {
+    "joint_pos": [],
+    "joint_vel": [],
+    "body_pos_w": [],
+    "body_quat_w": [],
+    "body_lin_vel_w": [],
+    "body_ang_vel_w": []
+  },
+  "v1_replay_uncompressed_sha256": {
+    "v1/base/frames.csv.gz": "1c7d8b4cd7ffece8887d5c0d0fbfe0bdf3f4df3389706ef8b20bde9fce2b98f1",
+    "v1/base/errors.csv.gz": "91bcdcd2d35ae5d8dbbb8a857413ae023ca2ea6c408a37b9b75ca03eaa0d46e2",
+    "v1/base/contacts.csv.gz": "749825719de1c7d714e0dc8083433a3a9a485bf5670be74371e38f28c6fdf782",
+    "v1/held/frames.csv.gz": "51d3ef5877a8d500b046e6f6c7ee0557ba06ba1f50d26bf9b31fddf78795a5ed",
+    "v1/held/errors.csv.gz": "017f185d36cf24b7ad7eceb7804a81232a16ea54eaf46501b3708005035c7ee2",
+    "v1/held/contacts.csv.gz": "9de5daadcef7b12d89baa8537d26152218244b5335f44ef92c3b499c039f5329"
+  }
+}

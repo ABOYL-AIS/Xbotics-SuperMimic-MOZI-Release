@@ -1,0 +1,41 @@
+{
+  "training_sha256": "d122696b527c212f2b7db466ab51d190dd9e5f1d6520d22d6863cd13b6e75589",
+  "training_sources": [
+    "dance2_subject2.bvh",
+    "multipleActions1_subject1.bvh",
+    "walk1_subject1.bvh",
+    "walk1_subject5.bvh"
+  ],
+  "training_order": [
+    "01_stand",
+    "02_slow_walk",
+    "03_left_turn",
+    "04_arm_gesture",
+    "05_upper_body_dance"
+  ],
+  "source_overlap": [],
+  "max_abs_joint_delta_rad_by_training_clip": {
+    "arm_circles": [
+      0.8174748420715332,
+      0.8207153081893921,
+      0.8646693229675293,
+      0.837860643863678,
+      0.7963173389434814
+    ],
+    "single_leg": [
+      0.8403074145317078,
+      0.7951202392578125,
+      0.7340998649597168,
+      0.944290041923523,
+      0.7434267997741699
+    ],
+    "trunk_circles": [
+      0.403948575258255,
+      0.6829146146774292,
+      0.5287706851959229,
+      0.45674440264701843,
+      0.8647727370262146
+    ]
+  },
+  "library_sha256": "721b269b69d33b7645f78b39d9f63a9a197a2ffab1b270f8f45e9c9f93769b76"
+}

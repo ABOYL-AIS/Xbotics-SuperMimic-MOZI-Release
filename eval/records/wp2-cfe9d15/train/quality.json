@@ -1,0 +1,102 @@
+[
+  {
+    "clip": "01_stand",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.250755250453949,
+    "root_xy_path_m": 0.0001513324510298232,
+    "root_turn_rad": 0.00027605026481065665,
+    "sha256": "5d82e5696062e4e171848552367fbd2e11ac7cd15b7ff4763a529fa65abaf363"
+  },
+  {
+    "clip": "02_slow_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.2091550827026367,
+    "root_xy_path_m": 0.2734813763920003,
+    "root_turn_rad": -0.17844735693835156,
+    "sha256": "1e7fd2db4eaa9b83e643bc5480f5e79b01fe721a3214c6e18b520205244b0b0d"
+  },
+  {
+    "clip": "03_left_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5900661945343018,
+    "root_xy_path_m": 0.11101442320053062,
+    "root_turn_rad": 0.8891331368889779,
+    "sha256": "01a840d55f8d5c131e1c9ab1a99988870638f38af5c2eaf53d7b94f0247a81df"
+  },
+  {
+    "clip": "04_arm_gesture",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.5970878601074219,
+    "root_xy_path_m": 0.006224226208958621,
+    "root_turn_rad": -0.02994928962209252,
+    "sha256": "8774b19fd0584daf915a4d59b65a5e1f2ead1b9f3299b5db26d615ff2e813341"
+  },
+  {
+    "clip": "05_upper_body_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5547890663146973,
+    "root_xy_path_m": 0.0013961507715799708,
+    "root_turn_rad": -0.032875608217078134,
+    "sha256": "af8e3999a03b649d35316e602cbdac885acd841e604b20c09681c9df1e9221ed"
+  },
+  {
+    "clip": "06_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.2143914699554443,
+    "root_xy_path_m": 0.08007510829848974,
+    "root_turn_rad": -0.06628550453903159,
+    "sha256": "f26ee44f7e6309c030e03dd2e644620f9e3019cd818bd3ce722635d66ef65ac2"
+  },
+  {
+    "clip": "07_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.034252882003784,
+    "root_xy_path_m": 0.2142844642293592,
+    "root_turn_rad": 0.0351108716993489,
+    "sha256": "f47719f61b0d313e410440397884d64f688095617426537782c41ecad56b6d87"
+  },
+  {
+    "clip": "08_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.3627943992614746,
+    "root_xy_path_m": 0.2778034368358556,
+    "root_turn_rad": -0.8252936566477003,
+    "sha256": "d859a2948799d3f4c3d594b4d856115e02e800e891525c8999ddae9b00e54553"
+  },
+  {
+    "clip": "09_stride",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.4362292289733887,
+    "root_xy_path_m": 0.031274983895676164,
+    "root_turn_rad": -0.0913615047998901,
+    "sha256": "0d6e10516b7ee3e2de964bd136a56587d4f3d80a6e79735cf8ef554c8cd6dfd3"
+  },
+  {
+    "clip": "10_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 15.544099807739258,
+    "root_xy_path_m": 0.0548096627216896,
+    "root_turn_rad": 0.06128210354477755,
+    "sha256": "5678fd3ff9e19ee2695d7c073bf10ef051b3f759f38253bc5eb2ae75f22acb7a"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "candidates": [
+    {
+      "iteration": 1024,
+      "policy": "train/checkpoints/policy_iter1024.onnx",
+      "policy_sha256": "1bae74b0f020804d2af132bf2e58d3a095e8862bb9ae481b74455ba0e86128cd",
+      "successes": 6,
+      "survivors": 15,
+      "trials": 15
+    },
+    {
+      "iteration": 2048,
+      "policy": "train/checkpoints/policy_iter2048.onnx",
+      "policy_sha256": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+      "successes": 12,
+      "survivors": 15,
+      "trials": 15
+    },
+    {
+      "iteration": 3072,
+      "policy": "train/checkpoints/policy_iter3072.onnx",
+      "policy_sha256": "53c4db7854e2de8901b6e6f3c10e522772cb5fe93b9c426c549dbc60f1a7f127",
+      "successes": 0,
+      "survivors": 0,
+      "trials": 15
+    },
+    {
+      "iteration": 4096,
+      "policy": "train/checkpoints/policy_iter4096.onnx",
+      "policy_sha256": "90b393434f3dc398cd873a56b9c52269e9c74e538596b070bb8bb1139e5e5129",
+      "successes": 2,
+      "survivors": 5,
+      "trials": 15
+    }
+  ],
+  "selected": {
+    "iteration": 2048,
+    "policy": "train/checkpoints/policy_iter2048.onnx",
+    "policy_sha256": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+    "successes": 12,
+    "survivors": 15,
+    "trials": 15
+  }
+}

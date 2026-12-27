@@ -1,0 +1,167 @@
+[
+  {
+    "clip": "01_stand",
+    "delay_ms": 16,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.19074393746333465,
+    "root_rmse_m": 0.007800242753149781,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "01_stand",
+    "delay_ms": 24,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.1913431491620553,
+    "root_rmse_m": 0.008272682397866661,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "01_stand",
+    "delay_ms": 32,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.19171096379671843,
+    "root_rmse_m": 0.01096009178993394,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "02_slow_walk",
+    "delay_ms": 16,
+    "first_fall_s": null,
+    "survived": true,
+    "success": false,
+    "joint_rmse_rad": 0.29637269891520535,
+    "root_rmse_m": 0.09255711099218503,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "02_slow_walk",
+    "delay_ms": 24,
+    "first_fall_s": null,
+    "survived": true,
+    "success": false,
+    "joint_rmse_rad": 0.29632334082312156,
+    "root_rmse_m": 0.09025272649714557,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "02_slow_walk",
+    "delay_ms": 32,
+    "first_fall_s": null,
+    "survived": true,
+    "success": false,
+    "joint_rmse_rad": 0.29644485105911983,
+    "root_rmse_m": 0.09132597732693665,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "03_left_turn",
+    "delay_ms": 16,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.24741302614294539,
+    "root_rmse_m": 0.07125123429325898,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "03_left_turn",
+    "delay_ms": 24,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.24781961969519445,
+    "root_rmse_m": 0.07851197542408432,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "03_left_turn",
+    "delay_ms": 32,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.24830632674199846,
+    "root_rmse_m": 0.07842788342334678,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "04_arm_gesture",
+    "delay_ms": 16,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.19808448231835213,
+    "root_rmse_m": 0.015109239150852053,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "04_arm_gesture",
+    "delay_ms": 24,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.19768324420834507,
+    "root_rmse_m": 0.01453742153965962,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "04_arm_gesture",
+    "delay_ms": 32,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.1975891812775613,
+    "root_rmse_m": 0.013702454200213527,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "05_upper_body_dance",
+    "delay_ms": 16,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.2665899346966813,
+    "root_rmse_m": 0.010747042137547987,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "05_upper_body_dance",
+    "delay_ms": 24,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.26546475398925556,
+    "root_rmse_m": 0.01038768198060856,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  },
+  {
+    "clip": "05_upper_body_dance",
+    "delay_ms": 32,
+    "first_fall_s": null,
+    "survived": true,
+    "success": true,
+    "joint_rmse_rad": 0.26580683141031564,
+    "root_rmse_m": 0.010089986923773464,
+    "limit_active_substeps": 0,
+    "max_removed_load_Nm": 0.0
+  }
+]

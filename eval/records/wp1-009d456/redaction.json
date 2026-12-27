@@ -1,0 +1,18 @@
+{
+  "base": "13e13936c1cbd20c56ac87f4863b86371d721a3f",
+  "paths_excluding_receipt": 34,
+  "scope": "Changed paths, decompressed gzip data, preview and decoded frame sheet",
+  "checks": [
+    "personal absolute paths",
+    "private IPv4",
+    "private keys",
+    "common tokens",
+    "secret assignments",
+    "weight/video extensions in Git"
+  ],
+  "findings": 0,
+  "attachment_sha256": {
+    "wp1-qa.png": "35091b87694b1a8b14f3eddb288b60ea1f9a9d3d8180a887be870f89f4a32fdb",
+    "wp1-preview.mp4": "430ff8f040ce37b9e05b2b159333569f04b7e9f038feaf4300c44cce90044351"
+  }
+}

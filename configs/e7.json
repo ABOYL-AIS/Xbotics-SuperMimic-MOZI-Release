@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "PGA": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192,
+      "iterations": 12000
+    },
+    "PGAH": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192,
+      "iterations": 12000
+    }
+  },
+  "seeds": [
+    42,
+    123
+  ],
+  "priority": [
+    "survived desc",
+    "success desc",
+    "root_m asc",
+    "joint_rad asc",
+    "step asc"
+  ],
+  "save_interval": 1000,
+  "split_sha256": "69012d3a0979ab078b92bf719f3dc0bfb82e82685bcf2ca30dd3d59ab8865c56",
+  "weight": 2.0,
+  "inputs": {
+    "PGA": 946,
+    "PGAH": 946
+  },
+  "xy_term": "rel_pos_b_xy_0p25_clipped",
+  "xy_scale_m": 0.25,
+  "reward": {
+    "PGA": {
+      "e5_vel_xy": 2.5,
+      "gate_m_s": [
+        0.1,
+        0.2
+      ],
+      "std_m_s": 0.12,
+      "anchor_pos": 1.5,
+      "anchor_std_m": 0.11,
+      "action_rate": 0.28,
+      "action_accel": 0.2,
+      "foot_slip": 0.3,
+      "arm_joint_pos": 0.55,
+      "arm_std_rad": 0.15
+    },
+    "PGAH": {
+      "e5_vel_xy": 2.5,
+      "gate_m_s": [
+        0.1,
+        0.2
+      ],
+      "std_m_s": 0.12,
+      "anchor_pos": 1.5,
+      "anchor_std_m": 0.14,
+      "action_rate": 0.28,
+      "action_accel": 0.2,
+      "foot_slip": 0.3,
+      "arm_joint_pos": 0.8,
+      "arm_std_rad": 0.15
+    }
+  },
+  "yaw_bias_rad": 0.35,
+  "zero_bias_probability": 0.2,
+  "cutoff": 10000,
+  "cpu_sha256": "5e72904815e3d3eb4fda6b6aacff3db93d61f691f1b5e2d85391ee74713a3eb5"
+}

@@ -1,0 +1,25 @@
+--- a/rl/tasks/supermimic/learners/policy_learner.py
++++ b/rl/tasks/supermimic/learners/policy_learner.py
+@@ -81,5 +81,5 @@
+         self.actor_params = list(self.actor.parameters())
+         self.actor_optimizers = build_optimizers(
+-            [self.actor], self.cfg.lr, betas=(0.9, self.cfg.beta2), device=device
++            [self.actor], 2e-5, betas=(0.9, self.cfg.beta2), device=device
+         )
+         self._rollout_actor = (
+--- a/rl/tasks/supermimic/rewards.py
++++ b/rl/tasks/supermimic/rewards.py
+@@ -218,6 +218,12 @@
+         ),
+     ]
+     reward = sum(w * torch.exp(-err / (std**2)) for err, w, std in terms)
++    # Keep a short-horizon gradient when accumulated translation error is large.
++    root_xy_velocity = target_lin_vel[..., 0, :2]
++    speed_sq = root_xy_velocity.square().sum(-1)
++    moving = speed_sq / (speed_sq + 0.03 ** 2)
++    velocity_error = (pred_lin_vel[..., 0, :2] - root_xy_velocity).square().sum(-1)
++    reward = reward + 0.55 * moving * torch.exp(-velocity_error / 0.10 ** 2)
+-
++
+     if cfg.foot_pos_weight > 0.0 and pred_pos.shape[-2] > max(foot_body_indices):
+         fidx = _joint_indices(pred_pos.device, tuple(foot_body_indices))

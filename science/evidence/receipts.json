@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-25T18:12:48.589683+00:00",
+  "running": [
+    {
+      "name": "ais242-sm-42-4628edc",
+      "job_id": "jebdd259234fc4a18",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "tier": "tier2_lab_idle",
+      "phase": "running",
+      "reserved_vram_gb": 12.0,
+      "target_tag": "lab:4080",
+      "gpu_indices": [
+        3
+      ],
+      "started_at": 1798221997.6638021
+    },
+    {
+      "name": "ais242-ppo-42-4628edc",
+      "job_id": "j447f4ea8a09d4023",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "tier": "tier2_lab_idle",
+      "phase": "running",
+      "reserved_vram_gb": 12.0,
+      "target_tag": "lab:4080",
+      "gpu_indices": [
+        6
+      ],
+      "started_at": 1798221998.993602
+    },
+    {
+      "name": "ais242-ppo-123-4628edc",
+      "job_id": "j1a7fe8af6b384665",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "tier": "tier2_lab_idle",
+      "phase": "running",
+      "reserved_vram_gb": 12.0,
+      "target_tag": "lab:4080",
+      "gpu_indices": [
+        2
+      ],
+      "started_at": 1798222081.652859
+    },
+    {
+      "name": "ais242-sm-456-4628edc",
+      "job_id": "j06ce9c7ce9bf408c",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "tier": "tier3_lab_coshare",
+      "phase": "running",
+      "reserved_vram_gb": 12.0,
+      "target_tag": "lab:a100",
+      "gpu_indices": [
+        1
+      ],
+      "started_at": 1798222083.130005
+    },
+    {
+      "name": "ais242-ppo-456-4628edc",
+      "job_id": "j355425f4a282450a",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "tier": "tier3_lab_coshare",
+      "phase": "running",
+      "reserved_vram_gb": 12.0,
+      "target_tag": "lab:a100",
+      "gpu_indices": [
+        1
+      ],
+      "started_at": 1798222086.02765
+    }
+  ],
+  "pending": [
+    {
+      "name": "ais242-sm-123-4628edc",
+      "job_id": "jf38e05e85f77479b",
+      "git_commit": "4628edc71463b9711bbc4851fe04dc770d2bbf3e",
+      "vram_gb": 14.0,
+      "tags": [
+        "lab:a100",
+        "lab:4090",
+        "lab:4080",
+        "smanager:a100",
+        "smanager:4080"
+      ]
+    }
+  ],
+  "deferred": {
+    "commit": "7a53cd5c65fa0d48f29a2f5e86c0d751f66d92f5",
+    "after_success": [
+      {
+        "seed": 42,
+        "wait_for": "sm-42/done.sha256",
+        "job": "ais242-mx-42-7a53cd5"
+      },
+      {
+        "seed": 123,
+        "wait_for": "sm-123/done.sha256",
+        "job": "ais242-mx-123-7a53cd5"
+      },
+      {
+        "seed": 456,
+        "wait_for": "sm-456/done.sha256",
+        "job": "ais242-mx-456-7a53cd5"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "fps": 29.97002997002997,
+  "clips": [
+    {
+      "id": "arm_circles",
+      "video": 551356,
+      "page": "https://www.dvidshub.net/video/551356/arm-circles",
+      "source": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104840680/DOD_104840680-1024x576-1769k.mp4",
+      "asset": 104840680,
+      "sha256": "b44f9ea5707c091863755a9c65231e06a3a790219bbaa41eb0be04c1b622a3e2",
+      "start_frame": 279,
+      "first_frame": 0,
+      "source_seconds": 4,
+      "speed": 1,
+      "ease_s": 0,
+      "legs": 0.12,
+      "arms": 0.6,
+      "root_scale": 0.15,
+      "yaw_gain": 0.55
+    },
+    {
+      "id": "trunk_circles",
+      "video": 551844,
+      "page": "https://www.dvidshub.net/video/551844/trunk-circles",
+      "source": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849856/DOD_104849856-1024x576-1769k.mp4",
+      "asset": 104849856,
+      "sha256": "5095be71e318228c0cc5686d1fc52696368ac71577bea5f032872635a39ceff6",
+      "start_frame": 286,
+      "first_frame": 0,
+      "source_seconds": 4,
+      "speed": 1,
+      "ease_s": 0,
+      "legs": 0.38,
+      "arms": 0.38,
+      "root_scale": 0.15,
+      "yaw_gain": 0.55
+    },
+    {
+      "id": "single_leg",
+      "video": 551827,
+      "page": "https://www.dvidshub.net/video/551827/single-leg-balance",
+      "source": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849764/DOD_104849764-1024x576-1769k.mp4",
+      "asset": 104849764,
+      "sha256": "da0b970fd798960c8e326547b067ade4bc4b8d980bd44c7bf9ee3d76b99560bd",
+      "start_frame": 462,
+      "first_frame": 0,
+      "source_seconds": 4,
+      "speed": 1,
+      "ease_s": 0,
+      "legs": 0.55,
+      "arms": 0.58,
+      "root_scale": 0.15,
+      "yaw_gain": 0.55
+    }
+  ],
+  "evaluation": {
+    "delay_ms": [
+      16,
+      24,
+      32
+    ],
+    "min_height_m": 0.12,
+    "min_upright_cosine": 0.5,
+    "success_joint_rmse_rad": 0.3,
+    "success_root_rmse_m": 0.08
+  }
+}

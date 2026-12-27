@@ -1,0 +1,105 @@
+--- a/rl/tasks/supermimic/runners/supermimic_runner.py
++++ b/rl/tasks/supermimic/runners/supermimic_runner.py
+@@ -14,6 +14,8 @@
+ """
+ 
+ from __future__ import annotations
++
++import os
+ 
+ from dataclasses import asdict, dataclass, field
+ from datetime import datetime
+@@ -350,6 +352,14 @@
+         self._init_policy()
+         self._load_optional_checkpoints()
+ 
++        if os.environ["STAGE3_PHASE"] == "warm":
++            from stage3_actor import restore_actor
++            actor = self.policy_learner.actor
++            restore_actor(actor, Path(os.environ["STAGE3_ORIGIN"]), Path(os.environ["STAGE3_REFS"]),
++                          self.log_dir / "step0.json")
++            actor.requires_grad_(False)
++            self.save_checkpoint(step=0)
++
+         self.logger = Logger(
+             run_name=cfg.run_name or self.log_dir.name,
+             num_envs=env.num_envs,
+@@ -655,9 +665,7 @@
+         self.world_model_learner.update_normalization(
+             torch.cat(states), torch.cat(actions)
+         )
+-        self.policy_learner.actor.train()
+-        for actor_td in actor_inputs:
+-            self.policy_learner.actor.update_normalization(actor_td)
++        # The deployment normalization statistics remain fixed in both phases.
+         self._pending_norm_updates.clear()
+ 
+     def step(self) -> int:
+@@ -778,6 +786,9 @@
+                 snap = ckpt_dir / f"policy_iter{step}.onnx"
+                 shutil.copy2(canonical, snap)
+                 written.append(str(snap))
++        if step is not None:
++            from stage3_actor import archive_snapshot
++            archive_snapshot(self.log_dir, step)
+         return written
+ 
+     def run(self) -> dict[str, float]:
+--- a/rl/tasks/supermimic/learners/policy_learner.py
++++ b/rl/tasks/supermimic/learners/policy_learner.py
+@@ -5,6 +5,8 @@
+ """
+ 
+ from __future__ import annotations
++
++import os
+ 
+ from collections.abc import Iterable
+ from dataclasses import dataclass
+@@ -80,7 +82,7 @@
+         self.cfg = cfg
+         self.actor_params = list(self.actor.parameters())
+         self.actor_optimizers = build_optimizers(
+-            [self.actor], self.cfg.lr, betas=(0.9, self.cfg.beta2), device=device
++            [self.actor], 5e-6, betas=(0.9, self.cfg.beta2), device=device
+         )
+         self._rollout_actor = (
+             torch.compile(self.actor) if torch.device(device).type == "cuda" else self.actor
+@@ -154,9 +156,12 @@
+             obs = next_obs
+         ret = ret + self._bootstrap(obs, survival, term_prob)
+         loss = (-ret + aux_loss).mean()
+-        grad_norm = _optimize_step(
+-            self.actor_optimizers, loss, self.actor_params, 1.0, cfg.grad_clip_value
+-        )
++        if os.environ["STAGE3_PHASE"] == "warm":
++            grad_norm = loss.new_zeros(())
++        else:
++            grad_norm = _optimize_step(
++                self.actor_optimizers, loss, self.actor_params, 1.0, cfg.grad_clip_value
++            )
+         extra_stats: dict[str, torch.Tensor] = {}
+         if use_caps and isinstance(caps_loss_acc, torch.Tensor):
+             extra_stats["caps_loss"] = (caps_loss_acc / cfg.horizon).mean()
+--- a/rl/tasks/supermimic/configs/reward_cfg.py
++++ b/rl/tasks/supermimic/configs/reward_cfg.py
+@@ -15,8 +15,8 @@
+ class TrackingRewardCfg:
+     """Weights and Gaussian kernel widths for MOZI tracking reward (edit directly)."""
+ 
+-    anchor_pos_weight: float = 0.5
+-    anchor_pos_std: float = 0.11
++    anchor_pos_weight: float = 2.0
++    anchor_pos_std: float = 0.08
+     anchor_ori_weight: float = 0.5
+     anchor_ori_std: float = 0.35
+     body_pos_weight: float = 1.0
+@@ -48,7 +48,7 @@
+     action_rate_weight: float = 0.28
+     use_scaled_action_rate: bool = True
+     action_accel_weight: float = 0.20
+-    foot_slip_weight: float = 0.30
++    foot_slip_weight: float = 0.45
+     foot_slip_height_thresh: float = 0.035
+     foot_slip_ref_vel_thresh: float = 0.08
+     torque_proxy_weight: float = 0.04

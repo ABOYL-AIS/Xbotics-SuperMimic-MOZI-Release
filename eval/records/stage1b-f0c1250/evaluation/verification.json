@@ -1,0 +1,70 @@
+{
+  "motion_sha256": "d122696b527c212f2b7db466ab51d190dd9e5f1d6520d22d6863cd13b6e75589",
+  "motion_clips": [
+    "01_stand",
+    "02_slow_walk",
+    "03_left_turn",
+    "04_arm_gesture",
+    "05_upper_body_dance"
+  ],
+  "seed": 42,
+  "environments": 512,
+  "iterations": 4096,
+  "transitions": 2097152,
+  "verified_endpoints": 12000,
+  "replayed_csv_equal": true,
+  "policy_metadata_matching_B": [
+    "action_joint_names",
+    "tree_joint_names",
+    "term_widths",
+    "policy_dt",
+    "joint_vel_source",
+    "anchor_ori_yaw_align",
+    "action_scale",
+    "default_joint_pos",
+    "kp_fw_legs",
+    "kp_fw_others",
+    "history_length",
+    "motion_sha256"
+  ],
+  "selected_slow_walk": {
+    "16": {
+      "horizontal_rmse_m": 0.0925799401382955,
+      "vertical_rmse_m": 0.004960608466098477
+    },
+    "24": {
+      "horizontal_rmse_m": 0.09018927756250132,
+      "vertical_rmse_m": 0.0049364743569637985
+    },
+    "32": {
+      "horizontal_rmse_m": 0.09295807144672102,
+      "vertical_rmse_m": 0.005056555553839205
+    }
+  },
+  "training_snapshot_logs": [
+    {
+      "iteration": 1023,
+      "Policy/reward": 24.26680564880371,
+      "Loss/state": 1.6980764865875244,
+      "Train/mean_episode_length": 63.73
+    },
+    {
+      "iteration": 2047,
+      "Policy/reward": 27.234649658203125,
+      "Loss/state": 1.2840083837509155,
+      "Train/mean_episode_length": 166.75
+    },
+    {
+      "iteration": 3071,
+      "Policy/reward": 28.75632095336914,
+      "Loss/state": 0.9030482769012451,
+      "Train/mean_episode_length": 129.76
+    },
+    {
+      "iteration": 4095,
+      "Policy/reward": 24.543888092041016,
+      "Loss/state": 0.88395094871521,
+      "Train/mean_episode_length": 107.58
+    }
+  ]
+}

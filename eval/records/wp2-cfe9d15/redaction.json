@@ -1,0 +1,14 @@
+{
+  "base": "13e13936c1cbd20c56ac87f4863b86371d721a3f",
+  "files_excluding_this_receipt": 73,
+  "scope": "Complete PR paths, expanded gzip payloads, branch history and two decoded frame sheets",
+  "checks": [
+    "personal absolute paths",
+    "private IPv4 addresses",
+    "private keys",
+    "common tokens",
+    "secret assignments",
+    "weight/video extensions"
+  ],
+  "findings": 0
+}

@@ -1,0 +1,75 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.uv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Heavy Model Weights, Checkpoints & Large Data (keep in external storage / NFS / Releases)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pb
+*.bin
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Simulation & Media Outputs (commit only lightweight curated figures/GIFs under docs/ or notes/assets/)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mcap
+outputs/
+runs/
+logs/
+wandb/
+tb_logs/
+.cache/
+
+# Upstream Clones (never nest full upstream git repos inside this repo)
+third_party/
+upstream/
+
+# Secrets & Credentials (L3 strict red line: NEVER commit credentials)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*credential*
+*token*
+id_rsa*
+id_ed25519*

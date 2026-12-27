@@ -1,0 +1,292 @@
+[
+  {
+    "clip": "01_stand",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.250755250453949,
+    "root_xy_path_m": 0.0001513324510298232,
+    "root_turn_rad": 0.00027605026481065665,
+    "sha256": "5d82e5696062e4e171848552367fbd2e11ac7cd15b7ff4763a529fa65abaf363"
+  },
+  {
+    "clip": "02_slow_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.2091550827026367,
+    "root_xy_path_m": 0.2734813763920003,
+    "root_turn_rad": -0.17844735693835156,
+    "sha256": "1e7fd2db4eaa9b83e643bc5480f5e79b01fe721a3214c6e18b520205244b0b0d"
+  },
+  {
+    "clip": "03_left_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5900661945343018,
+    "root_xy_path_m": 0.11101442320053062,
+    "root_turn_rad": 0.8891331368889779,
+    "sha256": "01a840d55f8d5c131e1c9ab1a99988870638f38af5c2eaf53d7b94f0247a81df"
+  },
+  {
+    "clip": "04_arm_gesture",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.5970878601074219,
+    "root_xy_path_m": 0.006224226208958621,
+    "root_turn_rad": -0.02994928962209252,
+    "sha256": "8774b19fd0584daf915a4d59b65a5e1f2ead1b9f3299b5db26d615ff2e813341"
+  },
+  {
+    "clip": "05_upper_body_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5547890663146973,
+    "root_xy_path_m": 0.0013961507715799708,
+    "root_turn_rad": -0.032875608217078134,
+    "sha256": "af8e3999a03b649d35316e602cbdac885acd841e604b20c09681c9df1e9221ed"
+  },
+  {
+    "clip": "06_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5199031829833984,
+    "root_xy_path_m": 0.21082266890809925,
+    "root_turn_rad": -2.229956401681577,
+    "sha256": "143836b49a40e60ac78d298247b361d9b4313ec59e2bea365bd86db5efdae2e3"
+  },
+  {
+    "clip": "07_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.1136362552642822,
+    "root_xy_path_m": 0.32218317574712474,
+    "root_turn_rad": 1.0370047960475473,
+    "sha256": "65ea5c4bc450d1abb5852bad35d8559d868227d4469d1365c8cc1b021ada54a5"
+  },
+  {
+    "clip": "08_walk_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.917217493057251,
+    "root_xy_path_m": 0.4062545637886489,
+    "root_turn_rad": 5.999093477947875,
+    "sha256": "7e0d21e8406d555049da2095b786baff77839d8a7b785b2a7c7e011112a85adc"
+  },
+  {
+    "clip": "09_walk",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.9091923236846924,
+    "root_xy_path_m": 0.2568744941271208,
+    "root_turn_rad": -0.1214817364571752,
+    "sha256": "f1be4f7e82a68435638d4b64196c3b1d6ae3de376f6c41c94f27ca1fccaf3923"
+  },
+  {
+    "clip": "10_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.5643458366394043,
+    "root_xy_path_m": 0.1922530298584733,
+    "root_turn_rad": 1.1994545452027896,
+    "sha256": "2736206bf88cd3df9cfcd713a3acad299f375628e0fe024340d2081438115373"
+  },
+  {
+    "clip": "11_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.420877695083618,
+    "root_xy_path_m": 0.30740764395463066,
+    "root_turn_rad": 5.092657917937014,
+    "sha256": "0e047aa33be33910959750888875d99df0e612eb28fb0eaff46248cf4a4937ad"
+  },
+  {
+    "clip": "12_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 0.9311765432357788,
+    "root_xy_path_m": 0.05224067132343937,
+    "root_turn_rad": 0.0023182916846587243,
+    "sha256": "81c9c98b21e2c5ca42886e738ffa3e7166e6ba7aa2d5917f87c86dcd8e1ef715"
+  },
+  {
+    "clip": "13_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 7.041295051574707,
+    "root_xy_path_m": 0.06135831955309877,
+    "root_turn_rad": -0.047396493390039374,
+    "sha256": "bcedc1416a431730f311938f8625720f906d9d0fb069b2e8a8a2b83e9b6e7cdc"
+  },
+  {
+    "clip": "14_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 12.171570777893066,
+    "root_xy_path_m": 0.08018483713140857,
+    "root_turn_rad": -0.46276863000943325,
+    "sha256": "b78a189d6956b659461831ef527a8bc3d846066b36d553e684a19f96afa76aa5"
+  },
+  {
+    "clip": "15_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 31.6910400390625,
+    "root_xy_path_m": 0.0455216095952552,
+    "root_turn_rad": 1.0591364670186842,
+    "sha256": "7e9db3bfc051f2997d0c3e571ae99f6380427d90a0f579885d52cc1ee16cbfbc"
+  },
+  {
+    "clip": "16_dance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 28.97365951538086,
+    "root_xy_path_m": 0.09537457826172108,
+    "root_turn_rad": 0.4446414292214816,
+    "sha256": "e94effd6bc7eaf2203f2c9bba46c4d46affc627fc2f159ede9bf2096ce7560d4"
+  },
+  {
+    "clip": "17_jog",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 4.387814044952393,
+    "root_xy_path_m": 0.40220413510893704,
+    "root_turn_rad": 0.9443672606648008,
+    "sha256": "c05fc9f50300e4c335e5013fabf6ae46b70c384c3da1b4a137b22cb0d6bd367c"
+  },
+  {
+    "clip": "18_jog",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 3.6184208393096924,
+    "root_xy_path_m": 0.5353940594964405,
+    "root_turn_rad": -2.1206126816243964,
+    "sha256": "bd3cdb50a92497566dd30d7a82433111f6f188b25e718d382549c79bca73d2e3"
+  },
+  {
+    "clip": "19_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 8.884248733520508,
+    "root_xy_path_m": 0.8048655957877916,
+    "root_turn_rad": 2.449155158075964,
+    "sha256": "719f70ce44d30d9dbf6053c3a8fdb770cdf9acae334250fcd1370b3df57ca486"
+  },
+  {
+    "clip": "20_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 14.535653114318848,
+    "root_xy_path_m": 0.8958182851188471,
+    "root_turn_rad": 5.212411625783232,
+    "sha256": "855a048f150a484f142389116b1b108fbd0879c31e8a5ac767d2f1238983cf8e"
+  },
+  {
+    "clip": "21_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 9.61315631866455,
+    "root_xy_path_m": 0.8859843696354452,
+    "root_turn_rad": 3.6669027651389063,
+    "sha256": "d662d275d8bc587e36a014d414f912cfe26f0b09d11e26b2c670165764af889f"
+  },
+  {
+    "clip": "22_balance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 1.871071696281433,
+    "root_xy_path_m": 0.06719386646017242,
+    "root_turn_rad": 0.280298825265173,
+    "sha256": "2ca7ae556dda128231b16a3577e527430560919f2fe429b652a0e2b3a1dbe8cb"
+  },
+  {
+    "clip": "23_balance",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 2.2740867137908936,
+    "root_xy_path_m": 0.06739163026056429,
+    "root_turn_rad": -0.3933417066176117,
+    "sha256": "8e641c97e505b774843d4cd452fd5acbc6a85280f78972e02423a2b06317b191"
+  },
+  {
+    "clip": "24_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 7.216831207275391,
+    "root_xy_path_m": 1.3258867114582833,
+    "root_turn_rad": -2.485275531531955,
+    "sha256": "926ce9e978a083957969ab8bb145e1e543f4dcc976a2e52302e25dfb89280b36"
+  },
+  {
+    "clip": "25_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 6.877265453338623,
+    "root_xy_path_m": 1.012710072402569,
+    "root_turn_rad": 2.02095254564247,
+    "sha256": "73870bd2e9582bc6c4f906c8c7f85b048b49d00d20d9c87a1c5f649b9f4bc97c"
+  },
+  {
+    "clip": "26_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 7.14812707901001,
+    "root_xy_path_m": 0.9944277424732515,
+    "root_turn_rad": 2.7506282809352136,
+    "sha256": "73790c6309d379352f7a8fd21e6c9dcbcda6ddf3f86cd30dac05983273c18741"
+  },
+  {
+    "clip": "27_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 6.629702568054199,
+    "root_xy_path_m": 1.0925112659880665,
+    "root_turn_rad": -1.3906241395420285,
+    "sha256": "c8c8f083b9f3505ad95713a9872543199b6cf4d559c644ac133427d99c37b722"
+  },
+  {
+    "clip": "28_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 8.812705039978027,
+    "root_xy_path_m": 0.9399202619867874,
+    "root_turn_rad": -2.593088529487873,
+    "sha256": "ce2b1c3c850906584a1a1d8ab48659b811814df1c13536720a7336801c007565"
+  },
+  {
+    "clip": "29_run_turn",
+    "frames": 201,
+    "fps": 50,
+    "hard_limit_violations": 0,
+    "max_joint_speed_rad_s": 8.399003982543945,
+    "root_xy_path_m": 1.2891519075692943,
+    "root_turn_rad": 1.4511649975314977,
+    "sha256": "62b305b6618a768b97c7f3739075a610b9b1f1ffbee6053b4f0acba2fa83a692"
+  }
+]

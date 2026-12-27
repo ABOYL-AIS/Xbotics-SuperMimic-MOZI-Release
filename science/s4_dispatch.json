@@ -1,0 +1,62 @@
+{
+  "native-123": {
+    "id": "j941c368608f6403e",
+    "revision": "d157a7a5753f57cf5cbefad5ef4b6ace20d7a493"
+  },
+  "native-42": {
+    "id": "j34205eb24bdf4fef",
+    "revision": "d157a7a5753f57cf5cbefad5ef4b6ace20d7a493"
+  },
+  "native-456": {
+    "id": "jc77ca1f067b546b0",
+    "revision": "d157a7a5753f57cf5cbefad5ef4b6ace20d7a493"
+  },
+  "scale-ppo-123": {
+    "id": "j267e32769e2c4aea",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "scale-ppo-42": {
+    "id": "jf1065ec0fb08494c",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "scale-ppo-456": {
+    "id": "j7570e00c288847e6",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "scale-sm-123": {
+    "id": "j873cd7ff4f2a44de",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "scale-sm-42": {
+    "id": "j7eb1d69294af4689",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "scale-sm-456": {
+    "id": "jfde56567d1de458a",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-ppo-123": {
+    "id": "jdd332bd7f24e4ef1",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-ppo-42": {
+    "id": "j87326f62d84442a4",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-ppo-456": {
+    "id": "j9a6ddd53a4e14ed3",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-sm-123": {
+    "id": "jd6b1b7ee5deb45fe",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-sm-42": {
+    "id": "j0bc0e443d80c4937",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  },
+  "ua-sm-456": {
+    "id": "j2866a99be4e34262",
+    "revision": "3490907de4e893fa2c6758cd8f7d8ae021c965dc"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "master_frames": 7400,
+  "preview_frames": 3700,
+  "cuts": 21,
+  "peaks": 9,
+  "max_frame_mae_8bit": {
+    "panels": 1.5067418132942327,
+    "preview": 1.2750215883608218,
+    "wp1": 1.6758441840277778
+  },
+  "fall_steps_checked": [
+    43,
+    44,
+    45,
+    56,
+    57,
+    58
+  ],
+  "sheets": {
+    "keyframes.jpg": "33c7338b46015662213aacbe3fdeaf2ec5c722a6704f40e2ba8626fd845432e8",
+    "falls.jpg": "b456a036ae191e57cf4751689a030f669fde194afc231cd483ae351ed60de7a2"
+  }
+}

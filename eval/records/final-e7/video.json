@@ -1,0 +1,796 @@
+{
+  "files": {
+    "showcase_e7.mp4": {
+      "sha256": "76d36bc7a1c33a0c4771f8c46182d692670f9d03040df547288d108da627316d",
+      "frames": 7600,
+      "seconds": 152,
+      "fps": 50,
+      "size": [
+        1600,
+        900
+      ],
+      "bytes": 24051221
+    },
+    "preview_e7.mp4": {
+      "sha256": "3ae7991bf42678dc1e51edc5d1e9256fde21a0299dbdaa6cecc2bff6c1c2e90b",
+      "frames": 3800,
+      "seconds": 152,
+      "fps": 25,
+      "size": [
+        1024,
+        576
+      ],
+      "bytes": 5194208
+    },
+    "showcase_e7_voiced.mp4": {
+      "sha256": "bde5c5c02af9e5d6e17bf748189668e10880b94cbe48ec7f4114313bb6081b1f",
+      "frames": 7600,
+      "seconds": 152,
+      "fps": 50,
+      "size": [
+        1600,
+        900
+      ],
+      "bytes": 27794338,
+      "audio": "aac",
+      "subtitles": "mov_text",
+      "language": "zho"
+    },
+    "showcase_e7_audio.m4a": {
+      "sha256": "f93fe23fcaf2be9918823437e7d560377193846c9b3a91d70d3b523279279fba",
+      "bytes": 3672053,
+      "seconds": 152,
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    "showcase_e7_voiced.srt": {
+      "sha256": "ebd01409e44c1ee897c23f5aa9e81bf68e55fac819418af62df737a0f885e36d",
+      "bytes": 2787,
+      "cues": 23,
+      "language": "zho"
+    }
+  },
+  "mux": {
+    "ffmpeg": "n9.0.2-17-g2a571b6068-20260930",
+    "narration": "gemini-3.8-flash-tts Charon",
+    "music": "lyria-3.5",
+    "scope": "AI 仅用于配音与配乐，仿真画面零像素改动。",
+    "codecs": "-c:v copy -c:a copy -c:s mov_text",
+    "video_stream_sha256": "94848711893a10127707f6caed12f0dd5f246d3ff03c4128cc7c44debdd3e2a0",
+    "audio_stream_sha256": "7cbec312e37c5e2d93a49ae4b776967e077e1ef4532b97402d38efa6a9f96432",
+    "framemd5_equal_frames": 7600,
+    "framemd5_log_sha256": "1b8b8cea78333a20a511bd9facac89790796b2aa9aba6258a707fec18207a10b"
+  },
+  "cuts": [
+    {
+      "name": "pulse",
+      "view": 0,
+      "start": 0,
+      "end": 8,
+      "title": "换个引擎，MOZI 还能跟上吗？",
+      "note": "开环对拍   /   19 轴按名映射，髋部四项换序。两端施加同一组正弦力矩。",
+      "act": 1,
+      "steps": 250,
+      "speed": 0.125
+    },
+    {
+      "name": "slow",
+      "view": 0,
+      "start": 8,
+      "end": 16,
+      "title": "V1    站得住，却迈不开",
+      "note": "慢走位置误差超过 8 cm。全卷 36 对工况中，V1 有 18 对在两端同时达标。",
+      "act": 1,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "fall",
+      "view": 0,
+      "start": 16,
+      "end": 24,
+      "title": "V1    同一个弯，两次失衡",
+      "note": "只放前 2 秒   /   右侧先跌，左侧晚 13 步。上方 RMSE 仍按整场 200 步计算。",
+      "act": 1,
+      "steps": 100,
+      "speed": 0.25
+    },
+    {
+      "name": "back",
+      "view": 0,
+      "start": 24,
+      "end": 28,
+      "title": "01    纯机载，跑向了反方向",
+      "note": "944 维   /   只有 IMU 和关节反馈。青点是参考，末端沿目标方向应推进 +82.33 cm。",
+      "act": 2,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "back",
+      "view": 1,
+      "start": 28,
+      "end": 36,
+      "title": "01    纯机载，跑向了反方向",
+      "note": "俯看路径   /   负值表示倒退。两端都撑过了 4 秒，位置误差却超过半米。",
+      "act": 2,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "yaw",
+      "view": 0,
+      "start": 36,
+      "end": 40,
+      "title": "02    看准朝向，终于向前",
+      "note": "944 维   /   需要可靠的相对偏航，仍无水平位置反馈。两端末端都转为正值。",
+      "act": 2,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "yaw",
+      "view": 1,
+      "start": 40,
+      "end": 48,
+      "title": "02    看准朝向，终于向前",
+      "note": "俯看路径   /   方向对了，距离还差约 30 厘米。两端的整场根误差都超过 8 cm。",
+      "act": 2,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "pose",
+      "view": 0,
+      "start": 48,
+      "end": 52,
+      "title": "03    看见位置差，追上弯道",
+      "note": "946 维   /   需要完整姿态和三维位置差，或等效机体系投影。两端跟踪达标。",
+      "act": 2,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "pose",
+      "view": 1,
+      "start": 52,
+      "end": 60,
+      "title": "03    看见位置差，追上弯道",
+      "note": "俯看路径   /   青点是参考。沿目标方向的末端投影，与整场三维根误差分开看。",
+      "act": 2,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "repeat",
+      "view": 0,
+      "start": 60,
+      "end": 64,
+      "title": "03    换个种子，再跑一次",
+      "note": "种子 123 独立选模。同样的 24 ms 延迟，两端都向目标推进约 80 cm。",
+      "act": 2,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "repeat",
+      "view": 1,
+      "start": 64,
+      "end": 72,
+      "title": "03    换个种子，再跑一次",
+      "note": "三档是不同方案的对照。训练库、奖励和种子也有变化，不能把进步全归给传感器。",
+      "act": 2,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "walk",
+      "view": 0,
+      "start": 72,
+      "end": 80,
+      "title": "慢走    这一次，迈出去了",
+      "note": "基础动作   /   相同延迟下，两端的整场根误差从 V1 的约 9 cm 降到 2 cm 以内。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "dance",
+      "view": 0,
+      "start": 80,
+      "end": 84,
+      "title": "舞蹈    看两边的肘",
+      "note": "历史留出   /   相比重选 PG，PGA 把上肢关节奖励权重从 0.22 提到 0.55。",
+      "act": 3,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "dance",
+      "view": 1,
+      "start": 84,
+      "end": 92,
+      "title": "舞蹈    看两边的肘",
+      "note": "换个角度看双肘   /   下方显示当前关节角。是否达标取决于全身 19 轴与根位置。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "peak",
+      "view": 0,
+      "start": 92,
+      "end": 96,
+      "title": "急弯    误差最大的那一帧",
+      "note": "历史留出   /   延迟调至 32 ms。右侧第 61 步根误差达到 112.975 mm。",
+      "act": 3,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "peak",
+      "view": 1,
+      "start": 96,
+      "end": 104,
+      "title": "急弯    误差最大的那一帧",
+      "note": "慢放复核   /   右侧整场根 RMSE 为 55.222 mm。瞬时偏差可以超过 80 mm。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "arms",
+      "view": 0,
+      "start": 104,
+      "end": 108,
+      "title": "真人参考    抬臂绕环",
+      "note": "视频经单目估计、缩幅和重定向。双窗显示机器人跟踪，V1 在这项曾有判定分歧。",
+      "act": 3,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "arms",
+      "view": 1,
+      "start": 108,
+      "end": 116,
+      "title": "真人参考    抬臂绕环",
+      "note": "缩幅参考   /   两端 19 轴关节 RMSE 都在 0.07 rad 左右。这里没有给引擎排名。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "trunk",
+      "view": 0,
+      "start": 116,
+      "end": 124,
+      "title": "真人参考    躯干绕环",
+      "note": "缩幅参考   /   躯干只保留根部偏航，前倾幅度和相机深度位移没有被完整保留。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "leg",
+      "view": 0,
+      "start": 124,
+      "end": 128,
+      "title": "真人参考    单腿平衡",
+      "note": "缩幅参考   /   这组延迟下，种子 42 的旧 PG 曾因位置误差超标丢掉这一对。",
+      "act": 3,
+      "steps": 200,
+      "speed": 1.0
+    },
+    {
+      "name": "leg",
+      "view": 1,
+      "start": 128,
+      "end": 136,
+      "title": "真人参考    单腿平衡",
+      "note": "侧看支撑腿   /   这里只评机器人对缩幅参考的跟踪，未评估真人动作还原度。",
+      "act": 3,
+      "steps": 200,
+      "speed": 0.5
+    },
+    {
+      "name": "score",
+      "act": 4,
+      "start": 136,
+      "end": 144
+    },
+    {
+      "name": "limits",
+      "act": 4,
+      "start": 144,
+      "end": 152
+    }
+  ],
+  "inputs": {
+    "pulse": {
+      "clip": "sine_torque",
+      "frames": "00e61be97fc43fd0a1e28efdcf37a45a6278e83f8b1d219181b4331403c1edd8",
+      "base": "3ea93ddb17dfd640ce255bc650c49f5d423d7a119eeff695cf466c4e837d2fd6",
+      "views": [
+        [
+          110,
+          -14
+        ]
+      ],
+      "bounds": [
+        0.9153519038528278
+      ]
+    },
+    "slow": {
+      "phase": "v1",
+      "key": "V1",
+      "clip": "02_slow_walk",
+      "suite": "base",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ]
+      ],
+      "policy": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+      "frames": "ec5d96adc2a3b42ee4ed2141efaba6de1f3b8b8e77fa9c8528daaa945f7cb1bb",
+      "reference": "1e7fd2db4eaa9b83e643bc5480f5e79b01fe721a3214c6e18b520205244b0b0d",
+      "mj": {
+        "root": 0.09032427445001982,
+        "joint": 0.26434179377928635,
+        "fall": null,
+        "success": false,
+        "peak_mm": 167.54983651328232,
+        "peak_step": 191
+      },
+      "mx": {
+        "root": 0.09252339837407735,
+        "joint": 0.26658736997933147,
+        "fall": null,
+        "success": false,
+        "peak_mm": 170.252388954513,
+        "peak_step": 193
+      },
+      "bounds": [
+        0.8705117070646102
+      ]
+    },
+    "fall": {
+      "phase": "v1",
+      "key": "V1",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ]
+      ],
+      "policy": "38b3fe2a3b79d6835bead11407aa747df81925229a9db48e21559b5a885fa9ca",
+      "frames": "4971bf95401a1103b3c5008a81624fcf70c1d3fd31e02ca76f2540553160d4fd",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.34015068408952875,
+        "joint": 0.4334050097038596,
+        "fall": 57,
+        "success": false,
+        "peak_mm": 676.7253877132254,
+        "peak_step": 200
+      },
+      "mx": {
+        "root": 0.31967414027903607,
+        "joint": 0.42591877948903084,
+        "fall": 44,
+        "success": false,
+        "peak_mm": 607.0762467744403,
+        "peak_step": 200
+      },
+      "bounds": [
+        0.9280762473984624
+      ]
+    },
+    "back": {
+      "phase": "e2",
+      "key": "C-123",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ],
+        [
+          75,
+          -43
+        ]
+      ],
+      "policy": "4babe8694fccfa90da057b39d0845a1694c85e4e3fc38853fb8dac1324361fcc",
+      "frames": "f155d89e47a8ce055281c83a903646bcf0412fb267471e5461689f1388b6d1c0",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.5343122214772406,
+        "joint": 0.2093317594399484,
+        "fall": null,
+        "success": false,
+        "peak_mm": 1187.5083143706606,
+        "peak_step": 200,
+        "cm": -36.15477772323232
+      },
+      "mx": {
+        "root": 0.5301214304817077,
+        "joint": 0.2092576766772224,
+        "fall": null,
+        "success": false,
+        "peak_mm": 1183.3564861047018,
+        "peak_step": 200,
+        "cm": -35.7389150899896
+      },
+      "bounds": [
+        0.893010175505288,
+        0.9152969073252637
+      ]
+    },
+    "yaw": {
+      "phase": "e4",
+      "key": "YL-42",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ],
+        [
+          75,
+          -43
+        ]
+      ],
+      "policy": "550d7efc970a717d176e0ba69529057b10e2393dab6046bc703d52ddba4610d9",
+      "frames": "84a2852eee1b05d3c228ac01f3cf56695688a48ddada6ebe60107a8207ab6401",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.19171201451369,
+        "joint": 0.1395020281167676,
+        "fall": null,
+        "success": false,
+        "peak_mm": 371.5905017735945,
+        "peak_step": 195,
+        "cm": 47.747118298962626
+      },
+      "mx": {
+        "root": 0.16892374201489813,
+        "joint": 0.14071655495053256,
+        "fall": null,
+        "success": false,
+        "peak_mm": 324.50723940114847,
+        "peak_step": 195,
+        "cm": 52.80197035563411
+      },
+      "bounds": [
+        0.9189140052392027,
+        0.900569851642532
+      ]
+    },
+    "pose": {
+      "phase": "e7",
+      "key": "PGA-42",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ],
+        [
+          75,
+          -43
+        ]
+      ],
+      "policy": "81f7473415e4317e4c2267fd2c269770b43232c7d886f39dbfc43de2cf5e1595",
+      "frames": "d64b046d78cefa4c3c2d1b204c5bac0089ecc798eebb055ab270913a3492a2b3",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.05420776506477306,
+        "joint": 0.15070506093035083,
+        "fall": null,
+        "success": true,
+        "peak_mm": 82.02547395027786,
+        "peak_step": 67,
+        "cm": 78.31113596078289
+      },
+      "mx": {
+        "root": 0.0560762131802427,
+        "joint": 0.150887244049063,
+        "fall": null,
+        "success": true,
+        "peak_mm": 90.27650748107712,
+        "peak_step": 67,
+        "cm": 79.18041810140221
+      },
+      "bounds": [
+        0.8912186411120523,
+        0.8899848127968882
+      ]
+    },
+    "repeat": {
+      "phase": "e7",
+      "key": "PGA-123",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ],
+        [
+          75,
+          -43
+        ]
+      ],
+      "policy": "0d346b6ef2fc0ba67418f166c75f20b6d7f5d90e6f90965ec705532474b334de",
+      "frames": "9cf62fb259578095724be514d7edab41dc187eda2222eb65fa62518d5943a61d",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.04853062761313509,
+        "joint": 0.1430123497940329,
+        "fall": null,
+        "success": true,
+        "peak_mm": 97.07876972958418,
+        "peak_step": 61,
+        "cm": 80.4931785316219
+      },
+      "mx": {
+        "root": 0.05429291225599379,
+        "joint": 0.14389717255685988,
+        "fall": null,
+        "success": true,
+        "peak_mm": 109.86502303144792,
+        "peak_step": 61,
+        "cm": 80.5055409420631
+      },
+      "bounds": [
+        0.896525264736746,
+        0.9015377828795597
+      ]
+    },
+    "walk": {
+      "phase": "e7",
+      "key": "PGA-42",
+      "clip": "02_slow_walk",
+      "suite": "base",
+      "delay": 24,
+      "views": [
+        [
+          110,
+          -14
+        ]
+      ],
+      "policy": "81f7473415e4317e4c2267fd2c269770b43232c7d886f39dbfc43de2cf5e1595",
+      "frames": "6e347e5df9d6a2afcd1047cedb86bdaa245d7fed2faf3b49d5a89a4bf486ba93",
+      "reference": "1e7fd2db4eaa9b83e643bc5480f5e79b01fe721a3214c6e18b520205244b0b0d",
+      "mj": {
+        "root": 0.018767900225818618,
+        "joint": 0.11045415848945618,
+        "fall": null,
+        "success": true,
+        "peak_mm": 31.645687400375106,
+        "peak_step": 40
+      },
+      "mx": {
+        "root": 0.019237518905963064,
+        "joint": 0.11124843694619455,
+        "fall": null,
+        "success": true,
+        "peak_mm": 36.62748462611627,
+        "peak_step": 43
+      },
+      "bounds": [
+        0.8826800683080718
+      ]
+    },
+    "dance": {
+      "phase": "e7",
+      "key": "PGA-123",
+      "clip": "h03_dance",
+      "suite": "held",
+      "delay": 24,
+      "views": [
+        [
+          173,
+          -10
+        ],
+        [
+          145,
+          -12
+        ]
+      ],
+      "policy": "0d346b6ef2fc0ba67418f166c75f20b6d7f5d90e6f90965ec705532474b334de",
+      "frames": "9cf62fb259578095724be514d7edab41dc187eda2222eb65fa62518d5943a61d",
+      "reference": "08f041c4ff308b70abc0e15e362d2ed74f6e1253480b0ef01c2fcb95e66727a8",
+      "mj": {
+        "root": 0.009413430728867474,
+        "joint": 0.2660639792641949,
+        "fall": null,
+        "success": true,
+        "peak_mm": 14.337973900668619,
+        "peak_step": 187
+      },
+      "mx": {
+        "root": 0.009010851162659029,
+        "joint": 0.25442108593519824,
+        "fall": null,
+        "success": true,
+        "peak_mm": 13.270494919760429,
+        "peak_step": 197
+      },
+      "bounds": [
+        0.9047671299009968,
+        0.8752038327441268
+      ]
+    },
+    "peak": {
+      "phase": "e7",
+      "key": "PGA-123",
+      "clip": "h04_run",
+      "suite": "held",
+      "delay": 32,
+      "views": [
+        [
+          110,
+          -14
+        ],
+        [
+          40,
+          -23
+        ]
+      ],
+      "policy": "0d346b6ef2fc0ba67418f166c75f20b6d7f5d90e6f90965ec705532474b334de",
+      "frames": "9cf62fb259578095724be514d7edab41dc187eda2222eb65fa62518d5943a61d",
+      "reference": "f4a8a37ca0a7b14da1fc4ec4dab3325dc77f715755ebbb683fe53958152a835a",
+      "mj": {
+        "root": 0.05055665621701053,
+        "joint": 0.1432530714636603,
+        "fall": null,
+        "success": true,
+        "peak_mm": 99.35583126752292,
+        "peak_step": 60,
+        "cm": 81.18636133307965
+      },
+      "mx": {
+        "root": 0.05522191978980671,
+        "joint": 0.1429533839254856,
+        "fall": null,
+        "success": true,
+        "peak_mm": 112.97515877106768,
+        "peak_step": 61,
+        "cm": 81.51885949509277
+      },
+      "bounds": [
+        0.9043361466290413,
+        0.892108006325625
+      ]
+    },
+    "arms": {
+      "phase": "e7",
+      "key": "PGA-42",
+      "clip": "arm_circles",
+      "suite": "video",
+      "delay": 24,
+      "views": [
+        [
+          173,
+          -10
+        ],
+        [
+          135,
+          -12
+        ]
+      ],
+      "policy": "81f7473415e4317e4c2267fd2c269770b43232c7d886f39dbfc43de2cf5e1595",
+      "frames": "7cb6afe6e5d564b00320ad037b2d62563cdaac58569ee85560dca6587bc6d935",
+      "reference": "577e35797b4c97b026a76f974af77c7606a55af126f0c4e2840facaf8bffd81c",
+      "mj": {
+        "root": 0.006628817185776962,
+        "joint": 0.07027573123559153,
+        "fall": null,
+        "success": true,
+        "peak_mm": 11.250898183074987,
+        "peak_step": 200
+      },
+      "mx": {
+        "root": 0.004534268982607459,
+        "joint": 0.06990012154530315,
+        "fall": null,
+        "success": true,
+        "peak_mm": 8.950427249613984,
+        "peak_step": 54
+      },
+      "bounds": [
+        0.9125898373944075,
+        0.8702742266217869
+      ]
+    },
+    "trunk": {
+      "phase": "e7",
+      "key": "PGA-123",
+      "clip": "trunk_circles",
+      "suite": "video",
+      "delay": 24,
+      "views": [
+        [
+          145,
+          -15
+        ]
+      ],
+      "policy": "0d346b6ef2fc0ba67418f166c75f20b6d7f5d90e6f90965ec705532474b334de",
+      "frames": "83853527ce90676d7669a73155d4b4bdc7615388ae8968bd0cbe92fc9229cb5f",
+      "reference": "b89e1a087bb28b587419361174a537ea9b6d775ab8b301054721674e5aaed6e5",
+      "mj": {
+        "root": 0.030331600146107977,
+        "joint": 0.11220928019499068,
+        "fall": null,
+        "success": true,
+        "peak_mm": 49.54107588811894,
+        "peak_step": 177
+      },
+      "mx": {
+        "root": 0.029688345312574648,
+        "joint": 0.11305679881492678,
+        "fall": null,
+        "success": true,
+        "peak_mm": 50.219223301098324,
+        "peak_step": 152
+      },
+      "bounds": [
+        0.9159298226396034
+      ]
+    },
+    "leg": {
+      "phase": "e7",
+      "key": "PGA-42",
+      "clip": "single_leg",
+      "suite": "video",
+      "delay": 24,
+      "views": [
+        [
+          173,
+          -10
+        ],
+        [
+          110,
+          -14
+        ]
+      ],
+      "policy": "81f7473415e4317e4c2267fd2c269770b43232c7d886f39dbfc43de2cf5e1595",
+      "frames": "7cb6afe6e5d564b00320ad037b2d62563cdaac58569ee85560dca6587bc6d935",
+      "reference": "b63ca4e2fc209180151a966a8a88fe3b00be38cf5a66e0cb99ba3bb5c8714b45",
+      "mj": {
+        "root": 0.03781931931727845,
+        "joint": 0.14308886110914834,
+        "fall": null,
+        "success": true,
+        "peak_mm": 50.28376472257093,
+        "peak_step": 86
+      },
+      "mx": {
+        "root": 0.03536917239521434,
+        "joint": 0.14648844092896843,
+        "fall": null,
+        "success": true,
+        "peak_mm": 47.09347035925061,
+        "peak_step": 91
+      },
+      "bounds": [
+        0.9110724483557295,
+        0.9001097572523177
+      ]
+    }
+  }
+}

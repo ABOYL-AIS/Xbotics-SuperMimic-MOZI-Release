@@ -1,0 +1,12 @@
+--- a/rl/tasks/supermimic/rewards.py
++++ b/rl/tasks/supermimic/rewards.py
+@@ -213,2 +213,9 @@
+     reward = sum(w * torch.exp(-err / (std**2)) for err, w, std in terms)
++    # Give moving references a short-horizon world-frame root velocity objective.
++    root_xy_velocity = target_lin_vel[..., 0, :2]
++    speed_sq = root_xy_velocity.square().sum(-1)
++    moving = speed_sq / (speed_sq + 0.03 ** 2)
++    velocity_error = (pred_lin_vel[..., 0, :2] - root_xy_velocity).square().sum(-1)
++    reward = reward + 2.0 * moving * torch.exp(-velocity_error / 0.07 ** 2)
++
+ 

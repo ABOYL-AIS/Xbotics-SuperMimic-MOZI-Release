@@ -1,0 +1,144 @@
+{
+  "utc": "2026-12-26T05:16:00.209834+00:00",
+  "attempts": [
+    {
+      "job": "dr-123",
+      "job_id": "j366b2d741da04dce",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "user_lease",
+      "gpu_indices": [
+        1
+      ]
+    },
+    {
+      "job": "dr-123",
+      "job_id": "j32a6dcc9b7f64a5e",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "missing_git"
+    },
+    {
+      "job": "dr-42",
+      "job_id": "jcd36edfe06ec433d",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "user_lease",
+      "gpu_indices": [
+        0
+      ]
+    },
+    {
+      "job": "dr-42",
+      "job_id": "j133a98b5b07644f8",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "missing_git"
+    },
+    {
+      "job": "dr-456",
+      "job_id": "j63c22cdab5c14250",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "user_lease",
+      "gpu_indices": [
+        2
+      ]
+    },
+    {
+      "job": "dr-456",
+      "job_id": "jcc22fd9825d34e64",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "missing_git"
+    },
+    {
+      "job": "kl-123",
+      "job_id": "j97e025ee979f4ec8",
+      "revision": "59330b4",
+      "state_at_scan": "running",
+      "kind": "lab",
+      "gpu_indices": [
+        1
+      ]
+    },
+    {
+      "job": "kl-123",
+      "job_id": "j2b403ad68b4a4a0f",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "evaluation_module_import"
+    },
+    {
+      "job": "kl-42",
+      "job_id": "je185a9fc950949e2",
+      "revision": "59330b4",
+      "state_at_scan": "running",
+      "kind": "lab",
+      "gpu_indices": [
+        2
+      ]
+    },
+    {
+      "job": "kl-42",
+      "job_id": "j7ee0f4860f0347e4",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "evaluation_module_import"
+    },
+    {
+      "job": "kl-456",
+      "job_id": "j90f2a0409231486e",
+      "revision": "59330b4",
+      "state_at_scan": "running",
+      "kind": "lab",
+      "gpu_indices": [
+        1
+      ]
+    },
+    {
+      "job": "kl-456",
+      "job_id": "j1a08e79a91474dba",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "evaluation_module_import"
+    },
+    {
+      "job": "short-123",
+      "job_id": "jd3ad7302dee24b4f",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "lab",
+      "gpu_indices": [
+        3
+      ]
+    },
+    {
+      "job": "short-42",
+      "job_id": "j6ac6e866ccbb433b",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "user_lease",
+      "gpu_indices": [
+        3
+      ]
+    },
+    {
+      "job": "short-42",
+      "job_id": "j013bc8d23c774b99",
+      "revision": "c2ea03a",
+      "state_at_scan": "failed_before_first_update",
+      "reason": "missing_git"
+    },
+    {
+      "job": "short-456",
+      "job_id": "j87fe3c94aa76491b",
+      "revision": "c2ea03a",
+      "state_at_scan": "running",
+      "kind": "lab",
+      "gpu_indices": [
+        6
+      ]
+    }
+  ]
+}

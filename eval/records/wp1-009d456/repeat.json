@@ -1,0 +1,23 @@
+{
+  "comparison": "Preflight vs clean run, gzip decoded, excluding media",
+  "sha256": {
+    "contacts.csv.gz": "055250f0dfb3c5cce370f6174c2a6ef9e97dd40a16727c6dd02ccc2729fb65de",
+    "errors.csv.gz": "f2307bf9e27e435bf29b9a4cff8c20af7b81c1b64c766dd8595136e75d62e859",
+    "frames.csv.gz": "0d0842787eafbbc18564f844e1df058edee921c9e2eb48b999fbb021b710d6a8",
+    "free_prefix.csv": "78880df7b3cf56ff9ab5da745a5880685844a2eddbf966651514831d59142404",
+    "interface.json": "4ff6d15ccd216f63921222afd122edda190327c9169d63df4e41b0d4d3d4bd75",
+    "interface_bam.csv.gz": "ed81bd32af4d4c0fef683cc42ea8de0625645caab519cc16fbda06284d7c991b",
+    "joint_rmse_rad.csv": "bb85d0836d4f4bd7877c7a4310b8bb97f08bca09481b54a728907bb7ca29e30c",
+    "mj_limit_sensitivity.json": "09d30e106e1c6f74f64b6345c3074e85e89fae09f11cbd7ac8807ec2f6917a17",
+    "mj_oracle/errors.csv.gz": "b4a57a9a27183bc708d9810ed1db264753a1344e972e80e1c47fc1fc1610be1b",
+    "mj_oracle/frames.csv.gz": "baecab3b9586c46e5361cbee7821ca8cb232c980f6e7117a1781d1ebdc939ff6",
+    "mj_oracle/tracking.json": "eabc36148199226c923933021a6251be05edb4b5c6b5652c1e604ad44943ef92",
+    "mx_limits.csv.gz": "df2a5228a9633e9cbca6f83eba8f00b5a0a5faece3b4913390031275a030d0af",
+    "paired.csv": "5a326249cb7ef0857ff25ce080a9eab27388723d65628be0cd0b457f2a4d4957",
+    "paired.json": "963e9c378a3e5b9f9df201d6744530c6264e449fadf81852a6518cbc0fe5f292",
+    "pose/pose.json": "280195e2a1351297efa5cff0811e465a07f9c0f09f5aacc5f2d941212fdf8ec6",
+    "refs/quality.json": "581b56c2d597b3dbe1024b51877bd29c20cf99a05ea0f072aa6110fcf4db407f",
+    "split.json": "008787243684ccde7203afbd044b4f657f6f91a559f141ee08fb588198e3c92d",
+    "summary.csv": "88c850e26c9da8652dc6cf61c30ef12f231dd588d9a718561c44eca918083d0f"
+  }
+}

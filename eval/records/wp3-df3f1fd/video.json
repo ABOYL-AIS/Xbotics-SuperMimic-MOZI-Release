@@ -1,0 +1,16 @@
+{
+  "demo_3min.mp4": {
+    "sha256": "dda9ad0bfa66b93c815e0408b6e3c7639cf53f4fc7b01f354c9c9b94f3b2b086",
+    "frames": 7400,
+    "seconds": 148.0,
+    "fps": 50,
+    "bytes": 8951351
+  },
+  "demo_preview.mp4": {
+    "sha256": "8356639d6b2b977106102d1ec2a0a033193b2c2f621230da4175c749ce2fc313",
+    "frames": 3700,
+    "seconds": 148.0,
+    "fps": 25,
+    "bytes": 2745693
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "versions": {
+    "numpy": "2.2.6",
+    "mujoco": "3.10.0",
+    "onnxruntime-gpu": null,
+    "onnxruntime": "1.32.0",
+    "torch": "2.9.1+cu128",
+    "mujoco-warp": "3.8.1",
+    "warp-lang": "1.12.0",
+    "mjlab": "1.3.0",
+    "rsl-rl-lib": "5.0.1",
+    "better-actuator-models": "1.0.1"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model_id": "moziv1.1-1128",
+  "dof": 19,
+  "policy_dt": 0.02,
+  "bam_api_compatible": true,
+  "cuda_available": true,
+  "motion_clips": [
+    "01_stand",
+    "02_slow_walk",
+    "03_left_turn",
+    "04_arm_gesture",
+    "05_upper_body_dance"
+  ],
+  "motion_frames": 1005,
+  "motion_sha256": "d122696b527c212f2b7db466ab51d190dd9e5f1d6520d22d6863cd13b6e75589",
+  "verified_replay_endpoints": 3000,
+  "full_replay_csv_equal": true,
+  "training_steps": 131072
+}

@@ -1,0 +1,442 @@
+{
+  "P-42": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 10000,
+    "seed": 42,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/reward_cfg.py",
+      "rl/tasks/supermimic/e5_velocity.py",
+      "rl/tasks/supermimic/rewards.py"
+    ],
+    "manifest_sha256": "b3d156eb56c1d70d4943a5ad269cfa87b05994e8aa0867f6578914585dac3191",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "ad9e65549eb73d5a557029b5acb4322984ca1f5142ab16d6a5d82368891ff11c",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "c9e967f75132e4078a76e3fb4d414b986ba801cced8cc77cae297bf3ef121b66",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "102d4040a3ef826336d2fa3f54e579bddf3a616941c4f74d942e931dcb2f6e5f",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "b22763e870d4e501320633350f4db9104466ec3e11e7eeea73ddc9bf02290a1d",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "3a611d0f1b01ec1fed91b00d3344042769044c8d6e6779de9c8aaee6e77631eb",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "b2e3c550cf00093a0bed088de1877bb020a100dab2a9f17dd86eb6fcc0a81dba",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "d6018f499de0bd7c085781b21b26f43dae98e6899c4993f887206c99202491b8",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "ba9113189a021a9102877ce414c3c0f442b85399eecb732de69fe639d9109881",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "6eff571e0fcf742ea5ea137707d35014257cdc68e9ceda1dabed5de3bc641f46",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "811093b6867407476a17dadc96b8444eaa43fac99353e63e1e2cd74a17e032f2",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "P-123": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 10000,
+    "seed": 123,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/reward_cfg.py",
+      "rl/tasks/supermimic/e5_velocity.py",
+      "rl/tasks/supermimic/rewards.py"
+    ],
+    "manifest_sha256": "e6fb9dc85d920705403e07c80da7c50a9e50f6dbd5e7994b152679c3441927d4",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "d10f45e7c637af9f89ce1769873e5af34ad5f68d1b1340964002a494102faa99",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "7679fa8563dafed8b765bd7a10f18b4eeadd600248749781461090258183b739",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "60834a637ecfa935f85f017d7b831fcaa0f08da64ce7f4f766fdd24bed00cb5c",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "f8dc700833772b7b8ff9e9b0651df7c756dc3a8f791e3bdb68ea23d9b3851a74",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "7d8f0b73d3f2b049e2ab85392b7f3c8169cc2862fa3f2160b29554cb4e2c77ad",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "ace731504c4f75706f9fc3ab71c2c110397f7ae0c4a3ccd22ba850a038bc405e",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "9b4048c7d1a2a5ec9687433767442b7c2499cb2227817b35ea0b0aad7deaf4e5",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "70816ed309f424d82d6769047614452a0971012d442ba277297632e8a51fbbd1",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "03a08f24b1d0f5afbe983ff4a9b2c514b637587ad5e5f10f0430dd96aa2b08f0",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "d9e5eca88ef85a1d9937396932d6a1cf807bcdfe3072607994a65c50e8d475e0",
+        "yaw": "none",
+        "width": 944,
+        "last_term": "motion_anchor_ori_b",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "PG-42": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 10000,
+    "seed": 42,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/reward_cfg.py",
+      "rl/tasks/supermimic/e5_velocity.py",
+      "rl/tasks/supermimic/representations.py",
+      "rl/tasks/supermimic/rewards.py",
+      "rl/tasks/supermimic/runners/exporter.py"
+    ],
+    "manifest_sha256": "8cb376c338b6a6d14e5d37d24560e9d75c0eeb0951c7f2ddf671e68e8aed6fbc",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "edf583bd20f0754e51042b5a5de0e0ddde28bd8eaf079295c761cbc65eb38d5c",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "30df592cbd7d589bcf12e944d1cb283b410455a743988aff45de5381a177b05c",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "b052405bb1057cd756234a2e732b474b2da606e00dbd60b340de18c3b41c713d",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "313049637ff6b6c271fbee8e4e92db7c8c2c8d4c1aeb6ecbe57c0a4614b45e42",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "c3fc420a3ec97815ec0e12c3c1afcf7f0ee602c9173f6b05d75c7dab4c976cb6",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "cf4b17b9acd7e57c0a86661fac7f345e15609569713ba6542359e9898e1454e7",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "9d8183bbb4bc5594bc466b09ef8218eb870156de5b05b48328411b5acff1c458",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "ec0bac7f608a022ed29a7820dd395ad9c313e91fa91036220a2b48feae53eb28",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "9858cd74ebaa38a9f8898771c0a2b02d917fba0ab735e8d681d82c36221dd422",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "c7b542da8f5a0ff571cf20ee5e2af8e4807509dc34bce102426d59bb4773cf3b",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  },
+  "PG-123": {
+    "recipe": {
+      "anchor_ori_yaw_align": "none",
+      "actor_hidden_dims": [
+        768,
+        768
+      ],
+      "critic_hidden_dims": [
+        768,
+        768
+      ],
+      "wm_hidden_dims": [
+        768,
+        768,
+        768
+      ],
+      "history_encoder_dim": 192
+    },
+    "iterations": 10000,
+    "seed": 123,
+    "changed_sources": [
+      "rl/tasks/supermimic/configs/reward_cfg.py",
+      "rl/tasks/supermimic/e5_velocity.py",
+      "rl/tasks/supermimic/representations.py",
+      "rl/tasks/supermimic/rewards.py",
+      "rl/tasks/supermimic/runners/exporter.py"
+    ],
+    "manifest_sha256": "6f6d8c787442548956d48d9d18586215b662871890d8cbd8b361ed1ee3259fdd",
+    "policies": [
+      {
+        "step": 1000,
+        "sha256": "fcbd599f39f2c14cc6806db0281b6b68127d939e05205d4fb7cfe92421a8f276",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 2000,
+        "sha256": "1ce351f1971fedbf551b067ddfe7740430b7727bb316643d0f7641c95772dda3",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 3000,
+        "sha256": "15e0b08f4c4d0d4cb31b5c7717dbc789ed56330be289a91a5f79b10f088595ee",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 4000,
+        "sha256": "db0af4065d12f70c1569d3bc976f2653fce5c7470c2b09820e8f3d8f889137f5",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 5000,
+        "sha256": "2f13f716823d83b3fddb086805ceb1598bf647de27ceed9e99d506a21d60e673",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 6000,
+        "sha256": "b5f9c7abfeaf27277939176ced9a9fb221746e47e40e25ffdf953719fef23f59",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 7000,
+        "sha256": "3a100adc51c637c66ab905cd71ca4af3f4b8e4ef09ed6cf86ae15674867b6ccd",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 8000,
+        "sha256": "55de85f676397ad0e35459ddf40468fcfa94401995f9a050ad8ac3e10d0cebf9",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 9000,
+        "sha256": "cc96b3323dd18eddf5e02d49f1fc0f7c67790d1b0b7147b66b7581c70fa781b6",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      },
+      {
+        "step": 10000,
+        "sha256": "a0e2b1c5dc92daa16d0c8987a858ef175d873c577aee05f7a66ee311753727a5",
+        "yaw": "none",
+        "width": 946,
+        "last_term": "rel_pos_b_xy_0p25_clipped",
+        "library": "4e87fc7fe508f24f779060ad1369c1fa3769f77aa6f725d04c1e27fd825d9fca"
+      }
+    ]
+  }
+}

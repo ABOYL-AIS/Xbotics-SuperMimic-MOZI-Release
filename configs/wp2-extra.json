@@ -1,0 +1,75 @@
+{
+  "dataset": "LAFAN1 (Ubisoft La Forge)",
+  "revision": "94084601bacdf9cc3764b5c73daaeccae6035fac",
+  "archive_sha256": "ea918082b500a5d158e9d3aa39039df04cd42e25f5c02fe8f7e88e8e9365a977",
+  "source_fps": 30,
+  "clips": [
+    {
+      "id": "06_walk",
+      "source": "walk2_subject1.bvh",
+      "first_frame": 1350,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.52,
+      "arms": 0.35,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "07_walk",
+      "source": "walk3_subject2.bvh",
+      "first_frame": 900,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.53,
+      "arms": 0.36,
+      "root_scale": 0.115,
+      "yaw_gain": 1
+    },
+    {
+      "id": "08_turn",
+      "source": "walk3_subject5.bvh",
+      "first_frame": 2611,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.52,
+      "arms": 0.36,
+      "root_scale": 0.105,
+      "yaw_gain": 0.75
+    },
+    {
+      "id": "09_stride",
+      "source": "walk1_subject2.bvh",
+      "first_frame": 1350,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.6,
+      "arms": 0.4,
+      "root_scale": 0.125,
+      "yaw_gain": 0.9
+    },
+    {
+      "id": "10_dance",
+      "source": "dance1_subject2.bvh",
+      "first_frame": 540,
+      "source_seconds": 2,
+      "speed": 0.5,
+      "legs": 0.24,
+      "arms": 0.52,
+      "root_scale": 0.055,
+      "yaw_gain": 0.45
+    }
+  ],
+  "evaluation": {
+    "delay_ms": [
+      16,
+      24,
+      32
+    ],
+    "min_height_m": 0.12,
+    "min_upright_cosine": 0.5,
+    "success_joint_rmse_rad": 0.3,
+    "success_root_rmse_m": 0.08
+  },
+  "ik_max_nfev": 400
+}

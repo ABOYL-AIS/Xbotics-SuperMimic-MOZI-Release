@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "clip": "h01_walk_pose",
+      "delay_ms": 24,
+      "first_video_frame": 0,
+      "verdicts": {
+        "mj": true,
+        "mx": true
+      },
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    },
+    {
+      "clip": "h02_walk",
+      "delay_ms": 24,
+      "first_video_frame": 200,
+      "verdicts": {
+        "mj": false,
+        "mx": false
+      },
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    },
+    {
+      "clip": "h03_dance",
+      "delay_ms": 24,
+      "first_video_frame": 400,
+      "verdicts": {
+        "mj": false,
+        "mx": false
+      },
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    },
+    {
+      "clip": "h04_run",
+      "delay_ms": 24,
+      "first_video_frame": 600,
+      "verdicts": {
+        "mj": false,
+        "mx": false
+      },
+      "first_fall_s": {
+        "mj": null,
+        "mx": null
+      }
+    }
+  ],
+  "files": {
+    "paired.mp4": {
+      "sha256": "52c2f3610a5971289a15fca434294b369f1d7c7e57fe1a10546bfa6b31bba404",
+      "frames": 800,
+      "fps": 50,
+      "duration_s": 16.0
+    },
+    "paired-preview.mp4": {
+      "sha256": "b953651768a4565aa8fdbcf4053c5c87dd5e62458cd2231bd17dee22459d66d7",
+      "frames": 400,
+      "fps": 25,
+      "duration_s": 16.0
+    }
+  }
+}
