@@ -1,0 +1,20 @@
+[
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.035316,
+    "mx_trials": 655,
+    "seed": 42
+  },
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.036843,
+    "mx_trials": 655,
+    "seed": 123
+  },
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.036563,
+    "mx_trials": 655,
+    "seed": 456
+  }
+]

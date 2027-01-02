@@ -1,0 +1,91 @@
+{
+  "dry_runs": [
+    {
+      "arm": "sm512",
+      "envs": 2048,
+      "lock": "690370b23789b2f2a6d49d1b57cdb1fa288252072de6ddea71486887e3e2d55e",
+      "parent": null,
+      "probe": false,
+      "seed": 42,
+      "start": 0,
+      "steps": 49152,
+      "train": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "transitions": 100663296
+    },
+    {
+      "arm": "sm512",
+      "envs": 2048,
+      "lock": "690370b23789b2f2a6d49d1b57cdb1fa288252072de6ddea71486887e3e2d55e",
+      "parent": null,
+      "probe": false,
+      "seed": 123,
+      "start": 0,
+      "steps": 49152,
+      "train": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "transitions": 100663296
+    },
+    {
+      "arm": "sm512",
+      "envs": 2048,
+      "lock": "690370b23789b2f2a6d49d1b57cdb1fa288252072de6ddea71486887e3e2d55e",
+      "parent": null,
+      "probe": false,
+      "seed": 456,
+      "start": 0,
+      "steps": 49152,
+      "train": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "transitions": 100663296
+    }
+  ],
+  "entry": "97902a5e2ab048956362a4c334258506463c0629df5b5214df6d7736ae74e86d",
+  "inputs": 128,
+  "mode": "cpu_init",
+  "motion": "be56ba849fdd20ba4db456a35aabc02079d486840b36c303207467532f618057",
+  "native_onnx": 8.940696716308594e-8,
+  "onnx": "10b1d5f255cc99ff2d27951c3afe37214e80e018cac50e6f67c381bc78eb3d28",
+  "parity": {
+    "mj": {
+      "action_max_abs": 1.0977964848279953e-7,
+      "steps": 64,
+      "target_max_abs": 9.387731553234246e-8
+    },
+    "mx": {
+      "action_max_abs": 8.940696716308594e-8,
+      "steps": 64,
+      "target_max_abs": 9.387731553234246e-8
+    }
+  },
+  "ref": "96fb902202251a36f5a6914a236cdc802ef61ef568d8037ba3ced1e982bb5244",
+  "reference": "2a74510328703d93d5c3d30dd8d149d106b346d16178625cb3dd17830200291e",
+  "shapes": {
+    "critic": [
+      569,
+      512,
+      512,
+      1
+    ],
+    "decoder": [
+      319,
+      512,
+      512,
+      19
+    ],
+    "history": [
+      504,
+      192
+    ],
+    "motion": [
+      442,
+      512,
+      512,
+      64
+    ],
+    "privileged_head": [
+      192,
+      51
+    ]
+  },
+  "train_count": 579,
+  "revision": "aebdb28795407c2b99b9689a67b447e229d8d939",
+  "log": "d05876a25e36bcef083d9b6a589ab06fe8aad3bd5fdcf7b18856274cf3bfa473"
+}

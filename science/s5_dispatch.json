@@ -1,0 +1,40 @@
+{
+  "curr-sm-123": {
+    "id": "j0121acc379424aee",
+    "revision": "216909046338823b148fa7b71e92da45fa1bf6d1"
+  },
+  "curr-sm-42": {
+    "id": "j4cad6bc3e67b4815",
+    "revision": "216909046338823b148fa7b71e92da45fa1bf6d1"
+  },
+  "curr-sm-456": {
+    "id": "j53b240adc7b5404b",
+    "revision": "216909046338823b148fa7b71e92da45fa1bf6d1"
+  },
+  "rev-sm-123": {
+    "failed_before_first_update": [
+      {
+        "id": "j44f1f86d01314a32",
+        "reason": "8.0 vs 8.5 V motor limit assertion",
+        "revision": "444f1fde59db3946c81e9ed642448ab6356c120d"
+      }
+    ],
+    "id": "jad875d7442324c7a",
+    "revision": "80448b4cda26a069052c30075fbc1c9e9a90975a"
+  },
+  "rev-sm-42": {
+    "failed_before_first_update": [
+      {
+        "id": "ja7f83dcbd8e6427b",
+        "reason": "8.0 vs 8.5 V motor limit assertion",
+        "revision": "444f1fde59db3946c81e9ed642448ab6356c120d"
+      }
+    ],
+    "id": "j28f25cf7668442a2",
+    "revision": "80448b4cda26a069052c30075fbc1c9e9a90975a"
+  },
+  "rev-sm-456": {
+    "id": "jadd5c3ebb07b4bff",
+    "revision": "80448b4cda26a069052c30075fbc1c9e9a90975a"
+  }
+}

@@ -60,6 +60,10 @@ def check_train():
 
 def recipe(arm):
     rec = get_recipe("gencoord-moziv1")
+    if arm == "curr-sm":
+        return replace(rec, actuator=replace(rec.actuator, delay_min_lag=4,
+                       delay_max_lag=8, delay_nominal_prob=1., delay_step_jitter_max=2),
+                       algo=replace(rec.algo, action_history_len=rec.action_history_len))
     if arm == "short":
         return replace(rec, algo=replace(rec.algo, policy_horizon=8))
     if arm != "dr":
@@ -113,6 +117,16 @@ def environment(seed, folder, arm="sm"):
     if arm == "dr":
         term = cfg.events["foot_friction"]
         term.func = match_ground(term.func)
+    if arm == "curr-sm":
+        from s5_train import curriculum
+        term = cfg.events["foot_friction"]
+        term.func = curriculum(term.func)
+    if arm == "slip-sm":
+        from s6_train import mild
+        term = cfg.events["foot_friction"]
+        term.func = mild(term.func)
+    if arm in ("rev-sm", "dual-sm"):
+        cfg.events["foot_solref"].params["nominal_prob"] = 1.0
     print("arm", arm, rec)
     if not {"foot_friction", "body_mass", "base_com", "bam_friction"} <= set(
         cfg.events
@@ -122,6 +136,9 @@ def environment(seed, folder, arm="sm"):
     conf = SuperMimicRunnerCfg.from_recipe(
         rec, max_iterations=STEPS, run_dir=str(folder)
     )
+    if arm == "curr-sm":
+        from s5_plan import LR
+        conf.policy = replace(conf.policy, lr=LR)
     conf.use_wandb = False
     conf.buffer_size = 128
     conf.wm.batch_size = conf.policy.batch_size = N
@@ -306,7 +323,7 @@ def restore(state, models, opts):
 def fit(r, arm, state):
     learner = r.policy_learner
     actor = learner.actor
-    sm = arm in ("sm", "dr", "short", "ua-sm", "scale-sm")
+    sm = arm in ("slip-sm", "dual-sm", "curr-sm", "rev-sm", "sm", "dr", "short", "ua-sm", "scale-sm")
     ppo = None if sm else PPO(actor, r.device)
     models = (
         [actor, learner.critic, r._dynamics, r._sim_context]
@@ -322,6 +339,21 @@ def fit(r, arm, state):
         if sm
         else [ppo.opt]
     )
+    parent = None
+    if arm == "curr-sm":
+        from s5_train import progress, warm_start
+        parent = warm_start(r, state, models, ROOT, digest)
+        progress(r, state["step"] % STEPS)
+    if arm == "rev-sm":
+        from s5_native import Native
+        native = Native(r.env.unwrapped)
+    if arm == "slip-sm":
+        from s6_train import strengthen
+        strengthen(r)
+    if arm == "dual-sm":
+        from s6_train import Alternating
+        from s6_plan import mx_steps
+        mixed = Alternating(r.env.unwrapped, state["step"])
     restore(state, models, opts)
     def milestone(step):
         if arm.startswith("scale-") and step in (6144, 12288, 24576, 49152) and step < STEPS:
@@ -373,6 +405,10 @@ def fit(r, arm, state):
     stride = 1 if sm else 32
     for i in range(state["step"], STEPS, stride):
         if sm:
+            if arm == "curr-sm":
+                progress(r, i)
+            if arm == "dual-sm":
+                mixed.switch(i)
             r.step()
             for _ in range(ratio(i)):
                 if buf.num_transitions >= cfg.wm.horizon:
@@ -403,12 +439,26 @@ def fit(r, arm, state):
                 "episode_ends": ends,
                 "peak_gib": torch.cuda.max_memory_allocated() / 2**30,
             }
+            if arm == "curr-sm":
+                from s5_plan import course
+                row.update(parent=parent, curriculum=course(i), kl_first=learner.s5_kl.item())
+            if arm in ("slip-sm", "dual-sm"):
+                mx = 0
+                if arm == "dual-sm":
+                    mixed.check(step)
+                    mx = mx_steps(step)
+                row.update(parent=None, mj_transitions=(step-mx)*N,
+                           mx_transitions=mx*N, mx_substeps=mx*N*5)
+            if arm == "rev-sm":
+                if native.calls != 5 * (step - state["step"]):
+                    raise RuntimeError("unexpected native integration count")
+                row.update(parent=None, mx_substeps=step * N * 5)
             with open("train.jsonl", "a") as f:
                 print(json.dumps(row, allow_nan=False), file=f)
             print(row, flush=True)
             stats.zero_()
         if step % INTERVAL == 0 or Path("checkpoint.request").exists():
-            extra = {}
+            extra = {"parent": parent} if parent else {}
             if sm:
                 extra.update(
                     prev=ratio._prev,
@@ -449,7 +499,18 @@ def export(r, actor, dest):
 
 
 def main(arm, seed, revision):
-    global TRAIN, LOCK, STEPS
+    global TRAIN, LOCK, STEPS, INTERVAL
+    if arm in ("slip-sm", "dual-sm"):
+        import s6_plan
+        if digest(LOCK) != s6_plan.TRAIN or (N, STEPS) != (2048, 24576):
+            raise ValueError("S6 budget or train lock")
+        INTERVAL = 1024
+    if arm in ("curr-sm", "rev-sm"):
+        import s5_plan
+        if digest(LOCK) != s5_plan.TRAIN or N != s5_plan.BATCH:
+            raise ValueError("s5 train lock")
+        STEPS = s5_plan.STEPS[arm]
+        INTERVAL = 512 if arm == "curr-sm" else 1024
     if arm.startswith("ua-"):
         TRAIN = ROOT / "s4/ua"
         LOCK = HERE / "s4locks/train.json"

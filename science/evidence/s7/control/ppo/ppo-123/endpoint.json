@@ -1,0 +1,21 @@
+{
+  "git_commit": "a1a16b6f523e3735b68edebb8f0fc6d0b644963b",
+  "interactions_per_second": 15567.316997752489,
+  "interruptions": [],
+  "job": {
+    "arm": "ppo",
+    "envs": 4096,
+    "inject": false,
+    "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+    "seed": 123,
+    "steps": 24576,
+    "transitions": 100663296,
+    "updates": 1024
+  },
+  "job_id": "j591219c6fbdd4473",
+  "log": "5770b3121146416ea1971c95f875beb302d6a0eb9b3d2b61834451e37136fa57",
+  "manifest": "1bb12f2c9d3872ecc1e91cdf8c012f33f775bfa72abd683c6eba35c5ece4525c",
+  "policy": "5e198c3d40e611c645002d72d5234c3e874196a1bc6c7c91215b256cbec0cc35",
+  "receipt": "80ab3a7623ff4d91cce8fb344f4372abe786b526510fa33c962836caf243e547",
+  "seconds": 6466.32274620817
+}

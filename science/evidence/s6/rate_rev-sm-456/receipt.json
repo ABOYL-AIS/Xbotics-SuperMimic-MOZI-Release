@@ -1,0 +1,21 @@
+{
+  "eval_commit": "1114cea856c55b9ffb7a2544d6d5853a2d0be8fa",
+  "eval_log_sha256": "7ec346650305eb1c36e70ba392f3d71d7182bdffc90f316617adce3cdfc73235",
+  "frozen": "6fb5ffacb2206d431fb9c38d27f8003ba193a33cc79aab59ab1b3a7e6cefa2eb",
+  "key": "rate_rev-sm-456",
+  "locks": {
+    "test": "8b98d88581ef22792e1bc38e9c128ecc23a3cc65778c42c31b91036414935e0e",
+    "train": "3ae4ae4b5d78e09e391eb5d75686436cd95f40f6b6ab61e506b5a4c20fba93f7"
+  },
+  "policy": "dae83a7ae2fc822db13c5cdfe70f0728ed0787cd6414dc368cb102d0aed39966",
+  "raw": {
+    "summary.json": "9ed1bbc65c7aa928f8e7374d6c4e6e02ba3e9031811ab97603a9638872cbebf4",
+    "survivors.json": "404a5d510eef22a0efcf3ce18d1e9f04ec087cdcb0adbc627dd463e6a3454f56",
+    "trials.csv": "c756498c20e0e5ce919d635fbe81b4daf3a9d364482e73799fb489cfe91c4fa9"
+  },
+  "seconds": [
+    287.03,
+    27.209
+  ],
+  "verify": "PASS 65 pairs 1497320 endpoints"
+}

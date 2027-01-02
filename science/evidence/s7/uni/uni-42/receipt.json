@@ -1,0 +1,19 @@
+{
+  "fk": "PASS 655 pairs 5318260 endpoints",
+  "git_commit": "8dd0468175026d39ed2e57f7dd70a902c05b04d0",
+  "key": "uni-42",
+  "log_sha256": "243056d30d00af5ae1e76c139a421b6c2fa7f9d54a844016a1bc11132fd5e367",
+  "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+  "policy": "7d6e9684ca0cee33878ec73c3945d5c10948be4c01eb5cdb1422cb2488fe3edf",
+  "rc": 0,
+  "real": [
+    "15m21.250s",
+    "1m23.096s"
+  ],
+  "sha256": {
+    "summary.json": "b09ca946aa29d7ed6e7258acde081a5422d15616838d251683eadbc75bc84b08",
+    "survivors.json": "9bb9ac2d28f0c25d185d48d3efff51dadeafe3d1beb0eb39774231fee77923bb",
+    "trials.csv": "34ff1d248b7eec0a72abd05559155b776bad4a6f4a1d249d44acb8e157c330c1"
+  },
+  "verified": "S7 VERIFIED uni-42 996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4"
+}

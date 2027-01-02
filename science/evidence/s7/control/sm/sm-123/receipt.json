@@ -1,0 +1,19 @@
+{
+  "fk": "PASS 655 pairs 5318260 endpoints",
+  "git_commit": "0bfbd08260e6a81d2bfc1802bf18f7ca338cd2aa",
+  "key": "control_sm-123",
+  "log_sha256": "88332c5e6600023d8f4c11205a76093cfefb0e6d481a0118e84e4eee78c641d5",
+  "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+  "policy": "1da4cc79949ebb61dcd8ea879f85606c60918ef4c9f4c38fa7757dc4fcc7bce8",
+  "rc": 0,
+  "real": [
+    "15m34.763s",
+    "1m16.774s"
+  ],
+  "sha256": {
+    "summary.json": "5a921e40fb87b01eb17246e5f3735c7d3e8fa35e4e2214ee6f3c37458bceb4d1",
+    "survivors.json": "b90d63a7af9a8790fb581f6442153b8c9aef660b943bdf9327fef5148bcc91d4",
+    "trials.csv": "f65da7ac0e37d9b017361d2ee0e4378ddc1b1f85942492371a8ac47a9860f0c9"
+  },
+  "verified": "S7 VERIFIED control_sm-123 996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4"
+}

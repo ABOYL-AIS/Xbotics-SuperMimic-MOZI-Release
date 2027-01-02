@@ -1,11 +1,12 @@
 {
   "added": [
     "RELEASE.json",
+    "science/release_counts.py",
     "verify_release.sh"
   ],
   "adjusted_sha256": {
     "README.md": {
-      "release": "773d6a1e86ec07d84725957b012f425eca4610e75938f14cbefb6c8a7835d307",
+      "release": "dd92018d9aee0c4d93f3a67e06a319b1cb6a58e32b6cc551d3785b32f36fb07a",
       "source": "ad6ac93b2d0f89b5809a33a857e52ee82f8dfe37fb8d71a505c92ed05e26afc5"
     },
     "docs/E1_MOZI.md": {
@@ -65,7 +66,7 @@
       "source": "7b1c5c0ce7436feaa9e61f47db3dd66f050767d55ffdf89cab448e7ea0f4fcf3"
     },
     "eval/records/final-e7/manifest.sha256": {
-      "release": "aa4feb2d3320ff842e21ee832cfdf1103ccd8543726a4de9e65a08ad807bf79a",
+      "release": "f33bdd405b2717d72af0f71f8317eda3ae4e0a50f3f9ff8d939a8a11a92a7dff",
       "source": "df8356ff73456c9b7d8eff11db0304e1afa9c5ed8ec90528471afed39fffce4f"
     },
     "eval/wp3_table.py": {
@@ -77,28 +78,380 @@
       "source": "558d1a73bc5bd35d3fbfa98d7c2ffca3b462cb5d2cf616d547815a35ff3889bd"
     },
     "science/README.md": {
-      "release": "e2e20bf0ae256e5fcc2995252f4a5e2ee64c7b93ee6d190b4c2d3dd673d16e80",
-      "source": "ab4448383c83265205aa48540f97dee1dc40993bf9c1a993586ccd5b052b2df9"
+      "release": "20a67581f6707bb6fd52c10fa2e3ea924527317013ab1537d862a963d230c9c2",
+      "source": "fe6a5faa8680540b9364d0b639b4ba76584caae2e9650424d45bc1e6988f2317"
+    },
+    "science/S7.md": {
+      "release": "4b4aa51e539b424daab710ad137049134ba89d40ec7cd76b9469928909556a23",
+      "source": "96596a46bbe073f23454596aabce25516a37c45da42520fb3bf532269899b433"
+    },
+    "science/S7_COLAB.md": {
+      "release": "15b0753b59ff6e57d7b38a454db312d6c123cf81b8d5f4a3352f97e449329beb",
+      "source": "bad454cf6932992971ef0edaa9e1fa689102605a09e87827538de9905bd283bd"
+    },
+    "science/S7_EXTERNAL.md": {
+      "release": "e73676823f5ced7df536fe1f6cfdd46dc55091a516b8fbded07a2b8c13abe40f",
+      "source": "f1eb454cb621a20fa3ddaef528f574cadb33a71e7cd7c1e392f7b8610a1c3a0c"
     },
     "science/chain.py": {
       "release": "b7007086e2ddcf387928edd28e6eeda17e134a087568efa8ee8552c8699360d7",
       "source": "2c8df1d0279abeae32affc9949557717c81cef38b43b2b302ceb468fb82df0c6"
     },
     "science/enqueue.py": {
-      "release": "564b878cf7496862b14c0a0564a9b7460d57c23b06f48504e1bbfe761623724c",
-      "source": "9811bf83e8b5f22f1cc82900f43d46fc13a739c74b6d9ad514434b636cc0a5bb"
+      "release": "ae5fd7a592eb3bf259d1cb16005af3710df76e090e609480146692abad8b353b",
+      "source": "4b1623460ed7a7ce785c137e3cbd5172fa277cae994bea6c4ad1bf548a6fbe2d"
+    },
+    "science/evidence/s2/mx-123/git_commit.txt": {
+      "release": "bedb16675341876a6c170ba25209927ac4a654ee488e75d30a41cd3781db6d2d",
+      "source": "860d4743199f62af0309f43f92fba4ffc9ae46db90b75136c9c30db91182df1b"
+    },
+    "science/evidence/s2/mx-123/receipt.json": {
+      "release": "6d3ae93a135174696c59ce15731f45de88a6af67969d4d83f3d135cb0c3e353a",
+      "source": "591be9b66b221534fc8507b2135350f93c9f118deecb648d8c4124dab39d0f01"
+    },
+    "science/evidence/s2/mx-42/git_commit.txt": {
+      "release": "db0b6df73e2aeba65dd2a7b385f64d24d47a16263260a038e80375b587d57cb0",
+      "source": "a4a22665eccf0df9239706523a7568de38666c5c1514bcb5cf801542335c1d3c"
+    },
+    "science/evidence/s2/mx-42/receipt.json": {
+      "release": "9e25fa957a7d9f78115b4ef7044acc5c19a5ced65a2c89590b3ebe1a9edcd8eb",
+      "source": "9d57d723043bf6693bebed3e86b97bc8c0a8a54195f8f247c778fc334c3c8961"
+    },
+    "science/evidence/s2/mx-456/git_commit.txt": {
+      "release": "c60dbfcd9d714634ae13f3aab8e167225bebe4d433171421b83588833d21f634",
+      "source": "d075a65b953e7d4289fd1cda65a90eac0ec3ed3411689a58c2fe7d5e894c9120"
+    },
+    "science/evidence/s2/mx-456/receipt.json": {
+      "release": "f50306b42a35d3e081986280f28c7da7330402fec5599ee710efa28d6da7491b",
+      "source": "979bfb4046a012564aefc5376db9a1664845697c8730a123255c242b5edcaa15"
+    },
+    "science/evidence/s2/ppo-123/git_commit.txt": {
+      "release": "e26c068c151cea0d625120827af447b6fe4fad6f72a412261bd72da9294a40da",
+      "source": "16a75b9feed8ade35e43ff38ee6131293089f14e8d07c6c062a9c1824be00230"
+    },
+    "science/evidence/s2/ppo-123/receipt.json": {
+      "release": "fb4080cd1461e712a7954043711aa07937c5f87c48e6be9f74aaf06f646197c3",
+      "source": "d7b54cd69ff42682bb3d568953575783b61540247bea0f35b5747698f40cb484"
+    },
+    "science/evidence/s2/ppo-42/git_commit.txt": {
+      "release": "9b3b815c0bf41e93e3506bfc09b50b1b087fb330c905a23a37933789644f6eef",
+      "source": "00483832c5c9545dc65b03b913015da3ebcae05ed23f72c32d5ce8184a8feaef"
+    },
+    "science/evidence/s2/ppo-42/receipt.json": {
+      "release": "6c3406899d013288e91e398337da5df04c108d5689879eb0be6ab04353392cf2",
+      "source": "887d5724f7fef420f0d7c3e8d2b96eb4938010d11a17c6fd39b87d9b50992e6f"
+    },
+    "science/evidence/s2/ppo-456/git_commit.txt": {
+      "release": "0d920f15bdd121be1b9c4e615395548aefddc34170a1b53c266610cc42d1e3ee",
+      "source": "2a17f6e45ca5dd66807c0c0b97396fc74032711fdd0d0c02314c0eb3ed99f8c8"
+    },
+    "science/evidence/s2/ppo-456/receipt.json": {
+      "release": "d23c423f2c17459a230053975e8e3d83e44412233d61174379802ec4f1e73121",
+      "source": "93c57170e111fd4e530066e3d30fd46a2d48ee86fc8554384a90ca19c56a9619"
+    },
+    "science/evidence/s2/sm-123/git_commit.txt": {
+      "release": "e98f5cbcff2fe35a118b78deb0712af2e2b30e11c4a29904815d95c071b59ab1",
+      "source": "6b7faaf72ed4a0a63bc10d226966268a2a54e8117b0f638943c00960eb92aadd"
+    },
+    "science/evidence/s2/sm-123/receipt.json": {
+      "release": "14a4cc004ff66c6c460177042f0f2602fad7c778e1d968dd080016d3c778ec18",
+      "source": "be8fc8ba39d3c66b055f2c1261f64a0c4e4098e27ff6cd35035e7587f7cf7b58"
+    },
+    "science/evidence/s2/sm-42/git_commit.txt": {
+      "release": "b4cf50835bb9f0782092e6f573a809a836376bf6fd8c0d7c215b3a56f6de910a",
+      "source": "071410404a29ef2e8571634d51364ae40c880fd3aab1c134bd0c522fc3944613"
+    },
+    "science/evidence/s2/sm-42/receipt.json": {
+      "release": "53d2f238b828e7b764ffa1b475c636457e8866869abc46752c003a79095ff7b6",
+      "source": "fb4fbce528a0a781b7283cd30f763072cc68f740e282ec9e3c65523b73540ca2"
+    },
+    "science/evidence/s2/sm-456/git_commit.txt": {
+      "release": "49d9bd6a426f0022d16db581f191983e0f79d6cd6819065fa045be96055ed92d",
+      "source": "0140bb9d7a932875b8aedd4433981a666995b93b4493f52133ebe5a763636956"
+    },
+    "science/evidence/s2/sm-456/receipt.json": {
+      "release": "a5fe20af400c43111a1b35cd98f55f250177932adc3bb82a2cebe9948e26f9c4",
+      "source": "f4cf47e5a542f48adea05987b381bb632ef73b093c74e3511a998322bcd640c7"
+    },
+    "science/evidence/s3/dr-123/git_commit.txt": {
+      "release": "2a54c6ee2a9289766b8e45fa9bd2f391d4528b10db45450421649bfa9bc4a127",
+      "source": "5d22170c607499ba8def635ea7a0fb201964c1eb91a2e8b6d10fa3a94c4fd2fa"
+    },
+    "science/evidence/s3/dr-123/receipt.json": {
+      "release": "6a94cc7484952297d44420df8699e8dd850022dd455304e8d93f9b765917567f",
+      "source": "d40d97756e3dbd459b51626d16e193bf50d14d1e5447d393f5e03cec1b4c3601"
+    },
+    "science/evidence/s3/dr-42/git_commit.txt": {
+      "release": "82fbd3701365cc948aee00fad9b738ae923cbf6302006eeea84a391a7e6b8148",
+      "source": "b5c7951330fdf38837583ddf6d65d2e5872cfc7ed5c52d0ba9005bcbaa418eb2"
+    },
+    "science/evidence/s3/dr-42/receipt.json": {
+      "release": "fe91bd08bde54d90e20341a0bba9d2e31af458da73080457ee2ea5284ea514ef",
+      "source": "f24057ff6ef34d527a2c8d40885cda892216419c0a1ae261dc900b988a7f971e"
+    },
+    "science/evidence/s3/dr-456/git_commit.txt": {
+      "release": "924f00a0c4022709268bfeb3031fd3242047579f2e800b108998aa4428eb392d",
+      "source": "bec6320bfde18da093b74f48d6b094f0b2b4e8ecacc45cda53daaa18e2521be0"
+    },
+    "science/evidence/s3/dr-456/receipt.json": {
+      "release": "476886423f5445dcfd461a0f0f57e1e32780dcc0186ca45c3ac4d90d9150a357",
+      "source": "8932a7c335421c6df415878da4aae61b3d4417d99a6b2411da0fb0fb46a24bb5"
+    },
+    "science/evidence/s3/kl-123/git_commit.txt": {
+      "release": "8ac4259532917e546d9a45eeadc9d5857988cc42b2f928da234b80effc38cbef",
+      "source": "fdc10ea5675b6893998a7e98c15527c17eacc65df35312a8cd1faa63eaf3dd74"
+    },
+    "science/evidence/s3/kl-123/receipt.json": {
+      "release": "355c6b92ddf905ceac1c30c62c619b4988cdc286f7d51ce5d08ffed9ddecba28",
+      "source": "a6f65e4fc153b37a1b2e3b4341f868e3dcf7efe4fc428023ecb402415eb71743"
+    },
+    "science/evidence/s3/kl-42/git_commit.txt": {
+      "release": "3f103812db1b3bf468da11b242112739616ffc1740f3a7d06f69e3541da14c09",
+      "source": "1f8f6f6577bd5feff940fceb70d4cd4272cd9bfeaedc42deb8148a498f4d5bd4"
+    },
+    "science/evidence/s3/kl-42/receipt.json": {
+      "release": "daed7131338e91778609d761789dd6ecd1d5dee8c7c42e65e415e7ccff176271",
+      "source": "f49f0c1f317d1f205ec125a4bc43b3ae7f81a5107ccbb9469f6cc73affc1c9ae"
+    },
+    "science/evidence/s3/kl-456/git_commit.txt": {
+      "release": "3127e7a85ed8b48f039607cdf7e5e7dea91f06b4e3b418ed982744829d043c55",
+      "source": "898abcfe4c22dac69e6018482579956282d6aff8b8fe6a3b83b0e6b6e71d2d8d"
+    },
+    "science/evidence/s3/kl-456/receipt.json": {
+      "release": "068b1c00da5d9427f7a3785f88db83fc71eeb29de03cc92226f50a81cef9a34c",
+      "source": "345768d8c45f6cf4f9bc3b4025d8e22cfa9da80ecbc0541418f21a88276e65c8"
+    },
+    "science/evidence/s3/short-123/git_commit.txt": {
+      "release": "e3461df96718a6718782c4ab6f1075a51332e001da18f38ef259b1e72bb1fe37",
+      "source": "7c16fbe4f15212e04a4b92b03ac7c753d5ac95f9656630982febd02e592af288"
+    },
+    "science/evidence/s3/short-123/receipt.json": {
+      "release": "fe080e946e001c44e30272a79bbb32df1ca737f70437917c11e17d89c27159f6",
+      "source": "be9e8ae50a5c5668bc207dc19b9e8d6aaa62f0a1870e322b2db90fa8422e7a2e"
+    },
+    "science/evidence/s3/short-42/git_commit.txt": {
+      "release": "afcc7acbc9524c8e9a1136582ecd2d57fe2ae0bcf07377ef86c611eab7babc36",
+      "source": "3db76b575144e71bcd3057e123329b4761faa31cd1dc3c78437d63e921bc0e0d"
+    },
+    "science/evidence/s3/short-42/receipt.json": {
+      "release": "046aa7dfcb506e861cadb48b3f8e11640004884f93532bdcd250db03ab0addac",
+      "source": "61f41541d17b1419247039128c89d971e9133a2b7fe9dafc7e1e667da9250c4f"
+    },
+    "science/evidence/s3/short-456/git_commit.txt": {
+      "release": "5f1a567d2b12069260688bdf9c0cd9419df64801c5e8b594f3fe4d79151eb654",
+      "source": "26928368935c7ee4bcd1163a1728367f90256bc44cf7de4627d94bd36595967b"
+    },
+    "science/evidence/s3/short-456/receipt.json": {
+      "release": "c688915af724f642703d32a59a3acdd5265bb9791abcd14f170d934e9a57ee51",
+      "source": "578ad813a90f9aa9be29d0a765febfe2d62b29fcda57937097cf618b13694487"
+    },
+    "science/evidence/s5/curr-sm-123/git_commit.txt": {
+      "release": "13b3bdc34b4cf9c24db094745386e0036d32eb032a2c099d1b66330091aa16aa",
+      "source": "cf701de6a296c86fcf82712718a48be3aff9dcc8595a67ef1dd95223a7cffb73"
+    },
+    "science/evidence/s5/curr-sm-123/receipt.json": {
+      "release": "de89c9c06a4408dbd5680ea5ebbbae7323144a73716dd20847ed207048ec6861",
+      "source": "d7da6be8a8376594aed50c4abb3d8935c4178fad32f48afc0f6ec39b5f9e4c32"
+    },
+    "science/evidence/s5/curr-sm-42/git_commit.txt": {
+      "release": "c6acd7745fb51d8ec82e79993dcbebf84c2fac865620eb1861a59105aacf865a",
+      "source": "3746adfcd6e23c21cceba1cfd87a30eb8c0ca28769e2e1e2cb4a3c8e6cdf87a6"
+    },
+    "science/evidence/s5/curr-sm-42/receipt.json": {
+      "release": "6155c017861d0bd113662368818b6f8990355a5f586d3ce4f3a93bf4a02f8561",
+      "source": "06893b8d20b33268bd1c9124d0ded9ca0dd290c28568402f9d0099c03863cc93"
+    },
+    "science/evidence/s5/curr-sm-456/git_commit.txt": {
+      "release": "3936a24b4b3934844dd6cce093c49cea486836d3818f124a66fa018f70ceb6a0",
+      "source": "bf6c5ed63cef2c2add968e8962dc92d16b193cf5eaa69dac2406f6ed7588bf6a"
+    },
+    "science/evidence/s5/curr-sm-456/receipt.json": {
+      "release": "c4abbce65d4f5b5ef7511b3e8e76fc0026ce918c46c6138097b1272610e2af9a",
+      "source": "c2ee42d2c0d23013b4ff1192fb659ff18c0328227575b622b8e3d186bb39f8c4"
+    },
+    "science/evidence/s5/rev-sm-123/git_commit.txt": {
+      "release": "89ceafa142f16475451ea820376e26aa6d7c4e6f007904fd81b236577dbe1394",
+      "source": "4683fb6c1c3f4d6d3bc713b6e833058ce7493aa06da8bcc0e574a257de322248"
+    },
+    "science/evidence/s5/rev-sm-123/receipt.json": {
+      "release": "213a37bd96ebdd06b3670cdf9e37249f9aca1d261870b15c5705fd0ab845eefc",
+      "source": "cef87972af1cdf96c1987221e799357193faa8c61dc97b88ab4df47afb8afc2e"
+    },
+    "science/evidence/s5/rev-sm-42/git_commit.txt": {
+      "release": "3c7d2d1c989b782ce0071b38528a82713042c893d02c8f1c81750e943a6d4ddf",
+      "source": "659ade23fc01fef49e05101fed634684cf29c38b1d92165795804d66b1ba59e7"
+    },
+    "science/evidence/s5/rev-sm-42/receipt.json": {
+      "release": "0ffd3bd027675a3727b9b2b83e43535e1171fe2cc5ad2eebaaaa160f2d77994c",
+      "source": "5f9667fd1f1b141299da6d9a4ba254a3933e7d6ac90a04dc7a2a681de96d8e79"
+    },
+    "science/evidence/s5/rev-sm-456/git_commit.txt": {
+      "release": "3b2bcbcfcca65a4b5681d412d708065229c2df254d5f0f21173299f02732779c",
+      "source": "e4f6bc31358cd4f9531ba8fdb0ac2e51298baf779a065d7dc1767431eb7ac446"
+    },
+    "science/evidence/s5/rev-sm-456/receipt.json": {
+      "release": "b745e50f61f1aa79db517069754225b045d72d79bdecce8cad80b4b79c95ff25",
+      "source": "35853127a5ed333b86687ff4842e0b35f9769c3029acd34ae887918bc25aa74e"
+    },
+    "science/evidence/s6/train_dual-sm-123/git_commit.txt": {
+      "release": "d2be0fef0539ea93c258885e33bd2e6f7d9bb2c4272ca77ee1b5635d611e1bc5",
+      "source": "459cb141babb665c6682a2d8e3c17034b25d1f134733fd497667c20a0302b09d"
+    },
+    "science/evidence/s6/train_dual-sm-123/receipt.json": {
+      "release": "61e940ce9a70b37c1710615efc455cc04f368fa3e6488688366af4594d251337",
+      "source": "d92f2aa354246a6f620a8efcc4c0819ece213b5eb80ef733deb09d1fa2925bdd"
+    },
+    "science/evidence/s6/train_dual-sm-42/git_commit.txt": {
+      "release": "8c8bfd7764ea134735e7d57ed39ec3d47b2c828d9fb238d37ddd425d0d51b170",
+      "source": "72b88c2d6336402ce3eb7c80264de41f1bfafdaa24749b570286da9e45076475"
+    },
+    "science/evidence/s6/train_dual-sm-42/receipt.json": {
+      "release": "186190cd4c05aad79ecb8fc827671efab2866f1a9dc726ea2c926de7ab07a7aa",
+      "source": "dd45938ea75f871c060fc6292c8d19e0a9a90d10a89b29d3cf33157e5d5d988e"
+    },
+    "science/evidence/s6/train_dual-sm-456/git_commit.txt": {
+      "release": "424f3e10039333c409fa61a9afc25b9084c8afa6723877911d1ac961fe7075bd",
+      "source": "59ccc4c266e9d2808f329de50a50b962d8c28507a12fb5c9da0bc8fa1d7eb1c4"
+    },
+    "science/evidence/s6/train_dual-sm-456/receipt.json": {
+      "release": "fbf9f3cae398338975aea7d6a509eec63362f4da498ffaf456dba973219117c7",
+      "source": "006cb6f8ec789e90f88e05c6efed96a3fa0f4c87a41d5a2b1db3a3d825e461f7"
+    },
+    "science/evidence/s6/train_slip-sm-123/git_commit.txt": {
+      "release": "e3a680105049553b9fa088e13833da9a2b51093cc041a64c3b70de31206c6106",
+      "source": "d93b39bcf43e114b7f05c18d417d965288b294ea2786f34eb7813f7159ac380d"
+    },
+    "science/evidence/s6/train_slip-sm-123/receipt.json": {
+      "release": "45348d2ac681ab1af238cb39dec557e9277cba0149e0607ebb3e29c0072593eb",
+      "source": "95df53b01093890b4474101163f4386f5f249861de85b363fdc3ff50ccf4fbff"
+    },
+    "science/evidence/s6/train_slip-sm-42/git_commit.txt": {
+      "release": "c6e083999533b20a5b5340f90500accb09a6a288ad9203fb233cae6826223f1a",
+      "source": "92574dd4432eb72b0a6da7eab0995ab8857c3991d014704a554e8ccfed0968be"
+    },
+    "science/evidence/s6/train_slip-sm-42/receipt.json": {
+      "release": "26367612b1a5a0dfbd90cf248bd4221cddef4e5a0e2d9ecbf1b2e353f9f28c83",
+      "source": "18c28453668879c632aca72897aef365c0e26835c7ea1dd99d194648b7e005da"
+    },
+    "science/evidence/s6/train_slip-sm-456/git_commit.txt": {
+      "release": "495bc7aecf6eeff55c05d16b3b7c4169e571abf26aa70c31837afe65a54cb1c9",
+      "source": "5b35b4fe6c33011effa8e9bd10b3b653025298ef2717c4d7d9775f53e7fcb90c"
+    },
+    "science/evidence/s6/train_slip-sm-456/receipt.json": {
+      "release": "2829bb0d83f73d096a915fa1fa7225809e4abca83d433b37688b7037c4a03d25",
+      "source": "957851e7043ace770f4a9ded0e4fa239dbd4b135e29e9249aca8d643a7b99602"
+    },
+    "science/evidence/s7/b2-4080.json": {
+      "release": "1883072c81c53c5603b1f9405c3bb6d7a56d5ca90b5752a2a9ccc5980e55ac9e",
+      "source": "d916d8950343158f5d810f0699df2595c5b724bd33209554b87fc8d1558deaea"
+    },
+    "science/evidence/s7/b2-final.json": {
+      "release": "9e0113e9fbd9edfb040d6d23e02dc2ab94973601ee7b9b0fcaa79c525603b3f8",
+      "source": "0c1b14ae317116f9db2cafe9c616565f9366f46f1c3d395ba837e15f66b0a992"
+    },
+    "science/evidence/s7/control/ppo/training.csv": {
+      "release": "2bd2b49600118a5093c07c0cd4e171354dd77eab6614a9bcab065356ec935972",
+      "source": "7d356b26ec6c1c8e45a4ba7709195389ff43aedcda25cd1890aeb71b5f284fb1"
+    },
+    "science/evidence/s7/control/sm/training.csv": {
+      "release": "b1a55fd3e6ca684632a44fab31620258701426fd69df46ea2e84803b4578b0db",
+      "source": "80e883995053207d01d256d98c7d50e705370a66b4076db5018898c9cffa4512"
     },
     "science/gc.py": {
       "release": "252ef3532f90c6b3b331cbda38741f0b493a654f835645209e50b7b46059be06",
       "source": "f4d1f9c31de8884d146447cc6cda09dcc130e38787e30b346e671669a123461c"
     },
     "science/job.sh": {
-      "release": "3d56a002d83edcc9105a3f394a16d7449d09752b3b485246e5922f9bfe86bf33",
-      "source": "d4df2b9aaebae3819a2f4f637fb46c18d10734bdddba9733631d3c4cce17d5f8"
+      "release": "457eb9823a48ca8175f82e119223cf20a7efde0bc081bb0c3801ffd599a40dc2",
+      "source": "02ea236d1b06ded82e0542e5b014ae6289c83c7778f7329a75980a388ca2a41f"
+    },
+    "science/s7_b2.sh": {
+      "release": "1d2de1fcf0cc460d892f284c3decb26c76f48c511bb9a0599f449b7380217fc6",
+      "source": "c16a6f02533a641f476aebbf22a55d4c467f2ff2f6a1fb4192665d1de72f6e62"
+    },
+    "science/s7_b2_audit.py": {
+      "release": "80b30968ecab49180398429acc8797376b73b80d4d3d8ff4056839c806435fab",
+      "source": "c810e69635d78452a948b439e54df06d947ed366d4903d2391fd3cf755519c40"
+    },
+    "science/s7_b2_capacity.py": {
+      "release": "4b2fbfaf41236abd1df92d0eee46490c0102bd9fbb09aae17c8264a8ab394aca",
+      "source": "7b9c513d908b6bf5c6f5f531bb09091c94e46011824ee6adf5d8eb9c9f4637e9"
+    },
+    "science/s7_b2_eval.py": {
+      "release": "c406e86e0b59cc43be876749858245777138817689d01cde95104000887f2072",
+      "source": "79e7bdc493f50a27cddbea2c2f35f4ea6c1f5ac5f6725c30950c0afa92060d26"
+    },
+    "science/s7_b2_final.py": {
+      "release": "88ca7568d776210112bef0db7c7cbf8a4fb65461310d6e97439f595013cb84e1",
+      "source": "01952d1642e5a62a4baf11fea736f373455cd3f402e94c21b8763334db641326"
+    },
+    "science/s7_b2_gpu.py": {
+      "release": "3e64384cbb40e72edff8686a6704c5a41ce9638a51ab2b34d75afa8e6da510f3",
+      "source": "179507c86aeea8b2403b85a6370f76217c74f47ce3a6c1644e738b8745441004"
+    },
+    "science/s7_b2_gpu_audit.py": {
+      "release": "0cd04da37a9ad25896e30ffbc69b45511af85458b0d1667c454fbbb4cd2ab3ba",
+      "source": "6f66b967df44bf00f439ba0d17b01b13f8827ccdc2281ebb5c73a8a349ec7bf7"
+    },
+    "science/s7_b2_ledger.py": {
+      "release": "ed302c179c5b79d5f007764bd062783bfc2482d58bfbbddc86312f52de40588b",
+      "source": "53aaaa8127df297eed7ac082b095f5e387b5b03f2d750a73e3b1172d80e2f749"
+    },
+    "science/s7_b2_train.py": {
+      "release": "6c9c79bf854bee85e026245738202945f037ac6a1f5df926f4ac222648c61f46",
+      "source": "85ed7a787cd6c1b06e065b2f0081f6937c6062f82e2351a03a0d5b3c9766e35c"
+    },
+    "science/s7_colab.py": {
+      "release": "737bc484d564232a6e5938b2e939ae3c1584cb5694bf22aed2067f9da452833a",
+      "source": "fd3b58182414192b30387bfae327a5b04b9218b58f0e4299e60d9b1a302cba7e"
+    },
+    "science/s7_colab_pack.py": {
+      "release": "2b2f737458634b5c61f6056a91b7e312d4846fdc3fc53462920ca8668a44f4b7",
+      "source": "92eccf0cad7fe6293ff4ffc22afa98b831a06c3e9100230da3deac8b5a8e8365"
+    },
+    "science/s7_control_tables.py": {
+      "release": "e9d0db11cffe7246d7129666fb99a5795faf9b206e99a85ae5ab2f0e78e96a65",
+      "source": "cffccc94d2fd4112f486e6fc21c9440ef3f685198f545ecbba47e361b9000b02"
+    },
+    "science/s7_probe.sh": {
+      "release": "c4846332984bb3f248c43fe762698867fd54ffb9d5ba9d6594fd6ae22f6f9d29",
+      "source": "0c3fa1f860d7f25cd6cf90bc54c59cdb4e70c52c109447606bc1db6c1dee2fff"
+    },
+    "science/s7_sm512.sh": {
+      "release": "35dfbd5e92e36a71978e0bbec4323aa468b2e02a932e0fff075f2d91d42cc18a",
+      "source": "51d7602cecba6b6563d15741096379a3e8561c90fa3e2224c1acc2116e96817a"
+    },
+    "science/s7_uni.py": {
+      "release": "bbf87f36c79a403812bbe2511ac263df49a4ad7befdd67ae6f252c42e6a36cb4",
+      "source": "9fcabdccb3610e8d985ef365dab3fdd2cd7c801a4a9108c1fbd56658f9d816b1"
+    },
+    "science/s7_uni_final.py": {
+      "release": "a6baa91d1c45505bb4f4b6f298964ca40aed269a61ed7a0753acbf73bd0929a0",
+      "source": "acbc288c0cb5c4fe1d273e5031af98b21da598d60a461fe9f8818cd088252725"
+    },
+    "science/s7_uni_probe.sh": {
+      "release": "4e4fb608e4785dd135287915ba01e6176ead8a36001e36b2b3c5ef968b23077c",
+      "source": "5aa3782365430586b44234b24f0be24ab7372bc0e7aab0ea3f589acbe0bff956"
+    },
+    "science/s7_uni_receipt.py": {
+      "release": "a10d2320f055f385b0c3a07debbbca24f6050cf0b4a79cac8c0b88547e2fc4bf",
+      "source": "fadadf4c19ca267753bf7acd0a7d555d2d31e9482bdebefef55f38f3dd5d732a"
+    },
+    "science/s7_uni_train.py": {
+      "release": "292a25cc16487fe29c385cd9bfed98991490756698242a503d25b12f154e4637",
+      "source": "bced9e53ad602dc3da0b1fea2632fc0cb25f6744726c852179d9a2d3e99d6b02"
+    },
+    "science/s7_uni_train.sh": {
+      "release": "2f45c39d03f7b741415d60acf945d8338b0cf472f2ce88b5e991399d1e48e9d2",
+      "source": "4ed582e5b705b5ac575a9d4d9467b27fa7f793ca36a723264e2ecadd2dbdab42"
     },
     "science/stage.sh": {
-      "release": "4b96e854a3e013c91385672b9c1558a5e53c99fe4573a3e4aec9bc85d4ab6250",
-      "source": "7dfe38b372b215b1b3356c5baa1d4908f9fdc35e1407c07e66116037657250a1"
+      "release": "9ad2971464c88eb7e25913d264886fab7f3448f594df818ed1313e7de273ecb9",
+      "source": "263f894949daa7716f7bde291d6c6bf7948336a3196ea5d510908936a548946e"
+    },
+    "science/test_s7_b2.py": {
+      "release": "a0f73a04536ee0930392a82d11125ae64b35e2b9b136c282e47c0b73ff42505d",
+      "source": "c34bacd7d996648778ae00454a41916c27951b3469cdb5c9f8437b44aae7a937"
     },
     "scripts/e1_matrix.sh": {
       "release": "e3729ac3621de2391f97bc7f5162ec32804edbd13a99399747c4270ee0e80399",
@@ -138,10 +491,11 @@
     }
   },
   "baseline": "db3a208",
-  "benchmark": "d9c5c66",
-  "integration": "842e983",
-  "science_evidence_tree": "fef9e24640b05df2446f6a399dbe6669b0f57da0",
-  "snapshot": "MOZI-2026-12-27",
-  "source_files": 899,
-  "source_tree": "d3ddc9db1011e716aa602839df167a197d78f785"
+  "benchmark": "e250857",
+  "integration": "bb9d7f0",
+  "previous_release": "72c740c",
+  "science_evidence_tree": "e90620bb30d02251ce6f7122a87a67df58f9897b",
+  "snapshot": "MOZI-2027-01-03",
+  "source_files": 1361,
+  "source_tree": "d000726761a9ca10bd615fd918cff90a628d7edd"
 }

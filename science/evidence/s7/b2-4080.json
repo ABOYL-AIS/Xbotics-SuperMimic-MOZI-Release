@@ -1,0 +1,361 @@
+{
+  "adaptive_lr": {
+    "batches": 4,
+    "desired_kl": 0.01,
+    "epochs": 5,
+    "kl_tags": [],
+    "lr": [
+      [
+        0,
+        9.999999747378752e-06
+      ],
+      [
+        1,
+        0.00038443360244855285
+      ],
+      [
+        2,
+        0.0012974634300917387
+      ],
+      [
+        3,
+        0.0029192925430834293
+      ],
+      [
+        4,
+        0.0029192925430834293
+      ],
+      [
+        5,
+        0.0029192925430834293
+      ]
+    ],
+    "schedule": "adaptive"
+  },
+  "digests": {
+    "board.csv": "91c81c8076c47950ce10e456f1cf9e6794c7cfe20d751293c023117edf60b778",
+    "complete.json": "feffcd962639b1e1a2584a2bb8a2b0c6630190376176d313e52e032cc0ae679b",
+    "git_commit.txt": "9e82dcd60ae2525cc580d13d5cc57ab1ea0571af66f14e2257941e7dc8881730",
+    "metrics.json": "6a16fc2af81d8522e35144ffe8aaac77ee9d24ac465f586f11dce62b8c82a823",
+    "process-mib.csv": "8073605339e99eb8736fcf90e37b1f679f18f7a20f87f9ba576a97eafb3aab5c",
+    "result.json": "b8ecf5afef36896775d8a6958559352d947be1f09420485f9e1deb3f434ec3f9",
+    "run.log": "9f346ba8c693d83e9a7f513c7dedce201bc6ce28230226d7bc7ed3867a8ae19d",
+    "start.json": "aa119768c234d9fcefc0c7c2e7d986a75421aeb784026cdedc62a8288f3c58a1",
+    "tensorboard": "4ecd8c5f9ca0fb5a8ab8f94a93a454ce85fdf35d57f746d72d9f4fe603052649",
+    "updates.jsonl": "1c77786363cd944c132a9f01ddb647467917f1b734c0258497e4425515a006c4"
+  },
+  "memory": {
+    "board_mib": 10859,
+    "board_samples": 62,
+    "max_processes": 1,
+    "process_mib": 10836,
+    "process_samples": 155
+  },
+  "metrics": {
+    "armature": 0.0018273861091867637,
+    "cold_seconds": 113.72240796894766,
+    "effort": 1.4766727498718044,
+    "envs": 4096,
+    "estimated_compute_seconds": 44067.18993321271,
+    "hot_sps": 67094.1762286739,
+    "kd": 0.45927222205832685,
+    "kp": 7.214231193875301,
+    "mode": "gpu-probe",
+    "peak_allocated": 2507168256,
+    "peak_reserved": 2736783360,
+    "saved": [
+      {
+        "checkpoint": "f82047d56cf0d8bedda87281241cd0ec3faa1993d450a87e61d05502edc42f88",
+        "interactions": 98304,
+        "iteration": 0,
+        "max_abs": 5.066394805908203e-07,
+        "onnx": "60f3e2bce5ec134b015bae0adadf8c9ff5527667470511f9d9869cd24e3092b6"
+      },
+      {
+        "checkpoint": "1a067e7666b0f66596bc09846e8d6a8393555150b2674ab1914df308f49fdb80",
+        "interactions": 589824,
+        "iteration": 5,
+        "max_abs": 5.364418029785156e-07,
+        "onnx": "e3e623b14078acc49517668ae01aa57c6396d8a46efd9744047ec26f0f88066f"
+      }
+    ],
+    "scale": 0.051172214688845225,
+    "updates": 6,
+    "wall": {
+      "card": 1,
+      "cold_seconds": 132.20714513398707,
+      "estimated_save_seconds": 18.006464248057455,
+      "estimated_wall_seconds": 44985.52577486849,
+      "final_sample": {
+        "name": "NVIDIA GeForce RTX 4080 SUPER",
+        "processes": 1,
+        "total_mib": 16376,
+        "used_mib": 10859,
+        "utilization": 65
+      },
+      "host": "leaseA",
+      "hot_seconds": [
+        1.4816669530700892,
+        1.4790515759959817,
+        1.4786817918065935,
+        1.5165457071270794,
+        1.516855092952028
+      ],
+      "hot_sps": 65774.532473761,
+      "idle": [
+        {
+          "name": "NVIDIA GeForce RTX 4080 SUPER",
+          "processes": 0,
+          "total_mib": 16376,
+          "used_mib": 15,
+          "utilization": 0
+        },
+        {
+          "name": "NVIDIA GeForce RTX 4080 SUPER",
+          "processes": 0,
+          "total_mib": 16376,
+          "used_mib": 15,
+          "utilization": 0
+        }
+      ],
+      "save_seconds": [
+        0.5173733129631728,
+        0.07300256402231753
+      ],
+      "sensitivity_seconds": [
+        44509.188681788044,
+        45654.34954284993
+      ]
+    }
+  },
+  "parity": {
+    "engines": {
+      "mj": {
+        "action_A": [
+          1.043081283569336e-07,
+          1.341104507446289e-07,
+          1.043081283569336e-07,
+          8.940696716308594e-08,
+          1.1920928955078125e-07,
+          1.1920928955078125e-07,
+          7.450580596923828e-08,
+          2.384185791015625e-07,
+          8.940696716308594e-08,
+          1.043081283569336e-07,
+          8.940696716308594e-08,
+          8.940696716308594e-08,
+          9.685754776000977e-08,
+          7.450580596923828e-08,
+          8.940696716308594e-08,
+          1.7881393432617188e-07,
+          1.4901161193847656e-07,
+          1.043081283569336e-07,
+          1.4901161193847656e-07
+        ],
+        "steps": 64,
+        "target_C": [
+          5.337677938532792e-09,
+          6.862728777617955e-09,
+          5.337677938532792e-09,
+          4.575152518990211e-09,
+          3.812627098580268e-09,
+          6.10020335634065e-09,
+          6.100203358075373e-09,
+          1.2200406716150747e-08,
+          4.575152518122849e-09,
+          5.337677938532792e-09,
+          4.5751525172554874e-09,
+          4.575152518990211e-09,
+          4.9564152287615015e-09,
+          9.150305037980422e-09,
+          4.575152518990211e-09,
+          3.812627098580268e-09,
+          7.625254197160536e-09,
+          5.337677938099111e-09,
+          7.625254197160536e-09
+        ]
+      },
+      "mx": {
+        "action_A": [
+          1.1920928955078125e-07,
+          1.7881393432617188e-07,
+          1.1920928955078125e-07,
+          1.1920928955078125e-07,
+          1.1920928955078125e-07,
+          1.4901161193847656e-07,
+          6.705522537231445e-08,
+          1.7881393432617188e-07,
+          9.685754776000977e-08,
+          1.4901161193847656e-07,
+          7.450580596923828e-08,
+          8.940696716308594e-08,
+          1.1920928955078125e-07,
+          8.940696716308594e-08,
+          1.6391277313232422e-07,
+          1.7881393432617188e-07,
+          1.6391277313232422e-07,
+          1.043081283569336e-07,
+          1.1920928955078125e-07
+        ],
+        "steps": 64,
+        "target_C": [
+          6.100203358075373e-09,
+          9.15030503667938e-09,
+          6.10020335634065e-09,
+          6.100203358075373e-09,
+          3.4313643888089773e-09,
+          7.625254197160536e-09,
+          6.100203358075373e-09,
+          9.150305034510975e-09,
+          4.95641522789414e-09,
+          7.625254197160536e-09,
+          3.812627098580268e-09,
+          4.5751525172554874e-09,
+          6.10020335634065e-09,
+          9.150305037980422e-09,
+          8.38777961843784e-09,
+          4.575152518122849e-09,
+          8.387779616703117e-09,
+          5.337677938532792e-09,
+          6.10020335634065e-09
+        ]
+      }
+    },
+    "onnx": "e3e623b14078acc49517668ae01aa57c6396d8a46efd9744047ec26f0f88066f",
+    "order_A": [
+      "head",
+      "right_shoulder_pitch",
+      "right_shoulder_roll",
+      "right_elbow",
+      "right_hip_yaw",
+      "right_hip_roll",
+      "right_hip_pitch",
+      "right_knee",
+      "right_ankle_pitch",
+      "right_ankle_roll",
+      "left_shoulder_pitch",
+      "left_shoulder_roll",
+      "left_elbow",
+      "left_hip_yaw",
+      "left_hip_roll",
+      "left_hip_pitch",
+      "left_knee",
+      "left_ankle_pitch",
+      "left_ankle_roll"
+    ],
+    "order_C": [
+      "head",
+      "right_shoulder_pitch",
+      "right_shoulder_roll",
+      "right_elbow",
+      "right_hip_pitch",
+      "right_hip_roll",
+      "right_hip_yaw",
+      "right_knee",
+      "right_ankle_pitch",
+      "right_ankle_roll",
+      "left_shoulder_pitch",
+      "left_shoulder_roll",
+      "left_elbow",
+      "left_hip_pitch",
+      "left_hip_roll",
+      "left_hip_yaw",
+      "left_knee",
+      "left_ankle_pitch",
+      "left_ankle_roll"
+    ],
+    "reference": "Aeroplane_BR.bvh",
+    "sha256": "1a067e7666b0f66596bc09846e8d6a8393555150b2674ab1914df308f49fdb80",
+    "snapshots": [
+      {
+        "adam": 20,
+        "checkpoint": "f82047d56cf0d8bedda87281241cd0ec3faa1993d450a87e61d05502edc42f88",
+        "iteration": 0,
+        "max_abs": 2.384185791015625e-07,
+        "normalizer_count": 98304,
+        "onnx": "60f3e2bce5ec134b015bae0adadf8c9ff5527667470511f9d9869cd24e3092b6"
+      },
+      {
+        "adam": 120,
+        "checkpoint": "1a067e7666b0f66596bc09846e8d6a8393555150b2674ab1914df308f49fdb80",
+        "iteration": 5,
+        "max_abs": 3.5762786865234375e-07,
+        "normalizer_count": 589824,
+        "onnx": "e3e623b14078acc49517668ae01aa57c6396d8a46efd9744047ec26f0f88066f"
+      }
+    ]
+  },
+  "protocol": "52a247bdab917886f2e96539d9114e1cd2568e016282c38634982e8488cbe280",
+  "revision": "82e970c38b58fbe9c969a79d48a6bbb2b66325da",
+  "scheduler": {
+    "avg_util_pct": 6.7,
+    "end_ts": 1798594542.1024241,
+    "exit_code": 0,
+    "job_id": "j0f9d3adb5e5944c3",
+    "peak_vram_gb": null,
+    "scope": "task_pid",
+    "start_ts": 1798594398.9632533
+  },
+  "updates": [
+    {
+      "interactions": 98304,
+      "iteration": 0,
+      "losses": {
+        "entropy": 26.9391881942749,
+        "surrogate": 0.004523488480481319,
+        "value": 0.8583462178707123
+      },
+      "seconds": 4.312121152877808
+    },
+    {
+      "interactions": 196608,
+      "iteration": 1,
+      "losses": {
+        "entropy": 26.91031904220581,
+        "surrogate": -0.005078664833854418,
+        "value": 0.6766178637742997
+      },
+      "seconds": 1.4526996612548828
+    },
+    {
+      "interactions": 294912,
+      "iteration": 2,
+      "losses": {
+        "entropy": 26.75751142501831,
+        "surrogate": -0.008770709263626487,
+        "value": 0.5291089877486229
+      },
+      "seconds": 1.4511768817901611
+    },
+    {
+      "interactions": 393216,
+      "iteration": 3,
+      "losses": {
+        "entropy": 26.59790668487549,
+        "surrogate": -0.00826550529745873,
+        "value": 0.4178004339337349
+      },
+      "seconds": 1.4487295150756836
+    },
+    {
+      "interactions": 491520,
+      "iteration": 4,
+      "losses": {
+        "entropy": 26.4855055809021,
+        "surrogate": -0.0091716802213341,
+        "value": 0.35545629560947417
+      },
+      "seconds": 1.4871110916137695
+    },
+    {
+      "interactions": 589824,
+      "iteration": 5,
+      "losses": {
+        "entropy": 26.36375150680542,
+        "surrogate": -0.008731665721279569,
+        "value": 0.3754776656627655
+      },
+      "seconds": 1.486104965209961
+    }
+  ]
+}

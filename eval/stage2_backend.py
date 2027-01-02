@@ -16,7 +16,7 @@ from tools.sim2sim import MoziSuperMimicSim2Sim, build_mozi_model
 SOLES = ("right_sole_collision", "left_sole_collision")
 
 
-def compile_scene(scratch):
+def compile_scene(scratch, *, training_limits=None):
     """Export the exact Stage-1 player spec at compile time, including BAM limits."""
     (scratch / "meshes").symlink_to(robot.MESHES, target_is_directory=True)
     xml = scratch / "mjcf" / "scene.xml"
@@ -28,7 +28,9 @@ def compile_scene(scratch):
         tree = ET.fromstring(spec.to_xml())
         # to_xml rounds generated constants. Keep the frozen BAM values at full precision.
         for actuator in tree.findall("actuator/*"):
-            values = model.actuator(actuator.attrib["name"]).forcerange
+            name = actuator.attrib["name"]
+            values = (model.actuator(name).forcerange if training_limits is None
+                      else training_limits[name])
             actuator.set("forcerange", " ".join(format(x, ".17g") for x in values))
         for joint in tree.findall(".//joint[@armature]"):
             dof = model.joint(joint.attrib["name"]).dofadr[0]

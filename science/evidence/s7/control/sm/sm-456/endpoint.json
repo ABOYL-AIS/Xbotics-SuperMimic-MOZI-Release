@@ -1,0 +1,21 @@
+{
+  "git_commit": "a1a16b6f523e3735b68edebb8f0fc6d0b644963b",
+  "interactions_per_second": 18989.287347091937,
+  "interruptions": [],
+  "job": {
+    "arm": "sm",
+    "envs": 2048,
+    "inject": false,
+    "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+    "seed": 456,
+    "steps": 49152,
+    "transitions": 100663296,
+    "updates": null
+  },
+  "job_id": "j6a389e1a7c04415a",
+  "log": "79bdad0bc125a59823aa72ac782cc9a7f10d72155968260c1ddefe1161263344",
+  "manifest": "f9fa935fa2adbae4be3fd2289a00f6e6d44ad929fb3aaebdd0965260e7625ef8",
+  "policy": "9ceb0ceda153a9321901c1128c956dda36a7a9c69f80d6437c4dfef3d19248b9",
+  "receipt": "9b0d5a5db4b1168489d473feb3916db18353c24a4381fb5a67b5745148152459",
+  "seconds": 5301.057072866708
+}

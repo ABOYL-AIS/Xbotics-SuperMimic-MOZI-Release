@@ -1,0 +1,21 @@
+{
+  "mj": {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.031676,
+    "mj_trials": 655,
+    "nonfinite_qpos": 0,
+    "nonfinite_xyz": 0,
+    "qacc_warnings": 0,
+    "seed": 42,
+    "states": 2659130
+  },
+  "mx": {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.032734,
+    "mx_trials": 655,
+    "nonfinite_qpos": 0,
+    "nonfinite_xyz": 0,
+    "seed": 42,
+    "states": 2659130
+  }
+}

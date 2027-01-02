@@ -20,11 +20,13 @@ def digest(p):
 
 
 def arms(base):
+    if base.name == "s5":
+        return ("curr-sm", "rev-sm")
     return ("dr", "kl", "short") if base.name == "s3" else ("sm", "ppo", "mx")
 
 
 def scores(folder, base=E / "s2"):
-    arm, tag = folder.name.split("-")
+    arm, tag = folder.name.rsplit("-", 1)
     seed = int(tag)
     meta = json.loads((folder / "receipt.json").read_text())
     done = meta["done"]
@@ -66,6 +68,10 @@ def scores(folder, base=E / "s2"):
     stride, steps, envs = {"mx": (1, 256, 512), "kl": (1, 1024, 512)}.get(
         arm, (128, 24576, 2048)
     )
+    if base.name == "s5":
+        from s5_plan import STEPS, validate
+        steps = STEPS[arm]
+        validate(folder.name, commits, logs, scheduler)
     if last["step"] != steps or {r["step"] for r in logs} != set(
         range(stride, steps + 1, stride)
     ):

@@ -1,0 +1,21 @@
+{
+  "base": "a1a16b6f523e3735b68edebb8f0fc6d0b644963b",
+  "manifest": "d57e232ae9a36b7bda4f22a74fd08d69d826cc563384491085533c4891b67ebc",
+  "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+  "train": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+  "train_count": 579,
+  "seeds": [42, 123, 456],
+  "envs": 2048,
+  "steps": 49152,
+  "parent": null,
+  "probe_seed": 20261229,
+  "probe_steps": 128,
+  "motion": [442, 512, 512, 64],
+  "history": [504, 192],
+  "privileged_head": [192, 51],
+  "decoder": [319, 512, 512, 19],
+  "critic": [569, 512, 512, 1],
+  "world_hidden": [768, 768, 768],
+  "ppo_actor": [946, 512, 512, 19],
+  "ppo_critic": [946, 512, 512, 1]
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.035225,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 42
+  },
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.034873,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 123
+  },
+  {
+    "jumps_over_one_m": [
+      {
+        "case": "slip",
+        "clip": "BigSteps_SW",
+        "endpoints": [
+          3614
+        ],
+        "first_failure": 97,
+        "max_m": 6.560839
+      },
+      {
+        "case": "jitter",
+        "clip": "BigSteps_TR1",
+        "endpoints": [
+          4977
+        ],
+        "first_failure": 149,
+        "max_m": 1.229747
+      },
+      {
+        "case": "jitter",
+        "clip": "LeanLeft_TR1",
+        "endpoints": [
+          3286
+        ],
+        "first_failure": 42,
+        "max_m": 1.224436
+      },
+      {
+        "case": "slip",
+        "clip": "LimpRight_BR",
+        "endpoints": [
+          3232
+        ],
+        "first_failure": 197,
+        "max_m": 1.241742
+      },
+      {
+        "case": "slip",
+        "clip": "March_TR1",
+        "endpoints": [
+          2834
+        ],
+        "first_failure": 59,
+        "max_m": 10.676421
+      },
+      {
+        "case": "push",
+        "clip": "OnHeels_FR",
+        "endpoints": [
+          2321
+        ],
+        "first_failure": 45,
+        "max_m": 1.021878
+      },
+      {
+        "case": "nominal",
+        "clip": "OnHeels_FW",
+        "endpoints": [
+          4070
+        ],
+        "first_failure": 388,
+        "max_m": 1.519344
+      },
+      {
+        "case": "jitter",
+        "clip": "OnHeels_FW",
+        "endpoints": [
+          5248
+        ],
+        "first_failure": 285,
+        "max_m": 2.251845
+      },
+      {
+        "case": "slip",
+        "clip": "OnHeels_SW",
+        "endpoints": [
+          2961,
+          3143,
+          3144,
+          3283
+        ],
+        "first_failure": 22,
+        "max_m": 11.058172
+      },
+      {
+        "case": "slip",
+        "clip": "OnToesBentForward_FW",
+        "endpoints": [
+          2552
+        ],
+        "first_failure": 19,
+        "max_m": 5.830671
+      },
+      {
+        "case": "load",
+        "clip": "Proud_TR1",
+        "endpoints": [
+          4244
+        ],
+        "first_failure": 240,
+        "max_m": 1.177463
+      },
+      {
+        "case": "jitter",
+        "clip": "Proud_TR1",
+        "endpoints": [
+          5099
+        ],
+        "first_failure": 1156,
+        "max_m": 1.327258
+      },
+      {
+        "case": "slip",
+        "clip": "Robot_BR",
+        "endpoints": [
+          2189
+        ],
+        "first_failure": 86,
+        "max_m": 1.038734
+      },
+      {
+        "case": "jitter",
+        "clip": "Robot_FW",
+        "endpoints": [
+          3705
+        ],
+        "first_failure": 583,
+        "max_m": 1.111221
+      },
+      {
+        "case": "slip",
+        "clip": "ShieldedLeft_BW",
+        "endpoints": [
+          2606,
+          2757,
+          2758,
+          2759,
+          2760
+        ],
+        "first_failure": 136,
+        "max_m": 11802.364785
+      },
+      {
+        "case": "slip",
+        "clip": "ShieldedLeft_TR1",
+        "endpoints": [
+          2207,
+          2208,
+          2209,
+          2210
+        ],
+        "first_failure": 97,
+        "max_m": 26.299318
+      },
+      {
+        "case": "push",
+        "clip": "Zombie_BW",
+        "endpoints": [
+          2296
+        ],
+        "first_failure": 33,
+        "max_m": 1.157292
+      }
+    ],
+    "max_m_through_first_failure_or_end": 0.035912,
+    "mj_trials": 655,
+    "qacc_warnings": 80,
+    "seed": 456
+  }
+]

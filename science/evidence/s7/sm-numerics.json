@@ -1,0 +1,23 @@
+[
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.027797,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 42
+  },
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.035501,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 123
+  },
+  {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.032626,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 456
+  }
+]

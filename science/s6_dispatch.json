@@ -1,0 +1,39 @@
+{
+  "dual-sm-123": {
+    "id": "jb9ff3a44ca7c412c",
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  },
+  "dual-sm-42": {
+    "id": "j7909bd6244e74d67",
+    "interruptions": [
+      {
+        "checkpoint_sha256": "67f751a1311d519292ea817841cc21fc1b6e4d01549427ae2f3b435c7af0bf59",
+        "exit_code": 1,
+        "id": "jfb676c9a582d4c1a",
+        "reason": "Warp CUDA graph launch out of memory on 4080 SUPER",
+        "result_sha256": "6708fadefe6ba87e3b02fe636bb923dd87517ddbc20eeb0da48fa074acc1a47b",
+        "run_log_sha256": "accb436f6f6b6819e832bde2a29a04beca3b88214367a38b79343ef915c2316e",
+        "step": 10240,
+        "train_prefix_sha256": "bab3c3d785385198e90b40c01228c6bb4a11fc89834ba67d711bc5846d8f8994",
+        "transitions": 20971520
+      }
+    ],
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  },
+  "dual-sm-456": {
+    "id": "jd47fc2760f35445a",
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  },
+  "slip-sm-123": {
+    "id": "j8aa860b155c048b1",
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  },
+  "slip-sm-42": {
+    "id": "j03425fe12d63462b",
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  },
+  "slip-sm-456": {
+    "id": "jea0159db767746cd",
+    "revision": "c1c221f19866e5065f9a21dd4dc59d4c99dec9a5"
+  }
+}

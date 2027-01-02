@@ -1,0 +1,881 @@
+{
+  "done": "8f88290603334f5fbffaf9e76e43cbdb37b3ee2b3ea9c7b3f95edde82358ea6d",
+  "job": {
+    "id": "je565f8730fea407d",
+    "log": "da035ef7e850b12f9b313ea4c84cad6ac4d48dd3655c214aa029659248572a0b",
+    "peak_gib": 18.611328125,
+    "rc": 1,
+    "revision": "031f188801734b2efd51bde970ad55127907ce8f",
+    "seconds": 325.5544867515564,
+    "times": [
+      "1m48.853s",
+      "0m56.199s",
+      "1m15.323s",
+      "1m18.599s"
+    ]
+  },
+  "parity": {
+    "arms": {
+      "ppo": {
+        "mj": {
+          "action_max_abs": 3.5762786865234375e-07,
+          "steps": 64,
+          "target_max_abs": 3.7550926212936986e-07
+        },
+        "mx": {
+          "action_max_abs": 3.129243850708008e-07,
+          "steps": 64,
+          "target_max_abs": 2.8163194654151624e-07
+        }
+      },
+      "sm": {
+        "mj": {
+          "action_max_abs": 5.960464477539062e-07,
+          "steps": 64,
+          "target_max_abs": 3.129243850708008e-07
+        },
+        "mx": {
+          "action_max_abs": 5.364418029785156e-07,
+          "steps": 64,
+          "target_max_abs": 4.3809413907691663e-07
+        }
+      }
+    },
+    "ref": "Aeroplane_BR.bvh",
+    "revision": "031f188801734b2efd51bde970ad55127907ce8f"
+  },
+  "parity_log": "8cfafa98b6dc475671173d193b0c7c21c17efcca58505ff4ed75f5d1b7330cf9",
+  "postcheck": {
+    "failure": "GPUQ_OUTPUT unset on receipt copy",
+    "log": "5f5605598c5b1a196faf00fb87ca98c61b5e6a694f082e5f282b9c103ba0733f",
+    "meta": "8e1da6b0894ac07b8546081eb383c555f107ac6cb972c7146371fd0c9009e42a",
+    "rc": 0
+  },
+  "reports": {
+    "ppo/first": {
+      "adam": 20,
+      "after": "8796a30c4a34be826dbf8c9e225053d099e37934a8850fb204ced0ae266cddc8",
+      "arm": "ppo",
+      "before": "974b334b8b2283739d1ed481912fe406dd750f527678ae073e4cbfc3c7da1f22",
+      "both": 1,
+      "boundary": null,
+      "checkpoint": "4c3570bdfd978368d2acc966b98b3b202d198d37fe2ccc06b72285ab02d2666b",
+      "device": "NVIDIA A100 80GB PCIe",
+      "done": 1276,
+      "envs": 4096,
+      "git_commit": "031f188801734b2efd51bde970ad55127907ce8f",
+      "injected": [
+        [
+          -0.028127815574407578,
+          0.04259425401687622,
+          0.04827629774808884
+        ],
+        [
+          -0.23509356379508972,
+          0.14101696014404297,
+          -0.04800325632095337
+        ],
+        [
+          -0.028127819299697876,
+          0.18220104277133942,
+          0.0007530748844146729
+        ]
+      ],
+      "lock": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "losses": {
+        "entropy": 26.91701183319092,
+        "surrogate": 0.0314719014801085,
+        "value": 1.2127127826213837
+      },
+      "motion": "682a23868b609906f2eefa7cb7a839e29deed9008cd46fa2a31a40f249841973",
+      "onnx": "f90014b284a0e97eaec62eaae33c29285ab3ad5b6c8bfeca3eb08d772bf2ef39",
+      "peak_bytes": 7553316352,
+      "reserved_bytes": 7891582976,
+      "sampled_frames": 3859,
+      "seconds": 2.958710342878476,
+      "seed": 20261229,
+      "start": 0,
+      "stop": 24,
+      "task": {
+        "auto_reset": true,
+        "clip": 3.0,
+        "command": "external",
+        "dt": 0.02,
+        "events": [
+          "bam_friction",
+          "bam_kp_scale",
+          "base_com",
+          "body_inertia",
+          "body_mass",
+          "encoder_bias",
+          "foot_friction",
+          "foot_solref",
+          "push_robot"
+        ],
+        "reward": [
+          [
+            "motion_global_root_pos",
+            "motion_global_anchor_position_error_exp",
+            1.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.11
+            }
+          ],
+          [
+            "motion_global_root_ori",
+            "motion_global_anchor_orientation_error_exp",
+            0.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.1
+            }
+          ],
+          [
+            "motion_body_ori",
+            "motion_relative_body_orientation_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_lin_vel",
+            "motion_global_body_linear_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.45
+            }
+          ],
+          [
+            "motion_body_ang_vel",
+            "motion_global_body_angular_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 2.5
+            }
+          ],
+          [
+            "action_rate_l2",
+            "action_rate_l2",
+            -0.28,
+            null,
+            {}
+          ],
+          [
+            "joint_limit",
+            "joint_pos_limits",
+            -2.0,
+            null,
+            {}
+          ],
+          [
+            "e5_vel_xy",
+            "real_xy",
+            2.5,
+            null,
+            {}
+          ],
+          [
+            "e1_forward",
+            "real_forward",
+            2.0,
+            null,
+            {}
+          ],
+          [
+            "motion_foot_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.038
+            }
+          ],
+          [
+            "motion_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.9,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.25
+            }
+          ],
+          [
+            "motion_arm_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.55,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.15
+            }
+          ]
+        ],
+        "sampling": "return",
+        "termination": [
+          [
+            "time_out",
+            "time_out",
+            null,
+            true,
+            {}
+          ],
+          [
+            "anchor_pos",
+            "bad_anchor_pos_z_only",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.12
+            }
+          ],
+          [
+            "anchor_ori",
+            "bad_anchor_ori",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.8
+            }
+          ]
+        ]
+      },
+      "terminated": 1275,
+      "timeout": 2,
+      "transitions_s": 33225.286901306405,
+      "true_end": 1274
+    },
+    "ppo/resume": {
+      "adam": 60,
+      "after": "53c5e1f23534effb2eab221e38969dcc69a554c9f240d416c06cfb65f1329e4e",
+      "arm": "ppo",
+      "before": "8796a30c4a34be826dbf8c9e225053d099e37934a8850fb204ced0ae266cddc8",
+      "both": 0,
+      "boundary": {
+        "cursor": 4,
+        "cut": 3936,
+        "verified_before_step": true
+      },
+      "checkpoint": "6909ba461d5e43fc5dad7ddb5269b2ded1745341c3aaf58ca51b3cc310203b57",
+      "device": "NVIDIA A100 80GB PCIe",
+      "done": 5005,
+      "envs": 4096,
+      "git_commit": "031f188801734b2efd51bde970ad55127907ce8f",
+      "lock": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "losses": {
+        "entropy": 26.797125339508057,
+        "surrogate": -0.02119936834205873,
+        "value": 0.47937960624694825
+      },
+      "motion": "682a23868b609906f2eefa7cb7a839e29deed9008cd46fa2a31a40f249841973",
+      "onnx": "f9b8104d1e29a64ff6660113a58d840449afd03432c52c6ceee35c14f9e28b86",
+      "parent": "4c3570bdfd978368d2acc966b98b3b202d198d37fe2ccc06b72285ab02d2666b",
+      "peak_bytes": 7552980480,
+      "reference": "914c4ed10a5ff180239823145240b9ff84047d0004bc21a82a5817aa5e66da8f",
+      "reserved_bytes": 7904165888,
+      "sampled_frames": 3786,
+      "seconds": 5.398439147975296,
+      "seed": 20261229,
+      "start": 24,
+      "stop": 72,
+      "task": {
+        "auto_reset": true,
+        "clip": 3.0,
+        "command": "external",
+        "dt": 0.02,
+        "events": [
+          "bam_friction",
+          "bam_kp_scale",
+          "base_com",
+          "body_inertia",
+          "body_mass",
+          "encoder_bias",
+          "foot_friction",
+          "foot_solref",
+          "push_robot"
+        ],
+        "reward": [
+          [
+            "motion_global_root_pos",
+            "motion_global_anchor_position_error_exp",
+            1.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.11
+            }
+          ],
+          [
+            "motion_global_root_ori",
+            "motion_global_anchor_orientation_error_exp",
+            0.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.1
+            }
+          ],
+          [
+            "motion_body_ori",
+            "motion_relative_body_orientation_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_lin_vel",
+            "motion_global_body_linear_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.45
+            }
+          ],
+          [
+            "motion_body_ang_vel",
+            "motion_global_body_angular_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 2.5
+            }
+          ],
+          [
+            "action_rate_l2",
+            "action_rate_l2",
+            -0.28,
+            null,
+            {}
+          ],
+          [
+            "joint_limit",
+            "joint_pos_limits",
+            -2.0,
+            null,
+            {}
+          ],
+          [
+            "e5_vel_xy",
+            "real_xy",
+            2.5,
+            null,
+            {}
+          ],
+          [
+            "e1_forward",
+            "real_forward",
+            2.0,
+            null,
+            {}
+          ],
+          [
+            "motion_foot_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.038
+            }
+          ],
+          [
+            "motion_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.9,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.25
+            }
+          ],
+          [
+            "motion_arm_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.55,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.15
+            }
+          ]
+        ],
+        "sampling": "return",
+        "termination": [
+          [
+            "time_out",
+            "time_out",
+            null,
+            true,
+            {}
+          ],
+          [
+            "anchor_pos",
+            "bad_anchor_pos_z_only",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.12
+            }
+          ],
+          [
+            "anchor_ori",
+            "bad_anchor_ori",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.8
+            }
+          ]
+        ]
+      },
+      "terminated": 5005,
+      "timeout": 0,
+      "transitions_s": 36419.415799794384,
+      "true_end": 5005
+    },
+    "sm/first": {
+      "after": "d6b4d4e363fa857b85280ce3a6cff5cf34210ac3a6d7e8c2150f116e977084c1",
+      "arm": "sm",
+      "before": "1b4626dfccc93ba306388f7a6ad71f030efdad899894213897b19f07ace6a5dc",
+      "both": 1,
+      "boundary": null,
+      "checkpoint": "6f560098f7d94eddf0c332e119d7adfed88a868511dcc52a5911e714a0a96dfa",
+      "device": "NVIDIA A100 80GB PCIe",
+      "done": 5814,
+      "envs": 2048,
+      "git_commit": "031f188801734b2efd51bde970ad55127907ce8f",
+      "injected": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lock": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "motion": "682a23868b609906f2eefa7cb7a839e29deed9008cd46fa2a31a40f249841973",
+      "onnx": "ef35f09956b9bd74754ecd880e6e7c794a5d9146964cfe2df844f277c2e83c4d",
+      "peak_bytes": 10418571264,
+      "reserved_bytes": 11895046144,
+      "sampled_frames": 1978,
+      "seconds": 27.56917905411683,
+      "seed": 20261229,
+      "start": 0,
+      "stop": 128,
+      "task": {
+        "auto_reset": true,
+        "clip": 3.0,
+        "command": "external",
+        "dt": 0.02,
+        "events": [
+          "bam_friction",
+          "bam_kp_scale",
+          "base_com",
+          "body_inertia",
+          "body_mass",
+          "encoder_bias",
+          "foot_friction",
+          "foot_solref",
+          "push_robot"
+        ],
+        "reward": [
+          [
+            "motion_global_root_pos",
+            "motion_global_anchor_position_error_exp",
+            1.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.11
+            }
+          ],
+          [
+            "motion_global_root_ori",
+            "motion_global_anchor_orientation_error_exp",
+            0.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.1
+            }
+          ],
+          [
+            "motion_body_ori",
+            "motion_relative_body_orientation_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_lin_vel",
+            "motion_global_body_linear_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.45
+            }
+          ],
+          [
+            "motion_body_ang_vel",
+            "motion_global_body_angular_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 2.5
+            }
+          ],
+          [
+            "action_rate_l2",
+            "action_rate_l2",
+            -0.28,
+            null,
+            {}
+          ],
+          [
+            "joint_limit",
+            "joint_pos_limits",
+            -2.0,
+            null,
+            {}
+          ],
+          [
+            "e5_vel_xy",
+            "real_xy",
+            2.5,
+            null,
+            {}
+          ],
+          [
+            "e1_forward",
+            "real_forward",
+            2.0,
+            null,
+            {}
+          ],
+          [
+            "motion_foot_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.038
+            }
+          ],
+          [
+            "motion_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.9,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.25
+            }
+          ],
+          [
+            "motion_arm_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.55,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.15
+            }
+          ]
+        ],
+        "sampling": "return",
+        "termination": [
+          [
+            "time_out",
+            "time_out",
+            null,
+            true,
+            {}
+          ],
+          [
+            "anchor_pos",
+            "bad_anchor_pos_z_only",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.12
+            }
+          ],
+          [
+            "anchor_ori",
+            "bad_anchor_ori",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.8
+            }
+          ]
+        ]
+      },
+      "terminated": 5813,
+      "timeout": 2,
+      "transitions_s": 9508.589265042143,
+      "true_end": 5812
+    },
+    "sm/resume": {
+      "after": "8d0339a06988edceb729746656146ac664344feff84984c7238e6a5b5e1eafef",
+      "arm": "sm",
+      "before": "d6b4d4e363fa857b85280ce3a6cff5cf34210ac3a6d7e8c2150f116e977084c1",
+      "both": 0,
+      "boundary": {
+        "cursor": 8,
+        "cut": 2003,
+        "verified_before_step": true
+      },
+      "checkpoint": "9002fc9a0081da349ee7f198f48c80b3170b42015c405e35892d1733bef4b774",
+      "device": "NVIDIA A100 80GB PCIe",
+      "done": 4856,
+      "envs": 2048,
+      "git_commit": "031f188801734b2efd51bde970ad55127907ce8f",
+      "lock": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+      "motion": "682a23868b609906f2eefa7cb7a839e29deed9008cd46fa2a31a40f249841973",
+      "onnx": "45e881f8c7e821720703ea8e604c302ca20b2f82160fe1ac225349c0cc47526e",
+      "parent": "6f560098f7d94eddf0c332e119d7adfed88a868511dcc52a5911e714a0a96dfa",
+      "peak_bytes": 10427336704,
+      "reference": "2809be7b643bea77fab29c3bd1c888517aa985d1928a38b56d77290ae1bf478b",
+      "reserved_bytes": 11771314176,
+      "sampled_frames": 1967,
+      "seconds": 29.852258816128597,
+      "seed": 20261229,
+      "start": 128,
+      "stop": 256,
+      "task": {
+        "auto_reset": true,
+        "clip": 3.0,
+        "command": "external",
+        "dt": 0.02,
+        "events": [
+          "bam_friction",
+          "bam_kp_scale",
+          "base_com",
+          "body_inertia",
+          "body_mass",
+          "encoder_bias",
+          "foot_friction",
+          "foot_solref",
+          "push_robot"
+        ],
+        "reward": [
+          [
+            "motion_global_root_pos",
+            "motion_global_anchor_position_error_exp",
+            1.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.11
+            }
+          ],
+          [
+            "motion_global_root_ori",
+            "motion_global_anchor_orientation_error_exp",
+            0.5,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.1
+            }
+          ],
+          [
+            "motion_body_ori",
+            "motion_relative_body_orientation_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.35
+            }
+          ],
+          [
+            "motion_body_lin_vel",
+            "motion_global_body_linear_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.45
+            }
+          ],
+          [
+            "motion_body_ang_vel",
+            "motion_global_body_angular_velocity_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 2.5
+            }
+          ],
+          [
+            "action_rate_l2",
+            "action_rate_l2",
+            -0.28,
+            null,
+            {}
+          ],
+          [
+            "joint_limit",
+            "joint_pos_limits",
+            -2.0,
+            null,
+            {}
+          ],
+          [
+            "e5_vel_xy",
+            "real_xy",
+            2.5,
+            null,
+            {}
+          ],
+          [
+            "e1_forward",
+            "real_forward",
+            2.0,
+            null,
+            {}
+          ],
+          [
+            "motion_foot_pos",
+            "motion_relative_body_position_error_exp",
+            1.0,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.038
+            }
+          ],
+          [
+            "motion_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.9,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.25
+            }
+          ],
+          [
+            "motion_arm_joint_pos",
+            "motion_joint_pos_error_exp",
+            0.55,
+            null,
+            {
+              "command_name": "motion",
+              "std": 0.15
+            }
+          ]
+        ],
+        "sampling": "return",
+        "termination": [
+          [
+            "time_out",
+            "time_out",
+            null,
+            true,
+            {}
+          ],
+          [
+            "anchor_pos",
+            "bad_anchor_pos_z_only",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.12
+            }
+          ],
+          [
+            "anchor_ori",
+            "bad_anchor_ori",
+            null,
+            false,
+            {
+              "command_name": "motion",
+              "threshold": 0.8
+            }
+          ]
+        ]
+      },
+      "terminated": 4856,
+      "timeout": 0,
+      "transitions_s": 8781.37904453544,
+      "true_end": 4856
+    }
+  }
+}

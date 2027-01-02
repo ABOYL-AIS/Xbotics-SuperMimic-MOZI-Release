@@ -4,10 +4,12 @@ source "${LAB_ENV_FILE:?set LAB_ENV_FILE to the remote environment script}"
 set -u
 ulimit -c 0
 arm=$1 seed=$2 revision=$3
-[[ $arm =~ ^(sm|ppo|mx|dr|short|kl|ua-sm|ua-ppo|scale-ppo|scale-sm|native)$ && $seed =~ ^(42|123|456)$ && $revision =~ ^[a-f0-9]{40}$ ]]
+[[ $arm =~ ^(sm|ppo|mx|dr|short|kl|ua-sm|ua-ppo|scale-ppo|scale-sm|native|curr-sm|rev-sm|slip-sm|dual-sm)$ && $seed =~ ^(42|123|456)$ && $revision =~ ^[a-f0-9]{40}$ ]]
 S=${LAB_OUT_ROOT:?}/xbotics-supermimic/sci-bench
 if [[ $arm =~ ^(dr|short|kl)$ ]]; then S=$S/s3; fi
 if [[ $arm =~ ^(ua-|scale-|native) ]]; then S=$S/s4; fi
+if [[ $arm =~ ^(curr-sm|rev-sm)$ ]]; then S=$S/s5; fi
+if [[ $arm =~ ^(slip-sm|dual-sm)$ ]]; then S=$S/s6; fi
 job=$S/jobs/$arm-$seed
 [[ ! -e "$job/done.sha256" ]]
 E=${LAB_ENV_ROOT:?}/xbotics-supermimic
@@ -22,7 +24,7 @@ export TORCH_HOME=$job/home/torch TRITON_CACHE_DIR=$job/home/triton TORCHINDUCTO
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 TORCH_COMPILE_DISABLE=1 WANDB_MODE=disabled
 export PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 MUJOCO_GL=egl CUDA_DEVICE_ORDER=PCI_BUS_ID
 unset MUJOCO_EGL_DEVICE_ID
-if [[ $S == */s[34] ]]; then export MUJOCO_GL=disable; fi
+if [[ $S == */s[3456] ]]; then export MUJOCO_GL=disable; fi
 cd "$job"
 printf '%s %s %s %s %s\n' "$revision" "$arm" "$seed" "$(hostname)" "$(date -u +%FT%TZ)" >> git_commit.txt
 src=$S/releases/$revision

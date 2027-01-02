@@ -1,0 +1,34 @@
+{
+  "git_commit": "a1a16b6f523e3735b68edebb8f0fc6d0b644963b",
+  "interactions_per_second": 36239.77784883872,
+  "interruptions": [
+    {
+      "accounting": {
+        "action": "fresh start on larger GPU",
+        "discarded_interactions": 0,
+        "last_checkpoint": null,
+        "phase": "initial reset",
+        "reason": "Warp graph creation OOM",
+        "valid_interactions": 0
+      },
+      "archive": "688910e4984185b6950e5f3c025049344fbf35aa9fb322e5fcba4459e59d9bda",
+      "id": "j9075ca1fc4c747bd"
+    }
+  ],
+  "job": {
+    "arm": "ppo",
+    "envs": 4096,
+    "inject": false,
+    "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+    "seed": 42,
+    "steps": 24576,
+    "transitions": 100663296,
+    "updates": 1024
+  },
+  "job_id": "jf84b439746f140c8",
+  "log": "f380b5d87f7aeae4c5600a647a2c0a3bd80569598b5ac05a5235c5b33e1a0037",
+  "manifest": "cd23406a299f09ffc1647cb2dd40fa70520ebf1effb59a78b13d146608d6db36",
+  "policy": "aa82dc83948253e5f1a5595bf4d46b31d55080ac77e44f714b3fd970d4b7f9bf",
+  "receipt": "678815e72d0111e5b3908032ce6119972e8a889c27ca8b7ea00ca10a286aa16e",
+  "seconds": 2777.7017955209594
+}

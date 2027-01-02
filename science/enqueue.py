@@ -8,6 +8,8 @@ import subprocess as sp
 from pathlib import Path, PurePosixPath
 
 CLI = str(Path.home() / ".local/bin/gpu-sched")
+S6 = ("slip-sm", "dual-sm")
+S5 = ("curr-sm", "rev-sm")
 S4 = ("ua-sm", "ua-ppo", "scale-sm", "scale-ppo", "native")
 
 
@@ -38,22 +40,30 @@ def register(arm, seed, revision, submit=False):
         base += "/s3"
     if arm in S4:
         base += "/s4"
+    if arm in S5:
+        base += "/s5"
+    if arm in S6:
+        base += "/s6"
     key = f"{arm}-{seed}"
     name = f"ais242-{key}-{revision[:7]}"
     src = f"{base}/releases/{revision}"
     out = f"{base}/jobs/{key}"
     cwd = src
     tags = "lab:a100,lab:4090,lab:4080,smanager:a100,smanager:4080"
-    if s3 or arm in S4:
+    if s3 or arm in S4 or arm in S5 + S6:
         tags = "lab:a100,lab:4090,lab:4080"
         var = "S3_LEASE_ROOT" if s3 else "S4_LEASE_ROOT"
+        if arm in S5:
+            var = "S5_LEASE_ROOT"
+        if arm in S6:
+            var = "S6_LEASE_ROOT"
         if var in os.environ:
             cwd = remote_path(var)
             if not cwd.startswith(base + "/lease/"):
                 raise ValueError("expected isolated lease directory")
             out = f"{cwd}/jobs/{key}"
             check += f" && test {shlex.quote(cwd)}/jobs -ef {shlex.quote(base)}/jobs"
-            tags = "smanager:4080"
+            tags = "smanager:a100,smanager:4080,lab:a100,lab:4090,lab:4080" if arm in S6 else "smanager:4080"
     if submit:
         state = json.loads(sp.check_output([CLI, "status", "--json"]))
         if any(
@@ -63,7 +73,7 @@ def register(arm, seed, revision, submit=False):
             raise RuntimeError(f"already registered: {name}")
         check += f" && test -s {shlex.quote(src)}/SHA256SUMS"
         check += f" && test ! -e {shlex.quote(out)}/done.sha256"
-        if arm in ("mx", "kl"):
+        if arm in ("mx", "kl", "curr-sm"):
             check += f" && cd {shlex.quote(parent)}/jobs/sm-{seed}"
             check += " && sha256sum -c --quiet done.sha256"
         sp.run(
@@ -103,10 +113,10 @@ def register(arm, seed, revision, submit=False):
         "--size",
         "small",
         "--vram-gb",
-        "14" if arm in ("sm", "dr", "short", "ua-sm", "scale-sm") else "10",
+        "14" if arm in ("sm", "dr", "short", "ua-sm", "scale-sm", *S5, *S6) else "10",
         "--gpu-count",
         "1",
-        "--co-share",
+        "--exclusive" if arm in S5 + S6 else "--co-share",
         "--tags",
         tags,
         "--cwd",
@@ -116,7 +126,7 @@ def register(arm, seed, revision, submit=False):
         "--out-dir",
         out,
         "--estimated-hours",
-        "6" if arm in ("scale-ppo", "native") else "3",
+        "6" if arm in ("scale-ppo", "native", "rev-sm", "dual-sm") else "3",
         "--cmd",
         cmd,
         "--checkpoint-cmd",
@@ -129,7 +139,7 @@ def register(arm, seed, revision, submit=False):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()
-    cli.add_argument("arm", choices=["sm", "ppo", "mx", "dr", "kl", "short", *S4])
+    cli.add_argument("arm", choices=["sm", "ppo", "mx", "dr", "kl", "short", *S4, *S5, *S6])
     cli.add_argument("seed", type=int, choices=[42, 123, 456])
     cli.add_argument("revision")
     cli.add_argument("--submit", action="store_true")

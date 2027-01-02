@@ -1,0 +1,96 @@
+{
+  "revision": "aebdb28795407c2b99b9689a67b447e229d8d939",
+  "job": {
+    "arm": "sm512",
+    "envs": 2048,
+    "lock": "690370b23789b2f2a6d49d1b57cdb1fa288252072de6ddea71486887e3e2d55e",
+    "parent": null,
+    "probe": true,
+    "seed": 20261229,
+    "start": 0,
+    "steps": 128,
+    "train": "0bc19c27560fc04f7b2819b6629b82152b94bf8492d21295e06ba1c7fe4b4ff6",
+    "transitions": 262144
+  },
+  "files": {
+    "git_commit.txt": "371cd6efc013d607221aa36113e3afea23ddb56dddfbd62081bc543159e53172",
+    "latest.pt": "249c7a8b8055a71ba8608beec204bea163bccfe8cb71345e78b9b883842fadeb",
+    "policy.onnx": "69edc817e78732f7cf9b61916051911cac9b58b7d0ff27237a1ca868aed11743",
+    "train.jsonl": "04130d0764b806fb21b580c58d28c1c96839b921d84a4bb3dbfb70c6df69cc08",
+    "probe.json": "05a66762f4cbe3a5ded99b8d1aa4947aa3ff8ff845793cb460d97206436b97fa",
+    "reference.pt": "77d2788f5e92e7966b95752cd6fefa1a29de076b3f2846788a41fe7fa47315bf"
+  },
+  "scheduler": {
+    "job_id": "jf965cb446bd64174",
+    "exit_code": 0,
+    "start_ts": 1798523797.051762,
+    "end_ts": 1798523937.8886957,
+    "avg_util_pct": 6.4,
+    "peak_vram_gb": 16.71484375,
+    "scope": "task_pid"
+  },
+  "run_log": "888ff7fdf246e17b5a22e52e370dfbf5542cd8970e48ecb35cb5daea0beb7074",
+  "training": {
+    "step": 128,
+    "transitions": 262144,
+    "seconds": 21.451527184806764,
+    "train_mpjpe_mm": 44.864288330078125,
+    "train_failure_rate": 1.0,
+    "episode_ends": 5055.0,
+    "peak_gib": 8.952102661132812
+  },
+  "train_ref": "96fb902202251a36f5a6914a236cdc802ef61ef568d8037ba3ced1e982bb5244",
+  "shapes": {
+    "motion": [
+      442,
+      512,
+      512,
+      64
+    ],
+    "decoder": [
+      319,
+      512,
+      512,
+      19
+    ],
+    "critic": [
+      569,
+      512,
+      512,
+      1
+    ],
+    "history": [
+      504,
+      192
+    ],
+    "privileged_head": [
+      192,
+      51
+    ]
+  },
+  "optimizer_sizes": [
+    24,
+    2,
+    9,
+    1,
+    12,
+    2
+  ],
+  "adam_steps": [
+    23.0,
+    460.0,
+    230.0
+  ],
+  "parity": {
+    "mj": {
+      "steps": 64,
+      "action_max_abs": 2.980232238769531e-07,
+      "target_max_abs": 2.503395080122317e-07
+    },
+    "mx": {
+      "steps": 64,
+      "action_max_abs": 2.682209014892578e-07,
+      "target_max_abs": 2.8163194654151624e-07
+    }
+  }
+}

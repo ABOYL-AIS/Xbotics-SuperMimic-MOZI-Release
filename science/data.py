@@ -117,6 +117,34 @@ def convert(row):
         raise ValueError(row)
     motion.fps = 30.0
     h, _, _ = resample_human_clip(motion, speed=1, ease_s=0, target_fps=50)
+    robot, _, q, root, quat, soles = project(h)
+    path = ROOT / row["split"] / (Path(row["name"]).stem + ".npz")
+    expected = 1 + round((row["frames"] - 1) * 50 / 30)
+    if len(q) != expected or path.exists():
+        raise ValueError((path, len(q), expected))
+    arrays = export_supermimic_npz(
+        path,
+        robot,
+        root_pos=root,
+        root_quat_wxyz=quat,
+        joint_pos=q,
+        contact=soles + root[:, 2:3] <= 0.004,
+        fps=50,
+        metadata={"retargeter": "MOZI projected direction IK v1", "source": row},
+    )
+    for a in arrays.values():
+        if a.dtype.kind == "f":
+            np.asarray_chkfinite(a)
+    if np.any(q < robot.joint_limits[:, 0]) or np.any(q > robot.joint_limits[:, 1]):
+        raise ValueError("joint limit")
+    print(row["split"], path.name, len(q), flush=True)
+    return dict(
+        **row, file=str(path.relative_to(ROOT)), steps=len(q) - 1, npz=sha(path)
+    )
+
+
+def project(h):
+    """Common MOZI projection for a canonical 50 Hz human motion."""
     frames = compute_body_frames(h)
     yaw = np.unwrap(np.arctan2(frames[:, 1, 0], frames[:, 0, 0]))
     robot = load_moziv1_model()
@@ -174,29 +202,7 @@ def convert(row):
     )
     root[:, 2] = 0.001 - soles.min(1)
     quat = Rotation.from_euler("z", yaw - yaw[0]).as_quat()[:, [3, 0, 1, 2]]
-    path = ROOT / row["split"] / (Path(row["name"]).stem + ".npz")
-    expected = 1 + round((row["frames"] - 1) * 50 / 30)
-    if len(q) != expected or path.exists():
-        raise ValueError((path, len(q), expected))
-    arrays = export_supermimic_npz(
-        path,
-        robot,
-        root_pos=root,
-        root_quat_wxyz=quat,
-        joint_pos=q,
-        contact=soles + root[:, 2:3] <= 0.004,
-        fps=50,
-        metadata={"retargeter": "MOZI projected direction IK v1", "source": row},
-    )
-    for a in arrays.values():
-        if a.dtype.kind == "f":
-            np.asarray_chkfinite(a)
-    if np.any(q < robot.joint_limits[:, 0]) or np.any(q > robot.joint_limits[:, 1]):
-        raise ValueError("joint limit")
-    print(row["split"], path.name, len(q), flush=True)
-    return dict(
-        **row, file=str(path.relative_to(ROOT)), steps=len(q) - 1, npz=sha(path)
-    )
+    return robot, ik, q, root, quat, soles
 
 
 if __name__ == "__main__":

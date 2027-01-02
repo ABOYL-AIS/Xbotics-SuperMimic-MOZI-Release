@@ -1,7 +1,7 @@
 {
   "benchmark_s": 283.414,
   "done": {
-    "git_commit.txt": "898abcfe4c22dac69e6018482579956282d6aff8b8fe6a3b83b0e6b6e71d2d8d",
+    "git_commit.txt": "3127e7a85ed8b48f039607cdf7e5e7dea91f06b4e3b418ed982744829d043c55",
     "latest.pt": "5cd1d499679592174886b6016ed72950f5cb1c97dce3b08b508cddf777ed81ac",
     "policy.onnx": "884f4c66e73aedab1cca76fcc5db8f7a45a95858448618b12d9b535e30ed647b",
     "train.jsonl": "8c385e9dea619eb3e1aa947290f90f0c497f68d76cb17abd646374f696cd3a9b"

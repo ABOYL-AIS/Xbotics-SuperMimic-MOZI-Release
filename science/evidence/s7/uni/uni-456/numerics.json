@@ -1,0 +1,15 @@
+{
+  "mj": {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.033553,
+    "mj_trials": 655,
+    "qacc_warnings": 0,
+    "seed": 456
+  },
+  "mx": {
+    "jumps_over_one_m": [],
+    "max_m_through_first_failure_or_end": 0.035112,
+    "mx_trials": 655,
+    "seed": 456
+  }
+}

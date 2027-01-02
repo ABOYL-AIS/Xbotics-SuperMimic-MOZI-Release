@@ -1,0 +1,17 @@
+key,case,engine,clip,g_mpjpe_mm
+rev-sm-42,slip,mj,Angry_BR,173.12915961637856
+rev-sm-456,nominal,mj,Angry_BR,180.98517347205996
+rev-sm-456,nominal,mx,Angry_BR,171.17993740393644
+rev-sm-456,slip,mj,Angry_BR,217.49583670757912
+rev-sm-456,slip,mx,Angry_BR,176.59218902348414
+rev-sm-456,load,mj,Angry_BR,182.26994893780045
+rev-sm-456,push,mj,Angry_BR,181.92808852479445
+rev-sm-456,push,mx,Angry_BR,169.56040466284423
+rev-sm-456,jitter,mj,Angry_BR,191.79212658800444
+rev-sm-456,jitter,mx,Angry_BR,180.69817826572185
+rev-sm-456,slip,mj,BigSteps_BR,193.0854484189485
+rev-sm-456,push,mj,BigSteps_ID,591.6845868599682
+rev-sm-456,push,mx,March_ID,521.9345997666721
+sm-123,slip,mj,Angry_BR,160.95935463547374
+sm-123,nominal,mx,RightHop_SW,364.4057923907412
+sm-123,jitter,mx,RightHop_SW,364.0180839973137

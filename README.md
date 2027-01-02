@@ -2,7 +2,7 @@
 
 **MuJoCo → MotrixSim** · Xbotics 仿真挑战赛 · 2026 年 12 月
 
-[一页说明](docs/ONE_PAGE_SUMMARY.md) · [固定工况逐场成绩](eval/records/e7/trials.csv) · [全长基准协议与结果](science/README.md) · [离线复核脚本](verify_release.sh)
+[S7 五臂全长评测](README.md#s7-五臂全长评测) · [12 月 27 日一页说明](docs/ONE_PAGE_SUMMARY.md) · [固定工况逐场成绩](eval/records/e7/trials.csv) · [全长基准协议与结果](science/README.md) · [离线复核脚本](verify_release.sh)
 
 ## 先复算，再读成绩
 
@@ -12,7 +12,7 @@
 bash verify_release.sh
 ```
 
-脚本校验展示成片的时间表和元数据，从冻结的逐步误差重算 V1，复查 E1–E7 的选择记录与配对成绩，并用逐条记录重建 S1–S4 汇总表。它没有重新训练策略、执行物理仿真或解码母片。原始 BVH、视频、检查点、ONNX 和全长状态轨迹未随仓分发。在线实验说明中的路径是自备环境的目录约定，Drive 路径是示例。请在独立输出目录准备所需资产。
+脚本校验展示成片的时间表和元数据，从冻结的逐步误差重算 V1，复查 E1–E7 的选择记录与配对成绩，并用逐条记录重建 S1–S7 汇总表，最后从逐条记录核对下方五臂表。它没有重新训练策略、执行物理仿真或解码母片。原始 BVH、视频、检查点、ONNX 和全长状态轨迹未随仓分发。在线实验说明中的路径是自备环境的目录约定，Drive 路径是示例。请在独立输出目录准备所需资产。
 
 ## 两套评测回答不同问题
 
@@ -24,18 +24,44 @@ bash verify_release.sh
 | S2 | 64 条训练、13 条跨受试者测试。SM、PPO、目标端微调各 3 种子 | [训练锁](science/locks/train.json) · [测试锁](science/locks/test.json) · [种子汇总](science/evidence/s2/seed_summary.csv) |
 | S3 | 沿用测试锁，探索强化随机化、短展开和 KL 锚定 | [种子汇总](science/evidence/s3/seed_summary.csv) |
 | S4 | 39 个评测键，2,685 对。含类别扣留、限幅单目参考、反向训练与预算对照 | [总表](science/evidence/s4/scores.csv) · [24 个学习曲线节点](science/evidence/s4/scaling_curve.csv) · [迁移矩阵](science/evidence/s4/transfer.csv) · [求解器](science/evidence/s4/diagnosis.csv) |
+| S5 | 课程微调和反向训练。课程微调在四扰动下减少 7 次失败，标称增加 2 次 | [同端配对](science/evidence/s5/pairs.csv) · [双向迁移](science/evidence/s5/transfer.csv) |
+| S6 | 部署校准和混训。混训使 MX 低摩擦失败从 15/39 降至 0/39，但共同存活的 24 对全局误差增加 68 mm | [配对](science/evidence/s6/pairs.csv) · [三源迁移](science/evidence/s6/transfer.csv) |
+| S7 | 100STYLE 单演员，按风格名划分。579 段训练，131 段测试 | [预登记与主对照](science/S7.md) · [Uni 与 B2](science/S7_EXTERNAL.md) · [数据锁](science/s7locks/plan.json) |
 
 S4 标称下，重训 SM 在 50,331,648 步时失败 1 / 8 次，全局误差 79.84 / 151.80 mm。PPO 在 201,326,592 步时失败 26 / 30 次，全局误差 593.65 / 699.19 mm。每端 39 次回放复用同一组 13 条动作，四倍指交互数。反向原生 PPO 的源端已经全部失败，无法单独估计迁移损失。
 
 按类别名扣留 28 条动作的 UA-SM 标称两端均 0/84 失败。其中种子 42 的 `jumps1_subject1` 在 MotrixSim 存活 244.44 秒，水平路程却仅 1.47 m，参考为 48.66 m，全局误差 1,099.90 mm。该例保留在均值里。详见 [逐条记录](science/evidence/s4/ua-sm-42-50331648/trials.csv)。
 
+## S7 五臂全长评测
+
+**全程站稳的机器人走够了路吗？** 我们对存活轨迹检查两个条件。参考水平路程超过 1 m 而实际不足一半，或全局 MPJPE 超过 500 mm，任一成立就告警。重叠只计一次。未告警仍可能有跟踪误差，不能等同于达标。
+
+每个种子在两端各回放 131 段 × 5 工况（标称、低摩擦、负载、冲击、延迟）。前四臂用 42、123、456，B2 只有 42。共 **8,515 对、17,030 条轨迹**，不重复计入汇总行、跨臂配对或另表的旧策略迁移。下表均按 **MJ / MX** 排列。
+
+| 策略 | 种子数 | 每端轨迹数 | 首跌数 | 存活且未告警数 |
+|---|---:|---:|---:|---:|
+| PPO-512 | 3 | 1,965 | 1,849 / 1,609 | 116 / 166 |
+| SM-512 | 3 | 1,965 | 306 / 168 | 1,644 / 1,778 |
+| SM-768 | 3 | 1,965 | 262 / 298 | 1,675 / 1,639 |
+| Uni | 3 | 1,965 | 57 / 55 | 216 / 225 |
+| B2 | 1 | 655 | 168 / 192 | 134 / 97 |
+
+- **SM-512** 零样本迁移到 MX 后，1,778/1,965（90.48%）存活且未告警。两端合计为 3,422/3,930（87.07%）。[逐种子结果](science/evidence/s7/sm512/scores.csv)和[同条件配对](science/evidence/s7/sm512/paired.csv)可分开查看。
+- **Uni** 两端只跌 112 次，但 3,818 条存活中有 3,377 条告警。其中 3,376 条路程不足，另 1 条仅触发大误差。[告警明细](science/evidence/s7/uni/deviations.csv)保留了参考与实际路程。
+- **可比范围**　PPO-512 和两种 SM 每种子各 100,663,296 次交互。Uni 为 41,000,960 次（含预热），B2 为 2,949,120,000 次。B2 是基于 mjlab 的 MOZI 多动作扩展。Uni 和 B2 训练用 PD 位置驱动，回放用 BAM。观测、训练后端和预算有差别，不能单独归因于算法。五臂直接对照请用[共同种子 42](science/evidence/s7/b2/scores.csv)。
+- **外推限制**　测试片段在不同工况和引擎间复用，33 段在训练侧有左右对应风格。没有跨演员或真机验证。MX 忽略 MJCF 的 `integrator` 和 `ls_iterations`。PPO 种子 456 的 MJ 日志有 80 条 QACC 警告，17 条轨迹出现首跌后跳变。保留这些记录，[全长误差](science/evidence/s7/ppo-numerics.json)仅作诊断。
+
+只核对本表可在仓库根执行 `python3 -B science/release_counts.py`。它逐项匹配[测试锁](science/s7locks/test.json)、`trials.csv` 与 `survivors.json`。完整复核请用 `bash verify_release.sh`。
+
 ## 版本映射
 
-这是独立的单提交快照。展示基线 `db3a208`、科研记录 `d9c5c66`、整合版 `842e983` 是实验溯源标识，仓内记录的历史修订号不能直接检出。整合版和科研记录使用同一文件树。发布版保留全部科研证据与数据锁，替换部署路径及文档链接，停用旧分支清理入口，V1 改用具有固定 SHA-256 的六份仓内输入。发布清单同步更新说明文档和示例笔记本摘要，原始与发布摘要见 [版本映射表](RELEASE.json)。
+本次从公开版 `72c740c` 增补 S5–S7，实验来源 `e250857`，整合版 `bb9d7f0`。历史展示基线 `db3a208`、S1–S4 记录 `d9c5c66` 和整合版 `842e983` 仅用于溯源。实验修订号不能在本仓直接检出。
+
+[发布清单](RELEASE.json)列出原始与发布文件摘要。部署路径改用环境变量，主机、容器和租约用代号表示。早期 S2/S3 也同步替换了机器标识和关联摘要。数据划分、策略摘要及逐条评测数值保持不变。历史报告中的原件回读、训练和调度命令依赖未分发资产，代号不能用于连接原环境。
 
 ## 12 月 27 日展示｜从 18/36 到两个独立的 36/36
 
-[一页说明](docs/ONE_PAGE_SUMMARY.md) · [逐镜讲稿与答辩](docs/PRESENTATION_SCRIPT_3MIN.md) · [成片时间表和 SHA-256](eval/records/final-e7/video.json) · [版本](eval/records/final-e7/git_commit.txt) · [逐场数据](eval/records/e7/trials.csv)
+[S7 五臂全长评测](README.md#s7-五臂全长评测) · [12 月 27 日一页说明](docs/ONE_PAGE_SUMMARY.md) · [逐镜讲稿与答辩](docs/PRESENTATION_SCRIPT_3MIN.md) · [成片时间表和 SHA-256](eval/records/final-e7/video.json) · [版本](eval/records/final-e7/git_commit.txt) · [逐场数据](eval/records/e7/trials.csv)
 
 **现场讲解**用无声母片 `showcase_e7.mp4`。**独立播放**用 `showcase_e7_voiced.mp4`，在播放器中选择中文字幕，或加载[外置 SRT](eval/records/final-e7/showcase_e7_voiced.srt)。两版均为 152 秒、1600×900、50 fps。02:04–02:16 展示缩幅单腿参考的跟踪误差，未验证持续单脚支撑。
 

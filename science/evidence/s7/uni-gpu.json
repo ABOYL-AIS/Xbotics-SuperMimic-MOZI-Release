@@ -1,0 +1,112 @@
+{
+  "attempts": {
+    "uni-a": {
+      "job": "jb6afb41a9a484d5f",
+      "log": "df092a0a9e0636802c102fdad3de5607033b858bac59e0276e188830de2de5e5",
+      "rc": 1,
+      "receipt": "f75a2b59c0235c73610896f1b4dc719dbb50255579cea7cc1b21818c82e82370",
+      "revision": "c6d3cd3e202440fdc6d559bffc62368179d7f92c"
+    },
+    "uni-b": {
+      "job": "jb9050329c6544bcc",
+      "log": "c78d414240be7ff5988d3b8f813a842563a9185fa9b7d10f7e9d8d8224297e4a",
+      "rc": 1,
+      "receipt": "45ac60bd243c42715a1ebcf5b6cdaec2000b4c1a3c4457ee3c1ecdfb45cb3d44",
+      "revision": "7d5494bfbc47dec52cc16d548f6e1580c6368212"
+    },
+    "uni-c": {
+      "job": "j9075f94b3fe54942",
+      "log": "e38764e24326bd93385a951f54eb6e9c17a9873997f34ce0a6f67e20f8b19714",
+      "rc": 1,
+      "receipt": "f7cfd54e8c70465149792a9393827e0b0815a54fdcb2bbe7a8282de11268f450",
+      "revision": "f90c7a10ba540cd00c739cce33fd9008cf8b5a0a"
+    },
+    "uni-d": {
+      "job": "j731a7ebe04114ad7",
+      "log": "83b94b1f76f46cf5e63bf328ea796efc0514b211572420306ea1fb6c2a64e259",
+      "rc": 0,
+      "receipt": "2f3509596f4e2c3f93027b19aadf2cb48b193bfa2e073b1d2b146484ab91735a",
+      "revision": "fa8243ee71b922e61cf164f188d10ed765c28f56"
+    }
+  },
+  "cpu_manifest": "55f51f1064605ec9b05e0ccdb12b92e9a7773e5dcd44e7eac67a4971327482ec",
+  "gpu_manifest": "c528978889d17d24aaa8d5b17b7c6765ee0d0addad4bd52b6b8ddc25ee98d2cb",
+  "last": "121955644926826d3487a4464f1339d5ebb12e9ed46d1db3e93cc633aa116a46",
+  "report": {
+    "backend": "mjwarp",
+    "compile": true,
+    "ema_changes": 42,
+    "envs": 4096,
+    "onnx": "7d800268bb5298b7972de23a248b58b86fd6da9f12ffa64471e5af7c57d54361",
+    "peak_bytes": 13895383552,
+    "pi": {
+      "adam": [
+        "ref_stem.weight",
+        "ref_stem.bias",
+        "hist_stem.weight",
+        "hist_stem.bias",
+        "attention.ref_norm.weight",
+        "attention.ref_norm.bias",
+        "attention.hist_norm.weight",
+        "attention.hist_norm.bias",
+        "ref_ff.norm.weight",
+        "ref_ff.norm.bias",
+        "ref_ff.gate.bias",
+        "ref_ff.value.bias",
+        "ref_ff.down.bias",
+        "hist_ff.norm.weight",
+        "hist_ff.norm.bias",
+        "hist_ff.gate.bias",
+        "hist_ff.value.bias",
+        "hist_ff.down.bias",
+        "readout.bias",
+        "action.weight",
+        "action.bias"
+      ],
+      "muon": [
+        "attention.ref_q.weight",
+        "attention.ref_k.weight",
+        "attention.ref_v.weight",
+        "attention.ref_out.weight",
+        "attention.hist_q.weight",
+        "attention.hist_k.weight",
+        "attention.hist_v.weight",
+        "attention.hist_out.weight",
+        "ref_ff.gate.weight",
+        "ref_ff.value.weight",
+        "ref_ff.down.weight",
+        "hist_ff.gate.weight",
+        "hist_ff.value.weight",
+        "hist_ff.down.weight",
+        "readout.weight"
+      ]
+    },
+    "ref": "a8c2f808c120caeae915a78dc892bc3b5fee3859ee441bbe586d95504ac3fda2",
+    "scale": 0.051172214688845225,
+    "seed": 20261229,
+    "steps": 61440,
+    "train_with_init": 318.14489679038525,
+    "updates": 2,
+    "wall": 319.25309586524963,
+    "wm": {
+      "adam": [
+        "world_model.net.0.weight",
+        "world_model.net.0.bias",
+        "world_model.net.1.weight",
+        "world_model.net.1.bias",
+        "world_model.net.3.bias",
+        "world_model.net.4.weight",
+        "world_model.net.4.bias",
+        "world_model.net.6.bias",
+        "world_model.net.7.weight",
+        "world_model.net.7.bias",
+        "world_model.net.9.weight",
+        "world_model.net.9.bias"
+      ],
+      "muon": [
+        "world_model.net.3.weight",
+        "world_model.net.6.weight"
+      ]
+    }
+  }
+}

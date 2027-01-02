@@ -30,13 +30,15 @@ def scheduler_result(run, job_id):
 
 
 def collect(root, job, job_id):
-    if not re.fullmatch(r"(ppo|sm|mx|kl|dr|short)-(42|123|456)", job) or not re.fullmatch(
+    if not re.fullmatch(r"(ppo|sm|mx|kl|dr|short|curr-sm|rev-sm)-(42|123|456)", job) or not re.fullmatch(
         r"j[0-9a-f]+", job_id
     ):
         raise ValueError("invalid job or scheduler id")
     locks = root
     if job.split("-")[0] in ("dr", "kl", "short"):
         root = root / "s3"
+    if job.startswith(("curr-sm-", "rev-sm-")):
+        root = root / "s5"
     run = root / "jobs" / job
     ev = root / f"eval-{job}"
     log = ev.with_suffix(".log")

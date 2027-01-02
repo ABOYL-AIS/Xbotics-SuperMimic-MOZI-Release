@@ -1,0 +1,120 @@
+{
+  "status": "proposal_only",
+  "plan_sha256": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+  "mozi_upstream": "db66e771ed8fef0f0d43f0baf0d59b09a45539a8",
+  "seeds": [
+    42,
+    123,
+    456
+  ],
+  "train_clips": 579,
+  "test_clips": 131,
+  "eval_hz": 50,
+  "policy_joints": [
+    "head",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow",
+    "right_hip_yaw",
+    "right_hip_roll",
+    "right_hip_pitch",
+    "right_knee",
+    "right_ankle_pitch",
+    "right_ankle_roll",
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow",
+    "left_hip_yaw",
+    "left_hip_roll",
+    "left_hip_pitch",
+    "left_knee",
+    "left_ankle_pitch",
+    "left_ankle_roll"
+  ],
+  "tree_joints": [
+    "head",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow",
+    "right_hip_pitch",
+    "right_hip_roll",
+    "right_hip_yaw",
+    "right_knee",
+    "right_ankle_pitch",
+    "right_ankle_roll",
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow",
+    "left_hip_pitch",
+    "left_hip_roll",
+    "left_hip_yaw",
+    "left_knee",
+    "left_ankle_pitch",
+    "left_ankle_roll"
+  ],
+  "tracked": [
+    "trunk",
+    "left_hip_roll",
+    "left_knee",
+    "foot_2",
+    "right_hip_roll",
+    "right_knee",
+    "foot",
+    "left_shoulder_roll",
+    "left_elbow",
+    "right_shoulder_roll",
+    "right_elbow"
+  ],
+  "end_effectors": [
+    "foot_2",
+    "foot",
+    "left_elbow",
+    "right_elbow"
+  ],
+  "anchor": "trunk",
+  "selection": "final only",
+  "test_engines": [
+    "mj",
+    "mx"
+  ],
+  "test_cases": [
+    "nominal",
+    "slip",
+    "load",
+    "push",
+    "jitter"
+  ],
+  "repository": "HybridRobotics/whole_body_tracking",
+  "commit": "9db915838b17785c6fec90c91fe80b95b147e1bd",
+  "git_blobs": {
+    "README.md": "86e4e9d75f7e50717a5fd32468625ff9c2e57d74",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/config/g1/agents/rsl_rl_ppo_cfg.py": "ab1c18df926ab448a0771a2f78216e050b2a29ce",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/config/g1/flat_env_cfg.py": "3178c1b6bafbf5392cc8a40d3ad662871961f2df",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/config/g1/__init__.py": "f979d0cb0a8589cd8ac8c4548dfb345d03c14bc5",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/tracking_env_cfg.py": "b050402ab748668de937148cde897f651884b140",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/mdp/commands.py": "532506807c8b1b0e535f8aaa46e6c9c8180546d2",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/mdp/rewards.py": "6e07c180f67a6163ca017f8b72bfa1de0df0e4be",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/mdp/terminations.py": "6b7b762a8f3eb4e2ddfc31b7cd58b831588a9b40",
+    "source/whole_body_tracking/whole_body_tracking/tasks/tracking/mdp/observations.py": "5ce8c2df906692abe8cc76486b3f8e6c90dee705",
+    "scripts/rsl_rl/train.py": "c9fd5f8bf10fc181115a1278d0fa30dc04ddf9f7"
+  },
+  "task": "Tracking-Flat-G1-v0",
+  "envs": 4096,
+  "rollout": 24,
+  "iterations": 30000,
+  "transitions": 2949120000,
+  "actor": [
+    512,
+    256,
+    128
+  ],
+  "critic": [
+    512,
+    256,
+    128
+  ],
+  "actor_inputs": 110,
+  "critic_inputs": 209,
+  "engine": "Isaac Lab 2.1.0 / Isaac Sim 4.5.0",
+  "protocol_exception": "Single motion source. Requires separate approval of a multi-clip command adapter."
+}

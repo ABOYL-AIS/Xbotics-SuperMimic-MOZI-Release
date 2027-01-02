@@ -1,0 +1,168 @@
+{
+  "actors": {
+    "rev-sm-123": "8c9e366fbfd092b233fd921c62f86622573eab26316e1d52152faf261936553e",
+    "rev-sm-42": "2964afdb5a5922d38871d765da1a818d4a4adf7794112048234809739aa2d762",
+    "rev-sm-456": "dae83a7ae2fc822db13c5cdfe70f0728ed0787cd6414dc368cb102d0aed39966",
+    "sm-123": "8b80725ce302ac730e323fb313d837115c919270d77d2efc543202e0fc716878",
+    "sm-42": "e5beb8619c08f52051a7e4388f19b4726f45c268780e04fed0569cb0bd6ab757",
+    "sm-456": "df9e8116cf0a60003f7183849da9be5019ec4656730273752d6d983ebe6ff83e"
+  },
+  "cases": [
+    "nominal",
+    "slip"
+  ],
+  "clips": [
+    {
+      "e7_windows": [
+        "11_turn"
+      ],
+      "file": "train/walk3_subject1.npz",
+      "frames": 7399,
+      "name": "walk3_subject1.bvh",
+      "npz": "079359a23061c6b187fa49e9beb15ff12d4c8b8cd859a38d5a261b34b4120b0f",
+      "sha256": "b5b6d11093ca52a24f34466098c97e413170bc1c71c10f7bac02d11febb24cb1",
+      "split": "train",
+      "steps": 12330,
+      "subject": 1
+    },
+    {
+      "e7_windows": [
+        "17_jog",
+        "20_run_turn",
+        "24_run_turn",
+        "25_run_turn"
+      ],
+      "file": "train/run1_subject2.npz",
+      "frames": 7135,
+      "name": "run1_subject2.bvh",
+      "npz": "11fc4c6ee20ad9d55527457e95a97145d29737b7f6fc363ff0aa01376183387b",
+      "sha256": "823dbe4f386a8c4a471999381a16cd0bc4d93a39907098442ccda886dcec9c95",
+      "split": "train",
+      "steps": 11890,
+      "subject": 2
+    },
+    {
+      "e7_windows": [],
+      "file": "train/fight1_subject3.npz",
+      "frames": 7347,
+      "name": "fight1_subject3.bvh",
+      "npz": "36c2264cbe27d8f4bdca1b6d9a3d4a6c8e78aa3b50d58c171c2523187beab874",
+      "sha256": "1678d40d5e5aa584bcf49b2d83765245589addcee37abe95c27a760b4e5e7de9",
+      "split": "train",
+      "steps": 12243,
+      "subject": 3
+    },
+    {
+      "e7_windows": [],
+      "file": "train/multipleActions1_subject4.npz",
+      "frames": 4587,
+      "name": "multipleActions1_subject4.bvh",
+      "npz": "26288d3a8fe666f47643aa889589ed6c4f7992ff5428920bdc7d5bb983ef02f7",
+      "sha256": "f73d503584c1ba1566d85d2ca91f854d9278e9c4865fe697e69d0def3db223cb",
+      "split": "train",
+      "steps": 7643,
+      "subject": 4
+    }
+  ],
+  "grid": {
+    "combo": [
+      [
+        0.08,
+        0.97,
+        1.03,
+        1.5
+      ],
+      [
+        0.08,
+        0.97,
+        1.03,
+        2.5
+      ],
+      [
+        0.08,
+        1.03,
+        0.97,
+        1.5
+      ],
+      [
+        0.08,
+        1.03,
+        0.97,
+        2.5
+      ],
+      [
+        0.18,
+        0.97,
+        1.03,
+        1.5
+      ],
+      [
+        0.18,
+        0.97,
+        1.03,
+        2.5
+      ],
+      [
+        0.18,
+        1.03,
+        0.97,
+        1.5
+      ],
+      [
+        0.18,
+        1.03,
+        0.97,
+        2.5
+      ]
+    ],
+    "gain": [
+      [
+        0.0,
+        0.97,
+        1.03,
+        6.0
+      ],
+      [
+        0.0,
+        1.03,
+        0.97,
+        6.0
+      ]
+    ],
+    "rate": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        1.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        2.5
+      ]
+    ],
+    "smooth": [
+      [
+        0.08,
+        1.0,
+        0.0,
+        6.0
+      ],
+      [
+        0.18,
+        1.0,
+        0.0,
+        6.0
+      ]
+    ]
+  },
+  "rank": [
+    "failures",
+    "sum_g_mm",
+    "index"
+  ],
+  "steps": 600,
+  "train": "3ae4ae4b5d78e09e391eb5d75686436cd95f40f6b6ab61e506b5a4c20fba93f7"
+}

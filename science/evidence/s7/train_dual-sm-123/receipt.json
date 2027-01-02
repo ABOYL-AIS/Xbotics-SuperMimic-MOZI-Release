@@ -1,0 +1,19 @@
+{
+  "fk": "PASS 655 pairs 5318260 endpoints",
+  "git_commit": "188920e5b252f23291493eabd3f89d139f503a9e",
+  "key": "train_dual-sm-123",
+  "log_sha256": "d9d5490903cf5d2bcb2dceb99e11e0840d06461122df3212b8f33bc4284cb81c",
+  "plan": "996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4",
+  "policy": "c908d76ab049f875188a35daa773bee9a32a1e6a28b37716150f6e0a96fd179f",
+  "rc": 0,
+  "real": [
+    "16m43.574s",
+    "1m46.979s"
+  ],
+  "sha256": {
+    "summary.json": "7f9e663d0b2db03c081e2646c43e681bd83a73da2d181a2930ded17866fbad90",
+    "survivors.json": "ac18f49d4e6a12879c1d1bb8211b82245732651a693610c24caeb31bd7936d40",
+    "trials.csv": "732319e34b3b0039c70f3ac59df4471601aaac7a0195c7f98c989e6d7dc18ef2"
+  },
+  "verified": "S7 VERIFIED train_dual-sm-123 996a8fec9b6f9cf0c07715e9fd57558fcd3904fbd1597e3f75e415be95d833c4"
+}

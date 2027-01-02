@@ -1,0 +1,77 @@
+{
+  "backend": "mujoco",
+  "compile": false,
+  "ema_changes": 42,
+  "envs": 4,
+  "onnx": "4de4c511d6e8314044421a2bf2fb270cab5328aec711f73283cb23b52f264419",
+  "peak_bytes": null,
+  "pi": {
+    "adam": [
+      "ref_stem.weight",
+      "ref_stem.bias",
+      "hist_stem.weight",
+      "hist_stem.bias",
+      "attention.ref_norm.weight",
+      "attention.ref_norm.bias",
+      "attention.hist_norm.weight",
+      "attention.hist_norm.bias",
+      "ref_ff.norm.weight",
+      "ref_ff.norm.bias",
+      "ref_ff.gate.bias",
+      "ref_ff.value.bias",
+      "ref_ff.down.bias",
+      "hist_ff.norm.weight",
+      "hist_ff.norm.bias",
+      "hist_ff.gate.bias",
+      "hist_ff.value.bias",
+      "hist_ff.down.bias",
+      "readout.bias",
+      "action.weight",
+      "action.bias"
+    ],
+    "muon": [
+      "attention.ref_q.weight",
+      "attention.ref_k.weight",
+      "attention.ref_v.weight",
+      "attention.ref_out.weight",
+      "attention.hist_q.weight",
+      "attention.hist_k.weight",
+      "attention.hist_v.weight",
+      "attention.hist_out.weight",
+      "ref_ff.gate.weight",
+      "ref_ff.value.weight",
+      "ref_ff.down.weight",
+      "hist_ff.gate.weight",
+      "hist_ff.value.weight",
+      "hist_ff.down.weight",
+      "readout.weight"
+    ]
+  },
+  "ref": "7a0509c5f56c41680a732822deff8b3862a109f347e1f6369c69db2dcfb64ded",
+  "scale": 0.051172214688845225,
+  "seed": 20261229,
+  "steps": 60,
+  "train_with_init": 49.363508807495236,
+  "updates": 2,
+  "wall": 50.603389078751206,
+  "wm": {
+    "adam": [
+      "world_model.net.0.weight",
+      "world_model.net.0.bias",
+      "world_model.net.1.weight",
+      "world_model.net.1.bias",
+      "world_model.net.3.bias",
+      "world_model.net.4.weight",
+      "world_model.net.4.bias",
+      "world_model.net.6.bias",
+      "world_model.net.7.weight",
+      "world_model.net.7.bias",
+      "world_model.net.9.weight",
+      "world_model.net.9.bias"
+    ],
+    "muon": [
+      "world_model.net.3.weight",
+      "world_model.net.6.weight"
+    ]
+  }
+}
